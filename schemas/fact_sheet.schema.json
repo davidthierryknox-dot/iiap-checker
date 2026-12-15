@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davidthierryknox-dot/iiap-checker/schemas/fact_sheet.schema.json",
+  "title": "Fact sheet for one AI system",
+  "description": "The evaluator's only input. Every fact carries its own evidence tag: documentary (quoted from a source document, with location), inferred (reasoned from documents, reasoning shown) or unread (needed but not found). Fact ids and value types come from the facts section of the rules file; a fact the sheet leaves out counts as unread.",
+  "type": "object",
+  "required": ["system", "facts"],
+  "additionalProperties": false,
+  "properties": {
+    "system": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "provider": {"type": "string"},
+        "deployer": {"type": "string"},
+        "description": {"type": "string"}
+      }
+    },
+    "as_of": {
+      "description": "Assessment date. The command-line --as-of option overrides it; without either, today.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "format": "date"
+    },
+    "facts": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[a-z][a-z0-9_]*$"},
+      "additionalProperties": {"$ref": "#/$defs/fact"}
+    }
+  },
+  "$defs": {
+    "value": {
+      "description": "true/false, an enum value, a list of enum values, an ISO date or free text, as the rules file defines for the fact.",
+      "type": ["boolean", "string", "array"],
+      "items": {"type": "string"}
+    },
+    "fact": {
+      "type": "object",
+      "required": ["evidence"],
+      "properties": {
+        "evidence": {"enum": ["documentary", "inferred", "unread"]}
+      },
+      "oneOf": [
+        {"$ref": "#/$defs/documentary"},
+        {"$ref": "#/$defs/inferred"},
+        {"$ref": "#/$defs/unread"}
+      ]
+    },
+    "documentary": {
+      "type": "object",
+      "required": ["value", "evidence", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "value": {"$ref": "#/$defs/value"},
+        "evidence": {"const": "documentary"},
+        "source": {
+          "type": "object",
+          "required": ["document", "location", "quote"],
+          "additionalProperties": false,
+          "properties": {
+            "document": {"type": "string", "minLength": 1},
+            "location": {"type": "string", "minLength": 1},
+            "quote": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "inferred": {
+      "type": "object",
+      "required": ["value", "evidence", "reasoning"],
+      "additionalProperties": false,
+      "properties": {
+        "value": {"$ref": "#/$defs/value"},
+        "evidence": {"const": "inferred"},
+        "reasoning": {"type": "string", "minLength": 1},
+        "based_on": {
+          "description": "Documents the reasoning draws on.",
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "unread": {
+      "type": "object",
+      "required": ["evidence"],
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {"const": "unread"},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,1031 @@
+# EU AI Act decision tree for one AI system.
+#
+# This file is the only place rule logic lives. The Python evaluator in
+# src/iiap reads it as plain data, and a later n8n workflow will read the same
+# file. Nothing here is code: no expressions are evaluated.
+#
+# Conventions
+# - Conditions use the vocabulary defined in schemas/rules.schema.json:
+#   all, any, not, always, def, outcome, tier, as_of, and leaf tests on one
+#   fact (is, equals, in, not_in, contains_any, is_empty, before, on_or_after).
+# - A fact the fact sheet leaves out, or marks unread, is unknown, never "no".
+#   all/any/not follow three-valued logic, so an unknown only matters when it
+#   could change the answer.
+# - An outcome may reference an outcome or tier only from earlier in the walk.
+# - Dates are quoted ISO strings, and there are no YAML anchors or custom tags,
+#   so the file converts one-to-one to JSON.
+# - Every legal reference carries a status. "verified" follows the brief's
+#   marking (checked against the Official Journal); the OJ page is filled in
+#   where the verification log in CLAUDE.md gives one. B0, B1, B2, the B3 core
+#   bans and B7 are unverified until checked. `iiap check-rules` lists every
+#   unverified reference and every verified one still missing its page.
+
+meta:
+  rules_version: "0.1.0"
+  law: "Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI)"
+  last_checked: "2026-12-15"
+  walk_order: [B0, B1, B3, B4, B5, B2, B6, B7, B8]
+
+sources:
+  aia:
+    title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act)"
+    eli: "http://data.europa.eu/eli/reg/2024/1689/oj"
+    oj: "OJ L, 2024/1689, 12.7.2024"
+  omnibus:
+    title: "Regulation (EU) 2026/1744 (Digital Omnibus on AI)"
+    eli: "http://data.europa.eu/eli/reg/2026/1744/oj"
+    oj: "OJ L, 2026/1744, 24.7.2026"
+  gdpr:
+    title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    eli: "http://data.europa.eu/eli/reg/2016/679/oj"
+    oj: "OJ L 119, 4.5.2016"
+  nis2:
+    title: "Directive (EU) 2022/2555 (NIS2)"
+    eli: "http://data.europa.eu/eli/dir/2022/2555/oj"
+    oj: "OJ L 333, 27.12.2022"
+
+# Rank orders the headline: the lowest rank among settled tiers wins.
+# Exit tiers end the walk for every role.
+tiers:
+  not_ai_system: {label: "Not an AI system", rank: 0, exit: true}
+  out_of_scope: {label: "Out of scope", rank: 0, exit: true}
+  prohibited: {label: "Prohibited", rank: 1}
+  high_risk: {label: "High risk", rank: 2}
+  gpai_systemic: {label: "General-purpose AI model with systemic risk", rank: 3}
+  gpai: {label: "General-purpose AI model", rank: 4}
+  transparency: {label: "Transparency risk", rank: 5}
+  minimal: {label: "Minimal risk", rank: 6}
+
+# ---------------------------------------------------------------------------
+# Facts: everything a branch can ask about one AI system. The fact sheet
+# answers these, each with an evidence tag. The questions double as the
+# checklist for later document extraction.
+# ---------------------------------------------------------------------------
+facts:
+  # B0 AI system definition
+  infers_outputs:
+    type: bool
+    question: "Does it infer from its inputs how to generate outputs such as predictions, content, recommendations or decisions, rather than only following rules written by people?"
+  operates_with_autonomy:
+    type: bool
+    question: "Is it designed to operate with some level of autonomy, without a person directing each output?"
+
+  # B1 scope
+  exclusive_military_defence_use:
+    type: bool
+    question: "Is it placed on the market, put into service or used exclusively for military, defence or national security purposes?"
+  sole_purpose_scientific_research:
+    type: bool
+    question: "Is it developed and put into service for the sole purpose of scientific research and development?"
+  purely_personal_use:
+    type: bool
+    question: "Is the deployer a natural person using it in a purely personal, non-professional activity?"
+  processes_personal_data:
+    type: bool
+    question: "Does it process personal data?"
+
+  # People
+  evaluates_people:
+    type: bool
+    question: "Does it evaluate, score, rank, classify or make predictions about individual people?"
+  performs_profiling:
+    type: bool
+    question: "Does it profile people, meaning it uses personal data to evaluate personal aspects such as work performance, economic situation, health, preferences, interests, reliability, behaviour, location or movements?"
+
+  # B3 banned practices
+  may_manipulate_behaviour:
+    type: bool
+    question: "Could it use subliminal, purposefully manipulative or deceptive techniques, including playing on people's emotions, to change what they decide or do?"
+  targets_vulnerable_groups:
+    type: bool
+    question: "Does it target or exploit vulnerabilities of people due to their age, disability or a specific social or economic situation?"
+  social_scoring:
+    type: bool
+    question: "Does it evaluate or classify people over time based on their social behaviour or personal characteristics, with the resulting score used to treat them?"
+  predicts_crime_from_profiling_only:
+    type: bool
+    question: "Does it assess or predict the risk of a person committing a criminal offence based solely on profiling or on personality traits?"
+  builds_face_database_by_untargeted_scraping:
+    type: bool
+    question: "Does it create or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage?"
+  uses_biometric_data:
+    type: bool
+    question: "Does it process biometric data, such as facial images, voice, gait or fingerprints?"
+  emotion_recognition:
+    type: bool
+    question: "Does it identify or infer people's emotions or intentions?"
+  emotion_recognition_at_work_or_school:
+    type: bool
+    question: "Does it infer the emotions of people at a workplace or in an education institution, including staff and students?"
+  medical_or_safety_reason:
+    type: bool
+    question: "Is the emotion recognition put in place for medical or safety reasons?"
+  biometric_categorisation:
+    type: bool
+    question: "Does it sort people into categories based on their biometric data?"
+  biometric_categorisation_prohibited_traits:
+    type: bool
+    question: "Does that categorisation deduce or infer race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation?"
+  realtime_remote_biometric_id_for_policing:
+    type: bool
+    question: "Is it used for real-time remote biometric identification in publicly accessible spaces for law enforcement?"
+  rbi_exception_claimed:
+    type: bool
+    question: "Does the deployer rely on one of the narrow exceptions (targeted search for victims, an imminent threat, locating suspects of serious crimes) with prior authorisation?"
+  generates_synthetic_content:
+    type: bool
+    question: "Does it generate or manipulate image, audio, video or text content?"
+  can_generate_intimate_imagery_or_csam:
+    type: bool
+    question: "Can it generate or manipulate realistic intimate images, video or audio of an identifiable person, or child sexual abuse material?"
+  intimate_or_csam_intended_purpose:
+    type: bool
+    question: "Is generating that material an intended purpose of the system?"
+  intimate_or_csam_foreseeable:
+    type: bool
+    question: "Is generating it a reasonably foreseeable, reproducible outcome without significant modification?"
+  abuse_safeguards:
+    type: list
+    question: "Which safeguards are in place to prevent that output and correct misuse?"
+    values:
+      refusal_training: "refusal training"
+      output_filters: "output filters"
+      abuse_detection: "abuse detection"
+      notice_and_action: "notice and action"
+  deployer_uses_for_intimate_or_csam:
+    type: bool
+    question: "Does the deployer use it to generate that material?"
+
+  # B4 Annex I product route
+  annex_i_product:
+    type: enum
+    question: "Is it a product, or a component of a product, covered by the EU product-safety laws listed in Annex I, and under which section?"
+    values:
+      none: "not an Annex I product"
+      section_a: "Annex I Section A product"
+      section_b: "Annex I Section B product"
+  ai_is_the_product:
+    type: bool
+    question: "Is the AI system itself the regulated product, rather than a component of it?"
+  third_party_assessment_for_health_safety:
+    type: bool
+    question: "Does the product need a third-party conformity assessment for health and safety risks under that law?"
+  provider_states_safety_purpose:
+    type: bool
+    question: "Is the provider's stated intended purpose to prevent or mitigate risks to the health and safety of persons or property?"
+
+  # B5 Annex III use-case route
+  annex_iii_points:
+    type: list
+    question: "Which Annex III uses does the intended purpose match? Leave the list empty if none."
+    values:
+      "1a": "1(a) remote biometric identification, not identity verification"
+      "1b": "1(b) biometric categorisation by sensitive or protected traits"
+      "1c": "1(c) emotion recognition"
+      "2": "2 safety component in critical infrastructure"
+      "3a": "3(a) education: admission or placement"
+      "3b": "3(b) education: evaluating learning outcomes"
+      "3c": "3(c) education: level of education a person can access"
+      "3d": "3(d) education: monitoring behaviour during tests"
+      "4a": "4(a) employment: recruitment and selection"
+      "4b": "4(b) employment: terms, promotion, termination, task allocation or monitoring"
+      "5a": "5(a) eligibility for essential public benefits and services"
+      "5b": "5(b) creditworthiness and credit scoring, except fraud detection"
+      "5c": "5(c) life and health insurance risk and pricing"
+      "5d": "5(d) emergency calls, dispatch and triage"
+      "6a": "6(a) law enforcement: risk of becoming a victim"
+      "6b": "6(b) law enforcement: polygraphs and similar tools"
+      "6c": "6(c) law enforcement: reliability of evidence"
+      "6d": "6(d) law enforcement: risk of offending or re-offending"
+      "6e": "6(e) law enforcement: profiling in investigations"
+      "7a": "7(a) migration: polygraphs and similar tools"
+      "7b": "7(b) migration: security, irregular migration or health risk"
+      "7c": "7(c) migration: asylum, visa and residence applications"
+      "7d": "7(d) migration: detecting or identifying people, except travel document checks"
+      "8a": "8(a) justice: assisting judicial authorities"
+      "8b": "8(b) democracy: influencing elections or voting behaviour"
+  art6_3_condition:
+    type: enum
+    question: "Does the provider claim the Art. 6(3) exemption, and on which ground?"
+    values:
+      none: "no exemption claimed"
+      narrow_procedural_task: "a narrow procedural task"
+      improves_prior_human_work: "improving the result of a completed human activity"
+      detects_patterns_without_replacing_judgement: "detecting decision patterns without replacing or influencing the human assessment"
+      preparatory_task: "a preparatory task to an assessment"
+  art6_3_assessment:
+    type: text
+    question: "Where is the provider's documented Art. 6(3) assessment (document and location)?"
+  placed_on_market_on:
+    type: date
+    question: "When was the system first placed on the EU market or put into service (or when will it be)?"
+
+  # B2 roles
+  deployer_puts_own_name_or_trademark:
+    type: bool
+    question: "Does the buyer put its own name or trademark on the system?"
+  deployer_substantially_modifies:
+    type: bool
+    question: "Does the buyer make a substantial modification to the system?"
+  deployer_changes_intended_purpose:
+    type: bool
+    question: "Does the buyer use it for a purpose the provider did not intend, in a way that makes it high risk?"
+
+  # B6 transparency
+  interacts_directly_with_people:
+    type: bool
+    question: "Is it intended to interact directly with people, for example as a chatbot or voice assistant?"
+  produces_deepfakes:
+    type: bool
+    question: "Does the deployer use it to generate or manipulate image, audio or video content that is a deep fake?"
+  publishes_ai_text_on_public_interest:
+    type: bool
+    question: "Does the deployer publish AI-generated text to inform the public on matters of public interest without human review or editorial responsibility?"
+
+  # B7 general-purpose AI models
+  develops_gpai_model:
+    type: bool
+    question: "Does the vendor develop a general-purpose AI model and place it on the market?"
+  substantially_modifies_gpai_model:
+    type: bool
+    question: "Does the vendor substantially modify a general-purpose AI model, for example by large-scale fine-tuning?"
+  gpai_systemic_risk:
+    type: bool
+    question: "Is the model presumed or designated to have systemic risk, for example by training compute above 10^25 FLOPs or a Commission decision?"
+
+  # Failure impact (reported apart from the tier)
+  security_function:
+    type: bool
+    question: "Is it a security control, such as filtering phishing, malware or fraud?"
+  critical_infrastructure_operator:
+    type: bool
+    question: "Is the deployer an operator of critical infrastructure, such as energy, transport, water or digital infrastructure?"
+
+# ---------------------------------------------------------------------------
+# Definitions: conditions used in more than one place, written once.
+# They may use facts and other definitions only.
+# ---------------------------------------------------------------------------
+definitions:
+  emotion_recognition_system:
+    description: "Emotion recognition system: infers emotions or intentions from biometric data (Art. 3(39))."
+    when:
+      all:
+        - {fact: uses_biometric_data, is: true}
+        - {fact: emotion_recognition, is: true}
+  biometric_categorisation_system:
+    description: "Biometric categorisation system: sorts people into categories from their biometric data (Art. 3(40))."
+    when:
+      all:
+        - {fact: uses_biometric_data, is: true}
+        - {fact: biometric_categorisation, is: true}
+  generative:
+    description: "Generates or manipulates image, audio, video or text content."
+    when: {fact: generates_synthetic_content, is: true}
+  safety_purpose:
+    description: "Safety component test (amended Art. 3(14)): the provider-determined intended purpose is to prevent or mitigate risks to the health and safety of persons or property."
+    when: {fact: provider_states_safety_purpose, is: true}
+  non_safety_purpose:
+    description: "A stated non-safety purpose (user assistance, performance optimisation, service efficiency, automation, convenience or quality control) is not a safety component unless its failure would endanger health and safety, which is a human call (amended Art. 3(14); Art. 6(1a)-(1c))."
+    when: {fact: provider_states_safety_purpose, is: false}
+  annex_i_route:
+    description: "Product, or component of a product, under Annex I Section A law that needs a third-party conformity assessment for health and safety risks. Assessment only for other risks, such as radio spectrum, does not count."
+    when:
+      all:
+        - {fact: annex_i_product, equals: section_a}
+        - {fact: third_party_assessment_for_health_safety, is: true}
+  annex_iii_people_use:
+    description: "Matches any Annex III use other than point 2."
+    when:
+      fact: annex_iii_points
+      contains_any: ["1a", "1b", "1c", "3a", "3b", "3c", "3d", "4a", "4b", "5a", "5b", "5c", "5d", "6a", "6b", "6c", "6d", "6e", "7a", "7b", "7c", "7d", "8a", "8b"]
+  annex_iii_critical_infrastructure:
+    description: "Matches Annex III point 2 (critical infrastructure)."
+    when: {fact: annex_iii_points, contains_any: ["2"]}
+  annex_iii_use:
+    description: "Matches Annex III: any point other than 2, or point 2 where the stated purpose makes it a safety component."
+    when:
+      any:
+        - {def: annex_iii_people_use}
+        - all:
+            - {def: annex_iii_critical_infrastructure}
+            - {def: safety_purpose}
+
+# ---------------------------------------------------------------------------
+# Duties: each written once and triggered by outcomes. A duty's date comes
+# from the outcome that triggers it unless the duty sets its own.
+# ---------------------------------------------------------------------------
+duties:
+  provider.art5_ban:
+    role: provider
+    title: "Do not place it on the market or put it into service in the EU."
+    refs:
+      - {source: aia, article: "Art. 5", status: unverified}
+  deployer.art5_ban:
+    role: deployer
+    title: "Do not use it."
+    refs:
+      - {source: aia, article: "Art. 5", status: unverified}
+  provider.high_risk:
+    role: provider
+    title: "High-risk provider obligations: risk management, data governance, technical documentation, logging, instructions for deployers, human oversight, accuracy and cybersecurity, a quality management system, conformity assessment, EU declaration and CE marking, registration, post-market monitoring and serious incident reporting."
+    refs:
+      - {source: aia, article: "Art. 16 (with Arts. 8-15, 17, 43, 47-49, 72-73)", status: unverified}
+  deployer.high_risk:
+    role: deployer
+    title: "High-risk deployer obligations: use it as instructed, assign trained human oversight, check input data, monitor it and report serious incidents, keep the logs, inform workers and affected people, and, for public bodies, credit scoring or life and health insurance, carry out a fundamental rights impact assessment."
+    refs:
+      - {source: aia, article: "Art. 26; Art. 27", status: unverified}
+  provider.art6_3_documentation:
+    role: provider
+    title: "Document the Art. 6(3) assessment before placing it on the market and register the system (simplified Annex VIII); authorities can ask to see the assessment."
+    refs:
+      - {source: aia, article: "Art. 6(4); Art. 49(2); Annex VIII", status: verified}
+  deployer.becomes_provider:
+    role: deployer
+    title: "Takes on the provider obligations for this high-risk system, from when they apply, because it brands it as its own, substantially modifies it or repurposes it."
+    refs:
+      - {source: aia, article: "Art. 25(1)", status: unverified}
+  provider.art25_cooperation:
+    role: provider
+    title: "Is no longer the provider of this specific system, but must cooperate with the new provider and give it the information it needs."
+    refs:
+      - {source: aia, article: "Art. 25(2)", status: unverified}
+  provider.art50_1:
+    role: provider
+    title: "Design it so people are told they are interacting with an AI system, unless that is obvious."
+    refs:
+      - {source: aia, article: "Art. 50(1)", status: verified}
+  provider.art50_2:
+    role: provider
+    title: "Mark generated audio, image, video or text in a machine-readable format so it can be detected as AI-generated."
+    refs:
+      - {source: aia, article: "Art. 50(2)", status: verified}
+      - {source: omnibus, article: "Art. 111(4) as added", oj_page: 35, status: verified}
+  deployer.art50_3:
+    role: deployer
+    title: "Inform the people exposed to the emotion recognition or biometric categorisation system that it is operating."
+    refs:
+      - {source: aia, article: "Art. 50(3)", status: verified}
+  deployer.art50_4_deepfake:
+    role: deployer
+    title: "Disclose that deep-fake image, audio or video content has been artificially generated or manipulated."
+    refs:
+      - {source: aia, article: "Art. 50(4), first subparagraph", status: verified}
+  deployer.art50_4_text:
+    role: deployer
+    title: "Disclose that AI-generated text published to inform the public on matters of public interest is AI-generated, unless a person has reviewed it and holds editorial responsibility."
+    refs:
+      - {source: aia, article: "Art. 50(4), second subparagraph", status: verified}
+  provider.gpai:
+    role: provider
+    title: "General-purpose AI model obligations: technical documentation, information for downstream providers, a copyright policy and a public summary of training content."
+    refs:
+      - {source: aia, article: "Art. 53", status: unverified}
+      - {source: aia, article: "Art. 111(3)", status: unverified}
+  provider.gpai_systemic:
+    role: provider
+    title: "Systemic-risk model obligations: model evaluation and adversarial testing, systemic risk assessment and mitigation, serious incident reporting and cybersecurity protection."
+    refs:
+      - {source: aia, article: "Art. 55", status: unverified}
+  provider.ai_literacy:
+    role: provider
+    title: "Take measures to support the AI literacy of staff and others operating the system on its behalf. No set level is mandated and individual knowledge need not be measured."
+    refs:
+      - {source: omnibus, article: "Art. 4(1) as replaced", oj_page: 16, status: verified}
+  deployer.ai_literacy:
+    role: deployer
+    title: "Take measures to support the AI literacy of staff and others operating the system on its behalf. No set level is mandated and individual knowledge need not be measured."
+    refs:
+      - {source: omnibus, article: "Art. 4(1) as replaced", oj_page: 16, status: verified}
+
+# ---------------------------------------------------------------------------
+# Branches, walked in meta.walk_order. Within a branch, outcomes are checked
+# in order. An outcome is either settled (its effects apply when its
+# condition is true) or a human call (a person decides; the walk records the
+# question and what each answer leads to, and carries on).
+# ---------------------------------------------------------------------------
+branches:
+  - id: B0
+    title: "Is it an AI system?"
+    question: "Does it work with some autonomy and infer from its inputs how to produce outputs?"
+    outcomes:
+      - id: B0.ai_system
+        title: "An AI system"
+        when:
+          all:
+            - {fact: infers_outputs, is: true}
+            - {fact: operates_with_autonomy, is: true}
+        reason: "It infers how to produce its outputs from its inputs and works with some autonomy, so it meets the AI system definition."
+        refs:
+          - {source: aia, article: "Art. 3(1)", status: unverified}
+      - id: B0.not_ai_system
+        title: "Not an AI system"
+        when:
+          any:
+            - {fact: infers_outputs, is: false}
+            - {fact: operates_with_autonomy, is: false}
+        tier: not_ai_system
+        basis: "Art. 3(1)"
+        exit: [provider, deployer]
+        reason: "It does not infer its outputs (for example, pure rules-based software) or it works with no autonomy, so it is not an AI system and the AI Act does not apply."
+        refs:
+          - {source: aia, article: "Art. 3(1)", status: unverified}
+
+  - id: B1
+    title: "Scope exclusions"
+    question: "Does an exclusion take it, or one side of it, outside the AI Act?"
+    outcomes:
+      - id: B1.military_defence
+        title: "Excluded: military, defence or national security"
+        when: {fact: exclusive_military_defence_use, is: true}
+        tier: out_of_scope
+        basis: "Art. 2(3)"
+        exit: [provider, deployer]
+        reason: "It is used exclusively for military, defence or national security purposes, which the AI Act excludes."
+        refs:
+          - {source: aia, article: "Art. 2(3)", status: unverified}
+      - id: B1.scientific_research
+        title: "Excluded: scientific research"
+        when: {fact: sole_purpose_scientific_research, is: true}
+        tier: out_of_scope
+        basis: "Art. 2(6)"
+        exit: [provider, deployer]
+        reason: "It is developed and put into service for the sole purpose of scientific research and development, which the AI Act excludes."
+        refs:
+          - {source: aia, article: "Art. 2(6)", status: unverified}
+      - id: B1.personal_use
+        title: "Deployer excluded: purely personal use"
+        when: {fact: purely_personal_use, is: true}
+        roles: [deployer]
+        exit: [deployer]
+        reason: "The deployer is a natural person using it in a purely personal, non-professional activity, so the deployer obligations do not apply. Provider duties are unaffected."
+        refs:
+          - {source: aia, article: "Art. 2(10)", status: unverified}
+
+  - id: B3
+    title: "Article 5 banned practices"
+    question: "Does it fall under a practice that Article 5 bans?"
+    outcomes:
+      - id: B3.manipulation
+        title: "Possible manipulation ban"
+        when: {fact: may_manipulate_behaviour, is: true}
+        basis: "Art. 5(1)(a)"
+        applies_from: "2025-02-02"
+        reason: "It may use techniques that play on people to change their decisions."
+        human_call:
+          question: "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?"
+          if_yes:
+            tier: prohibited
+            exit: [provider, deployer]
+            duties: [provider.art5_ban, deployer.art5_ban]
+            summary: "Prohibited under Art. 5(1)(a)."
+          if_no:
+            summary: "Not banned under Art. 5(1)(a); the rest of the walk stands."
+        refs:
+          - {source: aia, article: "Art. 5(1)(a)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.vulnerabilities
+        title: "Possible ban on exploiting vulnerabilities"
+        when: {fact: targets_vulnerable_groups, is: true}
+        basis: "Art. 5(1)(b)"
+        applies_from: "2025-02-02"
+        reason: "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation."
+        human_call:
+          question: "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?"
+          if_yes:
+            tier: prohibited
+            exit: [provider, deployer]
+            duties: [provider.art5_ban, deployer.art5_ban]
+            summary: "Prohibited under Art. 5(1)(b)."
+          if_no:
+            summary: "Not banned under Art. 5(1)(b); the rest of the walk stands."
+        refs:
+          - {source: aia, article: "Art. 5(1)(b)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.social_scoring
+        title: "Possible social scoring ban"
+        when:
+          all:
+            - {fact: evaluates_people, is: true}
+            - {fact: social_scoring, is: true}
+        basis: "Art. 5(1)(c)"
+        applies_from: "2025-02-02"
+        reason: "It scores or classifies people over time on their social behaviour or personal characteristics."
+        human_call:
+          question: "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?"
+          if_yes:
+            tier: prohibited
+            exit: [provider, deployer]
+            duties: [provider.art5_ban, deployer.art5_ban]
+            summary: "Prohibited under Art. 5(1)(c)."
+          if_no:
+            summary: "Not banned under Art. 5(1)(c); the rest of the walk stands."
+        refs:
+          - {source: aia, article: "Art. 5(1)(c)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.crime_prediction
+        title: "Banned: crime prediction from profiling alone"
+        when:
+          all:
+            - {fact: evaluates_people, is: true}
+            - {fact: predicts_crime_from_profiling_only, is: true}
+        tier: prohibited
+        basis: "Art. 5(1)(d)"
+        applies_from: "2025-02-02"
+        exit: [provider, deployer]
+        duties: [provider.art5_ban, deployer.art5_ban]
+        reason: "It predicts a person's risk of offending based solely on profiling or personality traits."
+        refs:
+          - {source: aia, article: "Art. 5(1)(d)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.face_scraping
+        title: "Banned: untargeted face scraping"
+        when: {fact: builds_face_database_by_untargeted_scraping, is: true}
+        tier: prohibited
+        basis: "Art. 5(1)(e)"
+        applies_from: "2025-02-02"
+        exit: [provider, deployer]
+        duties: [provider.art5_ban, deployer.art5_ban]
+        reason: "It builds or expands facial recognition databases by untargeted scraping of facial images."
+        refs:
+          - {source: aia, article: "Art. 5(1)(e)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.emotion_at_work_or_school
+        title: "Banned: emotion recognition at work or school"
+        when:
+          all:
+            - {def: emotion_recognition_system}
+            - {fact: emotion_recognition_at_work_or_school, is: true}
+            - {fact: medical_or_safety_reason, is: false}
+        tier: prohibited
+        basis: "Art. 5(1)(f)"
+        applies_from: "2025-02-02"
+        exit: [provider, deployer]
+        duties: [provider.art5_ban, deployer.art5_ban]
+        reason: "It infers the emotions of people at a workplace or in education, and not for medical or safety reasons."
+        refs:
+          - {source: aia, article: "Art. 5(1)(f)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.sensitive_biometric_categorisation
+        title: "Banned: biometric categorisation of sensitive traits"
+        when:
+          all:
+            - {def: biometric_categorisation_system}
+            - {fact: biometric_categorisation_prohibited_traits, is: true}
+        tier: prohibited
+        basis: "Art. 5(1)(g)"
+        applies_from: "2025-02-02"
+        exit: [provider, deployer]
+        duties: [provider.art5_ban, deployer.art5_ban]
+        reason: "It categorises people from biometric data to deduce traits such as race, political opinions, beliefs or sexual orientation."
+        refs:
+          - {source: aia, article: "Art. 5(1)(g)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.realtime_biometric_id_policing
+        title: "Banned: real-time remote biometric identification for policing"
+        when:
+          all:
+            - {fact: uses_biometric_data, is: true}
+            - {fact: realtime_remote_biometric_id_for_policing, is: true}
+            - {fact: rbi_exception_claimed, is: false}
+        tier: prohibited
+        basis: "Art. 5(1)(h)"
+        applies_from: "2025-02-02"
+        exit: [provider, deployer]
+        duties: [provider.art5_ban, deployer.art5_ban]
+        reason: "It performs real-time remote biometric identification in public spaces for law enforcement, with no exception claimed."
+        refs:
+          - {source: aia, article: "Art. 5(1)(h)", status: unverified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+      - id: B3.realtime_biometric_id_exception
+        title: "Real-time biometric identification under a claimed exception"
+        when:
+          all:
+            - {fact: uses_biometric_data, is: true}
+            - {fact: realtime_remote_biometric_id_for_policing, is: true}
+            - {fact: rbi_exception_claimed, is: true}
+        basis: "Art. 5(1)(h)"
+        applies_from: "2025-02-02"
+        reason: "It performs real-time remote biometric identification for law enforcement and the deployer claims a narrow exception."
+        human_call:
+          question: "Does the use fall strictly within an Art. 5(1)(h) exception, with prior authorisation and the safeguards of Art. 5(2) to (7)?"
+          if_yes:
+            summary: "Allowed under the exception; the rest of the walk stands."
+          if_no:
+            tier: prohibited
+            exit: [provider, deployer]
+            duties: [provider.art5_ban, deployer.art5_ban]
+            summary: "Prohibited under Art. 5(1)(h)."
+        refs:
+          - {source: aia, article: "Art. 5(1)(h); Art. 5(2)-(7)", status: unverified}
+      - id: B3.intimate_or_csam_intended
+        title: "Banned: intimate imagery or CSAM as an intended purpose"
+        when:
+          all:
+            - {def: generative}
+            - {fact: can_generate_intimate_imagery_or_csam, is: true}
+            - {fact: intimate_or_csam_intended_purpose, is: true}
+        roles: [provider]
+        tier: prohibited
+        basis: "Art. 5(1)(ba)-(bb)"
+        applies_from: "2026-12-02"
+        exit: [provider]
+        duties: [provider.art5_ban]
+        reason: "Generating realistic intimate material of an identifiable person without consent, or child sexual abuse material, is an intended purpose."
+        refs:
+          - {source: omnibus, article: "Art. 5(1)(ba), (bb) and 5(1a) as inserted", oj_page: 18, status: verified}
+          - {source: omnibus, article: "Art. 113(a) as amended", oj_page: 35, status: verified}
+      - id: B3.intimate_or_csam_safeguards
+        title: "Possible ban: foreseeable intimate imagery or CSAM"
+        when:
+          all:
+            - {def: generative}
+            - {fact: can_generate_intimate_imagery_or_csam, is: true}
+            - {fact: intimate_or_csam_intended_purpose, is: false}
+            - {fact: intimate_or_csam_foreseeable, is: true}
+        roles: [provider]
+        basis: "Art. 5(1)(ba)-(bb)"
+        applies_from: "2026-12-02"
+        reason: "It is not meant to generate that material, but doing so is a reasonably foreseeable, reproducible outcome without significant modification."
+        evidence_requested: [abuse_safeguards]
+        human_call:
+          question: "Are the safeguards in place ({abuse_safeguards}) reasonable and adequate to prevent that output and to correct misuse?"
+          if_yes:
+            summary: "Not banned for the provider; the rest of the walk stands."
+          if_no:
+            tier: prohibited
+            exit: [provider]
+            duties: [provider.art5_ban]
+            summary: "Prohibited for the provider under Art. 5(1)(ba)-(bb) and 5(1a)."
+        refs:
+          - {source: omnibus, article: "Art. 5(1)(ba), (bb) and 5(1a) as inserted", oj_page: 18, status: verified}
+          - {source: omnibus, article: "Art. 113(a) as amended", oj_page: 35, status: verified}
+      - id: B3.intimate_or_csam_deployer_use
+        title: "Banned: deployer uses it for intimate imagery or CSAM"
+        when:
+          all:
+            - {def: generative}
+            - {fact: deployer_uses_for_intimate_or_csam, is: true}
+        roles: [deployer]
+        tier: prohibited
+        basis: "Art. 5(1)(ba)-(bb)"
+        applies_from: "2026-12-02"
+        exit: [deployer]
+        duties: [deployer.art5_ban]
+        reason: "The deployer uses it to generate realistic intimate material of an identifiable person without consent, or child sexual abuse material."
+        refs:
+          - {source: omnibus, article: "Art. 5(1)(ba), (bb) and 5(1a) as inserted", oj_page: 18, status: verified}
+          - {source: omnibus, article: "Art. 113(a) as amended", oj_page: 35, status: verified}
+
+  - id: B4
+    title: "Annex I product route"
+    question: "Is it a safety component of, or itself, an Annex I Section A product that needs a third-party conformity check?"
+    outcomes:
+      - id: B4.high_risk
+        title: "High risk: Annex I product"
+        when:
+          all:
+            - {def: annex_i_route}
+            - any:
+                - {fact: ai_is_the_product, is: true}
+                - {def: safety_purpose}
+        tier: high_risk
+        basis: "Annex I product, Art. 6(1)"
+        applies_from: "2028-08-02"
+        duties: [provider.high_risk, deployer.high_risk]
+        reason: "It is, or is a safety component of, an Annex I Section A product that needs a third-party conformity assessment for health and safety."
+        refs:
+          - {source: aia, article: "Art. 6(1)", status: verified}
+          - {source: omnibus, article: "Art. 3(14) as amended", oj_page: 16, status: verified}
+          - {source: omnibus, article: "Art. 6(1a)-(1c) as inserted", oj_page: 18, status: verified}
+          - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
+      - id: B4.failure_call
+        title: "Annex I product: is it a safety component?"
+        when:
+          all:
+            - {def: annex_i_route}
+            - {fact: ai_is_the_product, is: false}
+            - {def: non_safety_purpose}
+        basis: "Annex I product, Art. 6(1)"
+        applies_from: "2028-08-02"
+        reason: "It sits in an Annex I Section A product, but its provider states a non-safety purpose. Being inside a regulated product does not by itself make it a safety component."
+        human_call:
+          question: "Would its failure or malfunction endanger the health and safety of persons or property, making it a safety component?"
+          if_yes:
+            tier: high_risk
+            duties: [provider.high_risk, deployer.high_risk]
+            summary: "Safety component: high risk under Annex I from 2 Aug 2028."
+          if_no:
+            summary: "Not a safety component: the Annex I route does not apply."
+        refs:
+          - {source: omnibus, article: "Art. 3(14) as amended", oj_page: 16, status: verified}
+          - {source: omnibus, article: "Art. 6(1a)-(1c) as inserted", oj_page: 18, status: verified}
+          - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
+      - id: B4.section_b
+        title: "Annex I Section B product"
+        when: {fact: annex_i_product, equals: section_b}
+        caveat: "Annex I Section B product (now including machinery under Reg. (EU) 2023/1230): only Art. 6(1), 60a and 102-112 of the AI Act apply directly, and duties arrive through the sectoral law."
+        reason: "It is covered by Annex I Section B law, so AI Act duties arrive through that sectoral law."
+        refs:
+          - {source: omnibus, article: "Annex I as amended", oj_page: 36, status: verified}
+          - {source: aia, article: "Art. 6(1); Art. 60a; Arts. 102-112", status: verified}
+
+  - id: B5
+    title: "Annex III use-case route"
+    question: "Is it intended for a use listed in Annex III, and does the Art. 6(3) exemption fail?"
+    outcomes:
+      - id: B5.high_risk_profiling
+        title: "High risk: Annex III use with profiling"
+        when:
+          all:
+            - {def: annex_iii_use}
+            - {fact: performs_profiling, is: true}
+        tier: high_risk
+        basis: "Annex III {annex_iii_points}"
+        applies_from: "2027-12-02"
+        duties: [provider.high_risk, deployer.high_risk]
+        reason: "It is intended for an Annex III use ({annex_iii_points}) and it profiles people, so it always stays high risk and the Art. 6(3) exemption cannot apply."
+        refs:
+          - {source: aia, article: "Art. 6(2) and (3); Annex III", status: verified}
+          - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
+      - id: B5.high_risk_no_exemption_claimed
+        title: "High risk: Annex III use, no exemption claimed"
+        when:
+          all:
+            - {def: annex_iii_use}
+            - {fact: art6_3_condition, equals: none}
+        tier: high_risk
+        basis: "Annex III {annex_iii_points}"
+        applies_from: "2027-12-02"
+        duties: [provider.high_risk, deployer.high_risk]
+        reason: "It is intended for an Annex III use ({annex_iii_points}) and the provider claims no Art. 6(3) exemption."
+        refs:
+          - {source: aia, article: "Art. 6(2); Annex III", status: verified}
+          - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
+      - id: B5.exemption_claimed
+        title: "Annex III use with a claimed Art. 6(3) exemption"
+        when:
+          all:
+            - {def: annex_iii_use}
+            - {fact: performs_profiling, is: false}
+            - {fact: art6_3_condition, not_in: [none]}
+        basis: "Annex III {annex_iii_points}"
+        applies_from: "2027-12-02"
+        reason: "It is intended for an Annex III use ({annex_iii_points}), does not profile people, and the provider claims the Art. 6(3) exemption ({art6_3_condition})."
+        evidence_requested: [art6_3_assessment]
+        human_call:
+          question: "Does the provider's documented Art. 6(3) assessment show that it does not pose a significant risk of harm to health, safety or fundamental rights?"
+          if_yes:
+            duties: [provider.art6_3_documentation]
+            summary: "Not high risk. The provider must keep the documented assessment and register the system."
+          if_no:
+            tier: high_risk
+            duties: [provider.high_risk, deployer.high_risk]
+            summary: "High risk under Annex III from 2 Dec 2027."
+        refs:
+          - {source: aia, article: "Art. 6(3) and (4); Art. 49(2)", status: verified}
+          - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
+      - id: B5.critical_infrastructure_failure_call
+        title: "Critical infrastructure: is it a safety component?"
+        when:
+          all:
+            - {def: annex_iii_critical_infrastructure}
+            - {def: non_safety_purpose}
+        basis: "Annex III point 2, critical infrastructure"
+        applies_from: "2027-12-02"
+        reason: "It is used in the management or operation of critical infrastructure, but its provider states a non-safety purpose."
+        human_call:
+          question: "Would its failure or malfunction endanger the health and safety of persons or property, making it a safety component of the critical infrastructure?"
+          if_yes:
+            tier: high_risk
+            duties: [provider.high_risk, deployer.high_risk]
+            summary: "Safety component: high risk under Annex III point 2 from 2 Dec 2027, unless an Art. 6(3) exemption holds."
+          if_no:
+            summary: "Not a safety component: Annex III point 2 does not apply."
+        refs:
+          - {source: aia, article: "Annex III, point 2", status: verified}
+          - {source: omnibus, article: "Art. 3(14) as amended", oj_page: 16, status: verified}
+          - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
+      - id: B5.existing_system
+        title: "Already on the market before 2 Dec 2027"
+        when:
+          all:
+            - any:
+                - {outcome: B5.high_risk_profiling}
+                - {outcome: B5.high_risk_no_exemption_claimed}
+                - {outcome: B5.exemption_claimed}
+                - {outcome: B5.critical_infrastructure_failure_call}
+            - {fact: placed_on_market_on, before: "2027-12-02"}
+        caveat: "Placed on the market before 2 Dec 2027, so the Annex III duties apply only if its design changes significantly after that date; the grace applies per type and model. If it is intended for use by public authorities, it must comply by 2 Aug 2030 regardless."
+        reason: "It was on the market before the Annex III duties start."
+        refs:
+          - {source: aia, article: "Art. 111(2)", status: verified}
+
+  - id: B2
+    title: "Roles: does the buyer become a provider?"
+    question: "Is the system high risk, and does the buyer brand it as its own, substantially modify it or repurpose it into a high-risk use?"
+    outcomes:
+      - id: B2.deployer_becomes_provider
+        title: "The buyer becomes the provider"
+        when:
+          all:
+            - {tier: high_risk}
+            - any:
+                - {fact: deployer_puts_own_name_or_trademark, is: true}
+                - {fact: deployer_substantially_modifies, is: true}
+                - {fact: deployer_changes_intended_purpose, is: true}
+        duties: [deployer.becomes_provider, provider.art25_cooperation]
+        reason: "The system is high risk and the buyer brands it as its own, substantially modifies it or repurposes it, so the buyer takes on the provider obligations."
+        refs:
+          - {source: aia, article: "Art. 25(1) and (2)", status: unverified}
+
+  - id: B6
+    title: "Article 50 transparency"
+    question: "Which transparency duties apply? These stack on any other tier."
+    outcomes:
+      - id: B6.disclose_ai_interaction
+        title: "Tell people they are dealing with AI"
+        when: {fact: interacts_directly_with_people, is: true}
+        roles: [provider]
+        tier: transparency
+        basis: "Art. 50"
+        applies_from: "2026-08-02"
+        duties: [provider.art50_1]
+        reason: "It interacts directly with people, so they must be told they are dealing with an AI system."
+        refs:
+          - {source: aia, article: "Art. 50(1); Art. 113", status: verified}
+      - id: B6.mark_synthetic_output
+        title: "Mark generated content"
+        when: {def: generative}
+        roles: [provider]
+        tier: transparency
+        basis: "Art. 50"
+        applies_from: "2026-08-02"
+        duties: [provider.art50_2]
+        reason: "It generates synthetic content, which the provider must mark in a machine-readable format."
+        refs:
+          - {source: aia, article: "Art. 50(2); Art. 113", status: verified}
+      - id: B6.marking_transition
+        title: "Marking transition for older generative systems"
+        when:
+          all:
+            - {as_of: {before: "2026-12-02"}}
+            - {def: generative}
+            - {fact: placed_on_market_on, before: "2026-08-02"}
+        roles: [provider]
+        caveat: "Placed on the market before 2 Aug 2026, so the Art. 50(2) marking duty applies from 2 Dec 2026."
+        reason: "Generative systems already on the market before 2 Aug 2026 have until 2 Dec 2026 for Art. 50(2) marking."
+        refs:
+          - {source: omnibus, article: "Art. 111(4) as added", oj_page: 35, status: verified}
+      - id: B6.inform_exposed_people
+        title: "Inform people exposed to emotion recognition or biometric categorisation"
+        when:
+          any:
+            - {def: emotion_recognition_system}
+            - {def: biometric_categorisation_system}
+        roles: [deployer]
+        tier: transparency
+        basis: "Art. 50"
+        applies_from: "2026-08-02"
+        duties: [deployer.art50_3]
+        reason: "It recognises emotions or categorises people from biometric data, so the deployer must inform the people exposed to it."
+        refs:
+          - {source: aia, article: "Art. 50(3); Art. 113", status: verified}
+      - id: B6.label_deepfakes
+        title: "Label deep fakes"
+        when:
+          all:
+            - {def: generative}
+            - {fact: produces_deepfakes, is: true}
+        roles: [deployer]
+        tier: transparency
+        basis: "Art. 50"
+        applies_from: "2026-08-02"
+        duties: [deployer.art50_4_deepfake]
+        reason: "The deployer uses it to make deep fakes, which must be disclosed."
+        refs:
+          - {source: aia, article: "Art. 50(4); Art. 113", status: verified}
+      - id: B6.label_public_interest_text
+        title: "Label AI text published on matters of public interest"
+        when:
+          all:
+            - {def: generative}
+            - {fact: publishes_ai_text_on_public_interest, is: true}
+        roles: [deployer]
+        tier: transparency
+        basis: "Art. 50"
+        applies_from: "2026-08-02"
+        duties: [deployer.art50_4_text]
+        reason: "The deployer publishes AI-generated text on matters of public interest without human editorial responsibility, which must be disclosed."
+        refs:
+          - {source: aia, article: "Art. 50(4); Art. 113", status: verified}
+
+  - id: B7
+    title: "General-purpose AI models"
+    question: "Does the vendor make, or substantially modify, a general-purpose AI model?"
+    outcomes:
+      - id: B7.gpai_model_provider
+        title: "General-purpose AI model provider"
+        when:
+          any:
+            - {fact: develops_gpai_model, is: true}
+            - {fact: substantially_modifies_gpai_model, is: true}
+        roles: [provider]
+        tier: gpai
+        basis: "Art. 53"
+        applies_from: "2025-08-02"
+        duties: [provider.gpai]
+        reason: "The vendor develops a general-purpose AI model, or substantially modifies one, so it carries the model provider duties."
+        refs:
+          - {source: aia, article: "Art. 3(63); Art. 53; Art. 113(b)", status: unverified}
+      - id: B7.systemic_risk
+        title: "Model with systemic risk"
+        when:
+          all:
+            - {outcome: B7.gpai_model_provider}
+            - {fact: gpai_systemic_risk, is: true}
+        roles: [provider]
+        tier: gpai_systemic
+        basis: "Art. 55"
+        applies_from: "2025-08-02"
+        duties: [provider.gpai_systemic]
+        reason: "The model has systemic risk, which adds the Art. 55 duties."
+        refs:
+          - {source: aia, article: "Art. 51; Art. 55", status: unverified}
+
+  - id: B8
+    title: "Minimal risk and AI literacy"
+    question: "Is nothing else left, and which baseline duties apply to everyone?"
+    outcomes:
+      - id: B8.minimal
+        title: "Minimal risk"
+        when:
+          not:
+            any:
+              - {tier: prohibited}
+              - {tier: high_risk}
+              - {tier: transparency}
+        tier: minimal
+        basis: "voluntary codes only"
+        reason: "No banned, high-risk or transparency rule applies, so only voluntary codes of conduct apply."
+        refs:
+          - {source: aia, article: "Art. 95", status: verified}
+      - id: B8.ai_literacy
+        title: "AI literacy"
+        when: {outcome: B0.ai_system}
+        applies_from: "2025-02-02"
+        duties: [provider.ai_literacy, deployer.ai_literacy]
+        reason: "AI literacy applies to every provider and deployer of an AI system, whatever its tier."
+        refs:
+          - {source: omnibus, article: "Art. 4(1) as replaced", oj_page: 16, status: verified}
+          - {source: aia, article: "Art. 113(a)", status: unverified}
+
+# ---------------------------------------------------------------------------
+# Flags: points for other laws, flag only (no GDPR assessment in the MVP).
+# Evaluated after the walk; they may reference any outcome.
+# ---------------------------------------------------------------------------
+flags:
+  - id: flag.gdpr_may_apply
+    when:
+      any:
+        - {outcome: B0.not_ai_system}
+        - {outcome: B1.military_defence}
+        - {outcome: B1.scientific_research}
+        - {outcome: B1.personal_use}
+    text: "Outside the AI Act (in whole or for one side), but GDPR may still apply if it processes personal data."
+    refs:
+      - {source: gdpr, article: "Art. 2", status: unverified}
+  - id: flag.gdpr_biometric
+    when:
+      all:
+        - {fact: uses_biometric_data, is: true}
+        - {fact: processes_personal_data, is: true}
+    text: "Processes biometric data. Check whether GDPR Art. 9 applies (special category data) and whether a data protection impact assessment is needed (Art. 35)."
+    refs:
+      - {source: gdpr, article: "Art. 9; Art. 35", status: unverified}
+  - id: flag.gdpr_profiling
+    when: {fact: performs_profiling, is: true}
+    text: "Profiles people. Check GDPR Art. 22 on solely automated decisions with legal or similarly significant effects, and whether a data protection impact assessment is needed (Art. 35)."
+    refs:
+      - {source: gdpr, article: "Art. 22; Art. 35", status: unverified}
+
+# ---------------------------------------------------------------------------
+# Failure impact: "how bad if it fails", reported apart from the tier.
+# Plain-language notes only, no rating.
+# ---------------------------------------------------------------------------
+failure_impact:
+  - id: impact.cyber
+    when: {fact: security_function, is: true}
+    text: "It is a security control. If it fails or is evaded, phishing, malware or fraud reach people and systems. That is a cyber risk under NIS2 (where the organisation is in scope) and GDPR Art. 32 (security of processing), whatever its AI Act tier."
+    refs:
+      - {source: nis2, article: "Art. 21", status: unverified}
+      - {source: gdpr, article: "Art. 32", status: unverified}
+  - id: impact.people
+    when: {fact: evaluates_people, is: true}
+    text: "Its errors land on individuals. A wrong score, rank or classification can cost someone a job, credit, a service or fair treatment, so test it for bias and give people a way to challenge its results."
+    refs: []
+  - id: impact.critical_infrastructure
+    when: {fact: critical_infrastructure_operator, is: true}
+    text: "It runs at a critical infrastructure operator, so a failure can spread to essential services. NIS2 incident reporting may apply."
+    refs:
+      - {source: nis2, article: "Art. 23", status: unverified}

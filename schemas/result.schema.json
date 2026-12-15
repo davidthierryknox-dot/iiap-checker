@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davidthierryknox-dot/iiap-checker/schemas/result.schema.json",
+  "title": "Evaluation result for one AI system",
+  "description": "What the evaluator returns. The headline is the legal tier and the date it starts to apply, never a score. 'final' means no human call is open and no fact that could change the result is unread.",
+  "type": "object",
+  "required": [
+    "system", "as_of", "headline", "status", "exits", "tiers", "possible_tiers", "duties",
+    "findings", "human_calls", "evidence_needed", "caveats", "flags", "failure_impact",
+    "trace", "provenance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "system": {"type": "object"},
+    "as_of": {"$ref": "#/$defs/date"},
+    "headline": {"type": "string", "minLength": 1},
+    "status": {"enum": ["final", "provisional"]},
+    "exits": {
+      "description": "Settled exits: the roles they take out of scope, and why.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["outcome", "roles", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "outcome": {"type": "string"},
+          "roles": {"type": "array", "items": {"$ref": "#/$defs/role"}},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "tiers": {
+      "description": "Settled tiers, most serious first.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tier", "label", "basis", "from", "applies_from", "applies_on_as_of"],
+        "additionalProperties": false,
+        "properties": {
+          "tier": {"type": "string"},
+          "label": {"type": "string"},
+          "basis": {"type": ["string", "null"]},
+          "from": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "applies_from": {"$ref": "#/$defs/optional_date"},
+          "applies_on_as_of": {"type": ["boolean", "null"]}
+        }
+      }
+    },
+    "possible_tiers": {
+      "description": "Tiers that depend on an open human call or an unread fact.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tier", "label", "via", "if"],
+        "additionalProperties": false,
+        "properties": {
+          "tier": {"type": "string"},
+          "label": {"type": "string"},
+          "via": {"type": "string"},
+          "if": {"type": "string"}
+        }
+      }
+    },
+    "duties": {
+      "type": "object",
+      "required": ["provider", "deployer"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"type": "array", "items": {"$ref": "#/$defs/duty"}},
+        "deployer": {"type": "array", "items": {"$ref": "#/$defs/duty"}}
+      }
+    },
+    "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "human_calls": {"type": "array", "items": {"$ref": "#/$defs/human_call"}},
+    "evidence_needed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fact", "question", "needed_by"],
+        "additionalProperties": false,
+        "properties": {
+          "fact": {"type": "string"},
+          "question": {"type": "string"},
+          "needed_by": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+        }
+      }
+    },
+    "caveats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["outcome", "text", "refs"],
+        "additionalProperties": false,
+        "properties": {
+          "outcome": {"type": "string"},
+          "text": {"type": "string"},
+          "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+        }
+      }
+    },
+    "flags": {"type": "array", "items": {"$ref": "#/$defs/note"}},
+    "failure_impact": {"type": "array", "items": {"$ref": "#/$defs/note"}},
+    "trace": {"type": "array", "items": {"$ref": "#/$defs/branch_trace"}},
+    "provenance": {
+      "type": "object",
+      "required": ["rules_version", "rules_sha256", "law", "fact_sheet_sha256", "as_of", "evaluator_version"],
+      "additionalProperties": false,
+      "properties": {
+        "rules_version": {"type": "string"},
+        "rules_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "law": {"type": "string"},
+        "fact_sheet_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "as_of": {"$ref": "#/$defs/date"},
+        "evaluator_version": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "optional_date": {"oneOf": [{"$ref": "#/$defs/date"}, {"type": "null"}]},
+    "role": {"enum": ["provider", "deployer"]},
+    "evidence": {"enum": ["documentary", "inferred", "unread"]},
+    "ref": {
+      "type": "object",
+      "required": ["source", "article", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "source": {"type": "string"},
+        "article": {"type": "string"},
+        "oj_page": {"type": "integer"},
+        "status": {"enum": ["verified", "unverified"]},
+        "note": {"type": "string"}
+      }
+    },
+    "fact_used": {
+      "type": "object",
+      "required": ["fact", "value", "evidence"],
+      "additionalProperties": false,
+      "properties": {
+        "fact": {"type": "string"},
+        "value": {},
+        "evidence": {"$ref": "#/$defs/evidence"}
+      }
+    },
+    "duty": {
+      "type": "object",
+      "required": ["id", "title", "from", "applies_from", "applies_on_as_of", "refs"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"},
+        "title": {"type": "string"},
+        "from": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "applies_from": {"$ref": "#/$defs/optional_date"},
+        "applies_on_as_of": {"type": ["boolean", "null"]},
+        "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+      }
+    },
+    "finding": {
+      "type": "object",
+      "required": [
+        "outcome", "branch", "title", "result", "reason", "tier", "roles", "applies_from",
+        "applies_on_as_of", "evidence", "facts", "depends_on", "refs", "rests_on_unverified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "outcome": {"type": "string"},
+        "branch": {"type": "string"},
+        "title": {"type": "string"},
+        "result": {"enum": ["applies", "human_call", "undetermined"]},
+        "reason": {"type": "string"},
+        "tier": {"type": ["string", "null"]},
+        "roles": {"type": "array", "items": {"$ref": "#/$defs/role"}},
+        "applies_from": {"$ref": "#/$defs/optional_date"},
+        "applies_on_as_of": {"type": ["boolean", "null"]},
+        "evidence": {"$ref": "#/$defs/evidence"},
+        "facts": {"type": "array", "items": {"$ref": "#/$defs/fact_used"}},
+        "depends_on": {"type": "array", "items": {"type": "string"}},
+        "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}},
+        "rests_on_unverified": {"type": "boolean"}
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": ["summary", "tier", "applies_from", "duties"],
+      "additionalProperties": false,
+      "properties": {
+        "summary": {"type": "string"},
+        "tier": {"type": ["string", "null"]},
+        "applies_from": {"$ref": "#/$defs/optional_date"},
+        "duties": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "human_call": {
+      "type": "object",
+      "required": [
+        "outcome", "branch", "question", "reason", "evidence", "facts", "evidence_requested",
+        "if_yes", "if_no", "refs", "rests_on_unverified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "outcome": {"type": "string"},
+        "branch": {"type": "string"},
+        "question": {"type": "string"},
+        "reason": {"type": "string"},
+        "evidence": {"$ref": "#/$defs/evidence"},
+        "facts": {"type": "array", "items": {"$ref": "#/$defs/fact_used"}},
+        "evidence_requested": {"type": "array", "items": {"$ref": "#/$defs/fact_used"}},
+        "if_yes": {"$ref": "#/$defs/answer"},
+        "if_no": {"$ref": "#/$defs/answer"},
+        "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}},
+        "rests_on_unverified": {"type": "boolean"}
+      }
+    },
+    "note": {
+      "type": "object",
+      "required": ["id", "result", "text", "missing", "refs"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"},
+        "result": {"enum": ["applies", "possible"]},
+        "text": {"type": "string"},
+        "missing": {"type": "array", "items": {"type": "string"}},
+        "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+      }
+    },
+    "branch_trace": {
+      "type": "object",
+      "required": ["branch", "title", "reached", "outcomes"],
+      "additionalProperties": false,
+      "properties": {
+        "branch": {"type": "string"},
+        "title": {"type": "string"},
+        "reached": {"type": "boolean"},
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "result", "facts", "depends_on"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"type": "string"},
+              "result": {"enum": ["true", "false", "unknown", "human_call", "skipped", "not reached"]},
+              "facts": {"type": "object"},
+              "depends_on": {"type": "array", "items": {"type": "string"}}
+            }
+          }
+        }
+      }
+    }
+  }
+}

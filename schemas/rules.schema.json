@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davidthierryknox-dot/iiap-checker/schemas/rules.schema.json",
+  "title": "IIAP Checker rules file",
+  "description": "Shape of rules/eu_ai_act.yaml. Every front end validates the rules file against this schema before reading it. Cross-references (facts, outcomes, duties, tiers) are checked by the loader.",
+  "type": "object",
+  "required": ["meta", "sources", "tiers", "facts", "definitions", "duties", "branches", "flags", "failure_impact"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["rules_version", "law", "last_checked", "walk_order"],
+      "additionalProperties": false,
+      "properties": {
+        "rules_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "law": {"type": "string", "minLength": 1},
+        "last_checked": {"$ref": "#/$defs/date"},
+        "walk_order": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/branch_id"},
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/slug"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "eli"],
+        "additionalProperties": false,
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "eli": {"type": "string", "minLength": 1},
+          "oj": {"type": "string"}
+        }
+      }
+    },
+    "tiers": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/slug"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["label", "rank"],
+        "additionalProperties": false,
+        "properties": {
+          "label": {"type": "string", "minLength": 1},
+          "rank": {"type": "integer", "minimum": 0},
+          "exit": {"type": "boolean"}
+        }
+      }
+    },
+    "facts": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/slug"},
+      "additionalProperties": {"$ref": "#/$defs/fact"}
+    },
+    "definitions": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/slug"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["description", "when"],
+        "additionalProperties": false,
+        "properties": {
+          "description": {"type": "string", "minLength": 1},
+          "when": {"$ref": "#/$defs/condition"}
+        }
+      }
+    },
+    "duties": {
+      "type": "object",
+      "propertyNames": {"pattern": "^(provider|deployer)\\.[a-z0-9_]+$"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["role", "title", "refs"],
+        "additionalProperties": false,
+        "properties": {
+          "role": {"$ref": "#/$defs/role"},
+          "title": {"type": "string", "minLength": 1},
+          "applies_from": {"$ref": "#/$defs/date"},
+          "refs": {"$ref": "#/$defs/refs"}
+        }
+      }
+    },
+    "branches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/branch"}
+    },
+    "flags": {"type": "array", "items": {"$ref": "#/$defs/note"}},
+    "failure_impact": {"type": "array", "items": {"$ref": "#/$defs/note"}}
+  },
+  "$defs": {
+    "slug": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date"},
+    "role": {"enum": ["provider", "deployer"]},
+    "roles": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/role"},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "branch_id": {"type": "string", "pattern": "^B[0-9]+$"},
+    "outcome_id": {"type": "string", "pattern": "^B[0-9]+\\.[a-z0-9_]+$"},
+    "duty_id": {"type": "string", "pattern": "^(provider|deployer)\\.[a-z0-9_]+$"},
+    "ref": {
+      "description": "A legal reference. 'verified' means checked against the Official Journal text; oj_page is the page in the source's OJ publication.",
+      "type": "object",
+      "required": ["source", "article", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "source": {"$ref": "#/$defs/slug"},
+        "article": {"type": "string", "minLength": 1},
+        "oj_page": {"type": "integer", "minimum": 1},
+        "status": {"enum": ["verified", "unverified"]},
+        "note": {"type": "string"}
+      }
+    },
+    "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}},
+    "fact": {
+      "type": "object",
+      "required": ["type", "question"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["bool", "enum", "list", "date", "text"]},
+        "question": {"type": "string", "minLength": 1},
+        "values": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {"type": "string", "minLength": 1}
+        }
+      },
+      "if": {"properties": {"type": {"enum": ["enum", "list"]}}},
+      "then": {"required": ["values"]},
+      "else": {"not": {"required": ["values"]}}
+    },
+    "condition": {
+      "description": "A condition. Connectives: all, any, not, always. References: def (a definition), outcome (an earlier outcome applies), tier (an earlier outcome reached this tier), as_of (the assessment date). Otherwise a leaf test on one fact.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["all"],
+          "additionalProperties": false,
+          "properties": {"all": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/condition"}}}
+        },
+        {
+          "type": "object",
+          "required": ["any"],
+          "additionalProperties": false,
+          "properties": {"any": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/condition"}}}
+        },
+        {
+          "type": "object",
+          "required": ["not"],
+          "additionalProperties": false,
+          "properties": {"not": {"$ref": "#/$defs/condition"}}
+        },
+        {
+          "type": "object",
+          "required": ["always"],
+          "additionalProperties": false,
+          "properties": {"always": {"const": true}}
+        },
+        {
+          "type": "object",
+          "required": ["def"],
+          "additionalProperties": false,
+          "properties": {"def": {"$ref": "#/$defs/slug"}}
+        },
+        {
+          "type": "object",
+          "required": ["outcome"],
+          "additionalProperties": false,
+          "properties": {"outcome": {"$ref": "#/$defs/outcome_id"}}
+        },
+        {
+          "type": "object",
+          "required": ["tier"],
+          "additionalProperties": false,
+          "properties": {"tier": {"$ref": "#/$defs/slug"}}
+        },
+        {
+          "type": "object",
+          "required": ["as_of"],
+          "additionalProperties": false,
+          "properties": {"as_of": {"$ref": "#/$defs/date_test"}}
+        },
+        {"$ref": "#/$defs/fact_test"}
+      ]
+    },
+    "date_test": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "before": {"$ref": "#/$defs/date"},
+        "on_or_after": {"$ref": "#/$defs/date"}
+      }
+    },
+    "fact_test": {
+      "description": "A test on one fact, with exactly one operator.",
+      "type": "object",
+      "required": ["fact"],
+      "minProperties": 2,
+      "maxProperties": 2,
+      "additionalProperties": false,
+      "properties": {
+        "fact": {"$ref": "#/$defs/slug"},
+        "is": {"type": "boolean"},
+        "equals": {"type": "string"},
+        "in": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "not_in": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "contains_any": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "is_empty": {"type": "boolean"},
+        "before": {"$ref": "#/$defs/date"},
+        "on_or_after": {"$ref": "#/$defs/date"}
+      }
+    },
+    "effect": {
+      "description": "What an answer to a human call leads to.",
+      "type": "object",
+      "required": ["summary"],
+      "additionalProperties": false,
+      "properties": {
+        "tier": {"$ref": "#/$defs/slug"},
+        "applies_from": {"$ref": "#/$defs/date"},
+        "duties": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/duty_id"}},
+        "exit": {"$ref": "#/$defs/roles"},
+        "caveat": {"type": "string"},
+        "summary": {"type": "string", "minLength": 1}
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "required": ["id", "title", "when", "reason", "refs"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/outcome_id"},
+        "title": {"type": "string", "minLength": 1},
+        "when": {"$ref": "#/$defs/condition"},
+        "roles": {"$ref": "#/$defs/roles"},
+        "tier": {"$ref": "#/$defs/slug"},
+        "basis": {"type": "string", "minLength": 1},
+        "applies_from": {"$ref": "#/$defs/date"},
+        "duties": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/duty_id"}},
+        "exit": {"$ref": "#/$defs/roles"},
+        "caveat": {"type": "string", "minLength": 1},
+        "reason": {"type": "string", "minLength": 1},
+        "evidence_requested": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/slug"}},
+        "human_call": {
+          "type": "object",
+          "required": ["question", "if_yes", "if_no"],
+          "additionalProperties": false,
+          "properties": {
+            "question": {"type": "string", "minLength": 1},
+            "if_yes": {"$ref": "#/$defs/effect"},
+            "if_no": {"$ref": "#/$defs/effect"}
+          }
+        },
+        "refs": {"$ref": "#/$defs/refs"}
+      },
+      "if": {"required": ["human_call"]},
+      "then": {
+        "not": {
+          "anyOf": [
+            {"required": ["tier"]},
+            {"required": ["duties"]},
+            {"required": ["exit"]},
+            {"required": ["caveat"]}
+          ]
+        }
+      }
+    },
+    "branch": {
+      "type": "object",
+      "required": ["id", "title", "question", "outcomes"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/branch_id"},
+        "title": {"type": "string", "minLength": 1},
+        "question": {"type": "string", "minLength": 1},
+        "outcomes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/outcome"}}
+      }
+    },
+    "note": {
+      "description": "A flag or failure-impact note, reported apart from the tier.",
+      "type": "object",
+      "required": ["id", "when", "text", "refs"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z]+\\.[a-z0-9_]+$"},
+        "when": {"$ref": "#/$defs/condition"},
+        "text": {"type": "string", "minLength": 1},
+        "refs": {"$ref": "#/$defs/refs"}
+      }
+    }
+  }
+}
