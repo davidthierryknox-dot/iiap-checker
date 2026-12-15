@@ -1,0 +1,19 @@
+case: "Shop cameras score shoppers' emotions at the till to push upsells"
+brief_expects: >-
+  human_call on B3 manipulation; transparency duty to inform shoppers; GDPR
+  biometric data flag. Agreed with Dave on 15 Dec 2026: also high risk via
+  Annex III 1(c) emotion recognition, from 2 Dec 2027.
+status: provisional
+headline_contains: ["High risk", "1(c) emotion recognition", "2 Dec 2027", "could be Prohibited"]
+exactly:
+  tiers: [high_risk, transparency]
+  human_calls: [B3.manipulation]
+  evidence_needed: []
+must_include:
+  possible_tiers: [prohibited]
+  outcomes: [B5.high_risk_profiling, B6.inform_exposed_people]
+  duties: [deployer.art50_3, provider.high_risk, deployer.high_risk]
+  flags: [flag.gdpr_biometric]
+  caveats: [B5.existing_system]
+must_not_include:
+  outcomes: [B3.emotion_at_work_or_school]

@@ -1,0 +1,196 @@
+{
+  "system": {
+    "name": "Website assistant with loan eligibility check",
+    "provider": "Example Conversational AI BV (fictional)",
+    "deployer": "Example Bank SA (fictional)",
+    "description": "Synthetic fixture for the variant of test case 3 in the brief. The same bank chatbot also checks whether a visitor is eligible for a personal loan and tells them the outcome."
+  },
+  "as_of": "2026-12-15",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "Answers are written by a large language model, grounded in the bank's published FAQ pages."
+      }
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "The assistant replies to visitors directly, around the clock."
+      }
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A customer service tool for a bank."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "In live use on a public website."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is a bank using it in its business."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "Visitors give their income, debts and spending for the loan check."
+    },
+    "evaluates_people": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Loan module addendum (synthetic)",
+        "location": "p. 2",
+        "quote": "The assistant asks about income, debts and spending and tells the visitor whether they are eligible for a personal loan."
+      }
+    },
+    "performs_profiling": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "Assessing eligibility from income, debts and spending evaluates the visitor's economic situation. That is profiling as defined in GDPR Art. 4(4).",
+      "based_on": ["Loan module addendum (synthetic)"]
+    },
+    "may_manipulate_behaviour": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It answers from approved content and gives an eligibility result; nothing points to manipulative techniques."
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It applies the same eligibility rules to every visitor."
+    },
+    "social_scoring": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The result is used only for the loan applied for."
+    },
+    "predicts_crime_from_profiling_only": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It assesses loan eligibility, not offending."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text chat only."
+    },
+    "uses_biometric_data": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text chat only; no voice, image or video input."
+    },
+    "generates_synthetic_content": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "Answers are written by a large language model, grounded in the bank's published FAQ pages."
+      }
+    },
+    "can_generate_intimate_imagery_or_csam": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text-only output behind a grounding layer; it cannot produce images, video or audio."
+    },
+    "deployer_uses_for_intimate_or_csam": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The bank uses it for FAQs and loan eligibility only."
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or part of one, under the Annex I product-safety laws."
+    },
+    "annex_iii_points": {
+      "value": ["5b"],
+      "evidence": "inferred",
+      "reasoning": "Deciding whether a visitor is eligible for a loan evaluates their creditworthiness, which matches Annex III point 5(b).",
+      "based_on": ["Loan module addendum (synthetic)"]
+    },
+    "art6_3_condition": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "The vendor's documents claim no Art. 6(3) exemption."
+    },
+    "placed_on_market_on": {
+      "value": "2025-10-01",
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 4",
+        "quote": "Live on the bank's website since 1 October 2025."
+      }
+    },
+    "deployer_puts_own_name_or_trademark": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Synthetic fixture: the chat window shows the vendor's product name and logo."
+    },
+    "deployer_substantially_modifies": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The bank configures its FAQ content and loan rules in the product's settings only."
+    },
+    "deployer_changes_intended_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The vendor sells the loan module for this purpose."
+    },
+    "interacts_directly_with_people": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "A chat window on every page of the bank's public website."
+      }
+    },
+    "produces_deepfakes": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text only."
+    },
+    "publishes_ai_text_on_public_interest": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It answers individual visitors; it does not publish text to inform the public on matters of public interest."
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 3, Architecture",
+        "quote": "Built on a general-purpose model licensed from a third-party model provider."
+      }
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The vendor uses the licensed model with retrieval and prompts, without fine-tuning."
+    },
+    "security_function": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A customer service tool, not a security control."
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Synthetic fixture: the bank is assumed not to be designated as a critical entity."
+    }
+  }
+}

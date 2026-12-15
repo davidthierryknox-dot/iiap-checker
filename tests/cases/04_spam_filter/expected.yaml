@@ -1,0 +1,14 @@
+case: "Email spam filter in a company inbox"
+brief_expects: "Minimal risk; separate failure-impact note on cyber risk."
+status: final
+headline_contains: ["Minimal risk"]
+exactly:
+  tiers: [minimal]
+  human_calls: []
+  evidence_needed: []
+  failure_impact: [impact.cyber]
+must_include:
+  outcomes: [B8.minimal, B8.ai_literacy]
+  duties: [provider.ai_literacy, deployer.ai_literacy]
+must_not_include:
+  duties: [provider.art50_1, provider.art50_2, deployer.art50_3, provider.high_risk, deployer.high_risk]
