@@ -1,0 +1,8 @@
+{
+ "id": "S043",
+ "role": "Provider",
+ "intended_use": "Provide an AI that extracts facial features from user‑generated video content to create a commercial biometric database for product personalization",
+ "system_type": "User‑video facial feature extractor",
+ "input_data": "Uploaded videos, frame timestamps, user profile data, device metadata",
+ "domain": "E‑commerce"
+}

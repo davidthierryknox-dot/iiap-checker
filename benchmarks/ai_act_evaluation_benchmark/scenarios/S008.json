@@ -1,0 +1,8 @@
+{
+ "id": "S008",
+ "role": "Deployer",
+ "intended_use": "Run a social media filter that embeds subliminal emojis to increase engagement with sponsored posts",
+ "system_type": "Subliminal emoji insertion tool",
+ "input_data": "Post content, user interaction data, follower demographics, ad targeting parameters",
+ "domain": "Social media"
+}

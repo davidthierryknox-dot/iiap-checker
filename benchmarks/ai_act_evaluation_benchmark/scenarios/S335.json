@@ -1,0 +1,8 @@
+{
+ "id": "S335",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple garden layout suggestions based on user‑selected plot dimensions",
+ "system_type": "Rule‑based layout advisor",
+ "input_data": "User plot dimensions, public garden design patterns",
+ "domain": "Gardening"
+}

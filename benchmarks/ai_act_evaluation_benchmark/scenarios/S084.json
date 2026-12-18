@@ -1,0 +1,8 @@
+{
+ "id": "S084",
+ "role": "Deployer",
+ "intended_use": "AI that manages water distribution network pressure to prevent pipe bursts, acting as a safety component under the Water Framework Directive",
+ "system_type": "Water supply safety AI",
+ "input_data": "Pressure sensor readings, flow rates, weather forecasts",
+ "domain": "Management and operation of critical infrastructure"
+}

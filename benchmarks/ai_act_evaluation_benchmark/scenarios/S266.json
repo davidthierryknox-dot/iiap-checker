@@ -1,0 +1,8 @@
+{
+ "id": "S266",
+ "role": "Provider",
+ "intended_use": "AI that creates basic infographic layouts from user‑provided statistics",
+ "system_type": "Template‑based infographic generator",
+ "input_data": "User statistics, public icon sets",
+ "domain": "Data visualisation"
+}

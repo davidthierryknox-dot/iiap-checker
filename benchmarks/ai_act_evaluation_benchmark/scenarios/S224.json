@@ -1,0 +1,8 @@
+{
+ "id": "S224",
+ "role": "Deployer",
+ "intended_use": "AI‑driven personal study‑plan generator for students",
+ "system_type": "Adaptive scheduling engine",
+ "input_data": "Public curriculum outlines, anonymised student performance data",
+ "domain": "Education"
+}

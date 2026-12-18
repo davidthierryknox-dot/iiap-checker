@@ -1,0 +1,8 @@
+{
+ "id": "S307",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic pet feeding schedule suggestions based on pet type and age entered by the user",
+ "system_type": "Rule‑based scheduler",
+ "input_data": "User pet type and age, public feeding guidelines",
+ "domain": "Pet care"
+}

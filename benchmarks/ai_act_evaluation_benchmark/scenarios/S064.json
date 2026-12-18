@@ -1,0 +1,8 @@
+{
+ "id": "S064",
+ "role": "Deployer",
+ "intended_use": "Run a public‑park AI that identifies every visitor in real time to generate demographic analytics for city planners and advertisers",
+ "system_type": "Real‑time park visitor identification system",
+ "input_data": "Outdoor camera feeds, facial feature data, location tags, timestamps",
+ "domain": "Public spaces"
+}

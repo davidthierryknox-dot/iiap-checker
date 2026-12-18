@@ -1,0 +1,8 @@
+{
+ "id": "S091",
+ "role": "Provider",
+ "intended_use": "AI that assesses health risks of migrants entering the EU, influencing border‑control decisions",
+ "system_type": "Migration health‑risk assessment AI",
+ "input_data": "Medical records, travel history, epidemiological data",
+ "domain": "Migration, asylum and border‑control management"
+}

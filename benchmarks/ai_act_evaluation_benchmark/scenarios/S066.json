@@ -1,0 +1,8 @@
+{
+ "id": "S066",
+ "role": "Deployer",
+ "intended_use": "Deploy a city‑traffic AI that uses remote biometric identification to monitor drivers and sell driver‑profile data to insurance companies",
+ "system_type": "Real‑time driver biometric monitoring system",
+ "input_data": "Road‑side camera footage, facial images, vehicle registration data, timestamps",
+ "domain": "Transportation"
+}

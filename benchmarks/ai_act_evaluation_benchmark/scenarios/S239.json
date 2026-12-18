@@ -1,0 +1,8 @@
+{
+ "id": "S239",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for community‑center art‑exhibition spaces",
+ "system_type": "Reservation demand predictor",
+ "input_data": "Public exhibition booking data, anonymised attendance records, local event calendars",
+ "domain": "Culture"
+}

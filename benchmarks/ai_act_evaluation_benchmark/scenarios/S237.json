@@ -1,0 +1,8 @@
+{
+ "id": "S237",
+ "role": "Provider",
+ "intended_use": "Tool that forecasts short‑term demand for municipal water‑distribution maintenance",
+ "system_type": "Predictive maintenance scheduler",
+ "input_data": "Public water‑network sensor data, anonymised consumption patterns, weather forecasts",
+ "domain": "Utilities"
+}

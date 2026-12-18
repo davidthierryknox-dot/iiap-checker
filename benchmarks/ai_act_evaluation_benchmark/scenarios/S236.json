@@ -1,0 +1,8 @@
+{
+ "id": "S236",
+ "role": "Deployer",
+ "intended_use": "AI‑driven personal mindfulness coach that offers non‑clinical guidance",
+ "system_type": "Recommendation engine",
+ "input_data": "Anonymised user mood logs, public mindfulness research",
+ "domain": "Health & Wellness"
+}

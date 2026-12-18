@@ -1,0 +1,8 @@
+{
+ "id": "S303",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple recipe scaling based on desired serving size entered by the user",
+ "system_type": "Rule‑based scaling tool",
+ "input_data": "User recipe and serving size, public ingredient ratios",
+ "domain": "Cooking"
+}

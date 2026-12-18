@@ -1,0 +1,8 @@
+{
+ "id": "S334",
+ "role": "Provider",
+ "intended_use": "AI that generates short email signature blocks from user‑provided contact details",
+ "system_type": "Template‑based signature generator",
+ "input_data": "User contact details, public signature templates",
+ "domain": "Productivity"
+}

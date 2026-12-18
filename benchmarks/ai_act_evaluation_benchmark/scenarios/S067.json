@@ -1,0 +1,8 @@
+{
+ "id": "S067",
+ "role": "Provider",
+ "intended_use": "Offer a public‑library AI that scans visitors’ faces in real time to infer reading preferences and push targeted book recommendations",
+ "system_type": "Real‑time library visitor profiling system",
+ "input_data": "Entrance camera video, facial embeddings, borrowing history, demographic data",
+ "domain": "Public services"
+}

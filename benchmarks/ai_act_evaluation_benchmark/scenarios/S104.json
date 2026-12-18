@@ -1,0 +1,8 @@
+{
+ "id": "S104",
+ "role": "Deployer",
+ "intended_use": "AI that evaluates student learning outcomes and automatically adjusts curriculum pathways",
+ "system_type": "Adaptive learning outcome AI",
+ "input_data": "Assessment scores, interaction logs, learning analytics",
+ "domain": "Education and vocational training"
+}

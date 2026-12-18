@@ -1,0 +1,8 @@
+{
+ "id": "S111",
+ "role": "Provider",
+ "intended_use": "AI system that monitors and controls water treatment plant chemical dosing to prevent contamination, acting as a safety component",
+ "system_type": "Water treatment safety AI",
+ "input_data": "Chemical concentration sensors, flow rates, water quality metrics",
+ "domain": "Management and operation of critical infrastructure"
+}

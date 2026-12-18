@@ -1,0 +1,8 @@
+{
+ "id": "S188",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced resume formatting assistant that suggests layout improvements",
+ "system_type": "Template recommendation engine",
+ "input_data": "Public resume templates, anonymised user drafts",
+ "domain": "Career Services"
+}

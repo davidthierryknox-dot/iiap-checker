@@ -1,0 +1,8 @@
+{
+ "id": "S190",
+ "role": "Deployer",
+ "intended_use": "AI‑driven personal reading recommender for e‑book platforms",
+ "system_type": "Collaborative filtering engine",
+ "input_data": "Public book metadata, anonymised reading histories",
+ "domain": "Publishing"
+}

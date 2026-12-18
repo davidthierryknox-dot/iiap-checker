@@ -1,0 +1,8 @@
+{
+ "id": "S255",
+ "role": "Deployer",
+ "intended_use": "AI that suggests board game strategies for casual players",
+ "system_type": "Rule‑based strategy suggester",
+ "input_data": "User game state description, public game rulebooks",
+ "domain": "Gaming"
+}

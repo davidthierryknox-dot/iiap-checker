@@ -1,0 +1,8 @@
+{
+ "id": "S088",
+ "role": "Deployer",
+ "intended_use": "AI system that triages emergency medical calls, prioritising patients based on symptom analysis",
+ "system_type": "Emergency call triage AI",
+ "input_data": "Voice recordings, caller location, medical history",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

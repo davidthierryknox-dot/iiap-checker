@@ -1,0 +1,8 @@
+{
+ "id": "S056",
+ "role": "Deployer",
+ "intended_use": "Run a recruitment AI that filters candidates based on inferred religious beliefs derived from facial features",
+ "system_type": "Religious belief biometric classifier",
+ "input_data": "Video interview recordings, facial landmark data, CV data, location",
+ "domain": "Human resources"
+}

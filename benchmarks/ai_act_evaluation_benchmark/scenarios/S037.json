@@ -1,0 +1,8 @@
+{
+ "id": "S037",
+ "role": "Provider",
+ "intended_use": "Provide a facial‑image scraper that continuously harvests public photos from social networks to enlarge a commercial facial‑recognition database",
+ "system_type": "Automated facial data aggregation service",
+ "input_data": "Publicly posted images, metadata, geotags, user profile information",
+ "domain": "Marketing"
+}

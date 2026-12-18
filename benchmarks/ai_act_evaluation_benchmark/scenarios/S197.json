@@ -1,0 +1,8 @@
+{
+ "id": "S197",
+ "role": "Provider",
+ "intended_use": "Tool that analyses public sentiment on product reviews to provide manufacturers with insights",
+ "system_type": "Sentiment aggregation platform",
+ "input_data": "Public product review texts, anonymised rating data",
+ "domain": "Manufacturing"
+}

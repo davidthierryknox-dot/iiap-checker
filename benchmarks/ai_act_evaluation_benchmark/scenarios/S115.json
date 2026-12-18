@@ -1,0 +1,8 @@
+{
+ "id": "S115",
+ "role": "Provider",
+ "intended_use": "AI system that assists law‑enforcement officers in evaluating the reliability of CCTV footage as evidence",
+ "system_type": "CCTV evidence reliability AI",
+ "input_data": "Video metadata, timestamps, chain‑of‑custody logs",
+ "domain": "Law enforcement"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S154",
+ "role": "Deployer",
+ "intended_use": "AI that profiles individuals for law‑enforcement investigations based on social media activity and location data",
+ "system_type": "Social‑media profiling AI",
+ "input_data": "Posts, likes, check‑ins, device geolocation",
+ "domain": "Law enforcement"
+}

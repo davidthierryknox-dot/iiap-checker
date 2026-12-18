@@ -1,0 +1,8 @@
+{
+ "id": "S165",
+ "role": "Provider",
+ "intended_use": "System that predicts parking space availability in city centres for drivers",
+ "system_type": "Real‑time occupancy predictor",
+ "input_data": "Public parking sensor feeds, anonymised historical occupancy data",
+ "domain": "Urban Mobility"
+}

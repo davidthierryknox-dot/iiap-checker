@@ -1,0 +1,8 @@
+{
+ "id": "S099",
+ "role": "Provider",
+ "intended_use": "Remote biometric identification AI deployed at border checkpoints to identify persons of interest in real time",
+ "system_type": "Border‑control facial recognition AI",
+ "input_data": "CCTV video, facial images, passport photo databases, geolocation data",
+ "domain": "Migration, asylum and border‑control management"
+}

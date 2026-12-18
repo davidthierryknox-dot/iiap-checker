@@ -1,0 +1,8 @@
+{
+ "id": "S161",
+ "role": "Provider",
+ "intended_use": "Tool that forecasts agricultural yield for small farms to aid planning, not used for insurance underwriting",
+ "system_type": "Time‑series forecasting model",
+ "input_data": "Open satellite imagery, weather forecasts, anonymised farm production records",
+ "domain": "Agriculture"
+}

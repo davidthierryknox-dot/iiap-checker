@@ -1,0 +1,8 @@
+{
+ "id": "S125",
+ "role": "Provider",
+ "intended_use": "AI system that controls the pressure valves of a natural‑gas distribution network to prevent over‑pressurisation",
+ "system_type": "Gas network pressure control AI",
+ "input_data": "Pressure sensor data, flow rates, demand forecasts",
+ "domain": "Management and operation of critical infrastructure"
+}

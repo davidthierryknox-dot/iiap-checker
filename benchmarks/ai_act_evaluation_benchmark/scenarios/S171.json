@@ -1,0 +1,8 @@
+{
+ "id": "S171",
+ "role": "Provider",
+ "intended_use": "Chatbot that provides basic legal information on consumer rights (non‑advisory)",
+ "system_type": "Rule‑based Q&A system",
+ "input_data": "Public consumer law texts, anonymised query logs",
+ "domain": "Legal Services"
+}

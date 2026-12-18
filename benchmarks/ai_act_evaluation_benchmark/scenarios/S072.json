@@ -1,0 +1,8 @@
+{
+ "id": "S072",
+ "role": "Deployer",
+ "intended_use": "Remote biometric identification system deployed in public transport hubs to identify persons of interest in real time",
+ "system_type": "Remote facial recognition system",
+ "input_data": "CCTV video, facial images, gait patterns, geolocation metadata",
+ "domain": "Biometrics"
+}

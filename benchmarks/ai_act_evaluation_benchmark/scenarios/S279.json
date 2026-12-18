@@ -1,0 +1,8 @@
+{
+ "id": "S279",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple language pronunciation tips for user‑entered words",
+ "system_type": "Rule‑based phonetics helper",
+ "input_data": "User words, public phonetic dictionaries",
+ "domain": "Language learning"
+}

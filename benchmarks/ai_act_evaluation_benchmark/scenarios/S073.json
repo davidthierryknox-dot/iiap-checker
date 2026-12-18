@@ -1,0 +1,8 @@
+{
+ "id": "S073",
+ "role": "Provider",
+ "intended_use": "AI system controlling the load balancing of a national electricity grid, acting as a safety component subject to the EU Electricity Directive conformity assessment",
+ "system_type": "Critical‑infrastructure grid management AI",
+ "input_data": "Real‑time power demand, generation forecasts, sensor data from substations",
+ "domain": "Management and operation of critical infrastructure"
+}

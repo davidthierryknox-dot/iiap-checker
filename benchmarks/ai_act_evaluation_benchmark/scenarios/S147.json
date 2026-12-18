@@ -1,0 +1,8 @@
+{
+ "id": "S147",
+ "role": "Provider",
+ "intended_use": "AI safety component for automated emergency shutdown of industrial chemical reactors, subject to EU chemical safety conformity assessment",
+ "system_type": "Chemical reactor emergency shutdown AI",
+ "input_data": "Temperature, pressure, gas concentration sensors",
+ "domain": "Product safety AI systems"
+}

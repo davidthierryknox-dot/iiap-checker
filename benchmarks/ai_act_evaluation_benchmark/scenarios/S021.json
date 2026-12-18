@@ -1,0 +1,8 @@
+{
+ "id": "S021",
+ "role": "Provider",
+ "intended_use": "Sell a recruitment AI that gives lower ranking to candidates with certain social media habits, affecting job offers",
+ "system_type": "Social behaviour classification tool",
+ "input_data": "LinkedIn activity, personal posts, network size, location data",
+ "domain": "Human resources"
+}

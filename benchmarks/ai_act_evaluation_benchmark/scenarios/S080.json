@@ -1,0 +1,8 @@
+{
+ "id": "S080",
+ "role": "Deployer",
+ "intended_use": "AI system that manipulates social media content to influence voting behaviour in an election",
+ "system_type": "Election influence AI",
+ "input_data": "User profiles, political sentiment analysis, content recommendation algorithms",
+ "domain": "Administration of justice and democratic processes"
+}

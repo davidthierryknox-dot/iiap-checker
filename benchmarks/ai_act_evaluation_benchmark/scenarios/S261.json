@@ -1,0 +1,8 @@
+{
+ "id": "S261",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic language learning flashcards based on user‑chosen vocabulary",
+ "system_type": "Rule‑based flashcard creator",
+ "input_data": "User vocabulary list, public bilingual word lists",
+ "domain": "Education"
+}

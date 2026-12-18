@@ -1,0 +1,8 @@
+{
+ "id": "S032",
+ "role": "Deployer",
+ "intended_use": "Run an employment screening tool that estimates future criminal behaviour of applicants based on facial micro‑expressions",
+ "system_type": "Facial micro‑expression crime risk assessor",
+ "input_data": "Interview video recordings, facial landmark data, demographic information, prior convictions",
+ "domain": "Human resources"
+}

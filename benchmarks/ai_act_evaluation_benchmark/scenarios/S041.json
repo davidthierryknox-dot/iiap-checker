@@ -1,0 +1,8 @@
+{
+ "id": "S041",
+ "role": "Provider",
+ "intended_use": "Offer a tourism‑promotion platform that harvests tourists’ facial photos from travel blogs to enrich a facial‑recognition database for future marketing",
+ "system_type": "Travel photo facial data scraper",
+ "input_data": "Blog images, GPS tags, user comments, travel dates",
+ "domain": "Tourism"
+}

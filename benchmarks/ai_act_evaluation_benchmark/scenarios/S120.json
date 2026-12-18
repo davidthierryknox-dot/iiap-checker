@@ -1,0 +1,8 @@
+{
+ "id": "S120",
+ "role": "Deployer",
+ "intended_use": "AI that determines eligibility for disability benefits by analysing medical reports and income data",
+ "system_type": "Disability benefit eligibility AI",
+ "input_data": "Medical certificates, income statements, employment history",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

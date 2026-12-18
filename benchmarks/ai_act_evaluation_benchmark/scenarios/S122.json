@@ -1,0 +1,8 @@
+{
+ "id": "S122",
+ "role": "Deployer",
+ "intended_use": "AI that manipulates online news feeds to sway public opinion ahead of a referendum",
+ "system_type": "Referendum influence AI",
+ "input_data": "User browsing history, sentiment analysis, content recommendation algorithms",
+ "domain": "Administration of justice and democratic processes"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S039",
+ "role": "Provider",
+ "intended_use": "Sell a social‑media monitoring tool that scrapes user‑uploaded photos to create a cross‑platform facial‑recognition repository for targeted advertising",
+ "system_type": "Cross‑platform facial image harvesting system",
+ "input_data": "User photos, hashtags, upload timestamps, device identifiers",
+ "domain": "Advertising"
+}

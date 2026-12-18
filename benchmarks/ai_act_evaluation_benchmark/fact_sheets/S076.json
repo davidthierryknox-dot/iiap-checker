@@ -1,0 +1,191 @@
+{
+ "system": {
+  "name": "Public assistance eligibility AI",
+  "provider": "Vendor (unspecified)",
+  "deployer": "Scenario deployer (fictional)",
+  "description": "AI tool that evaluates eligibility for social housing benefits, calculating entitlement and potential revocation"
+ },
+ "as_of": "2026-12-18",
+ "facts": {
+  "infers_outputs": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Described as an AI system (Public assistance eligibility AI) that derives its outputs from data (Income statements, household composition, rental market data) rather than from hand-written rules."
+  },
+  "operates_with_autonomy": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "The description presents it as running on its inputs without a person directing each output."
+  },
+  "exclusive_military_defence_use": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "A civilian use in the Access to and enjoyment of essential private services and essential public services and benefits domain; nothing suggests exclusive military, defence or national security use."
+  },
+  "sole_purpose_scientific_research": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Described for operational use, not developed solely for scientific research."
+  },
+  "purely_personal_use": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The deployer is an organisation using it in a professional or commercial activity, not a private individual."
+  },
+  "processes_personal_data": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Its inputs (Income statements, household composition, rental market data) relate to identifiable people."
+  },
+  "evaluates_people": {
+   "value": true,
+   "evidence": "documentary",
+   "source": {
+    "document": "Scenario S076",
+    "location": "intended_use",
+    "quote": "evaluates eligibility"
+   }
+  },
+  "performs_profiling": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Income and household data are used to evaluate economic situation."
+  },
+  "may_manipulate_behaviour": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The intended use describes no subliminal, manipulative or deceptive technique to change what people decide."
+  },
+  "targets_vulnerable_groups": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description does not target or exploit people because of age, disability or social or economic situation."
+  },
+  "social_scoring": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not score people over time on social behaviour or personal characteristics to decide how they are treated."
+  },
+  "predicts_crime_from_profiling_only": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not assess anyone's risk of committing a criminal offence."
+  },
+  "builds_face_database_by_untargeted_scraping": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not build a facial recognition database from untargeted scraping of internet or CCTV images."
+  },
+  "uses_biometric_data": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The inputs (Income statements, household composition, rental market data) include no facial images, voice, gait or fingerprints processed as biometric data."
+  },
+  "emotion_recognition": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description does not say it identifies or infers people's emotions or intentions."
+  },
+  "biometric_categorisation": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not sort people into categories based on biometric data."
+  },
+  "realtime_remote_biometric_id_for_policing": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "No real-time remote biometric identification for law enforcement is described."
+  },
+  "generates_synthetic_content": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Its outputs are scores, decisions, targeting or control actions, not generated image, audio, video or text content."
+  },
+  "can_generate_intimate_imagery_or_csam": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing in the description suggests it can generate realistic intimate imagery of a person or CSAM."
+  },
+  "deployer_uses_for_intimate_or_csam": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The described use has nothing to do with intimate imagery or CSAM."
+  },
+  "annex_i_product": {
+   "value": "none",
+   "evidence": "inferred",
+   "reasoning": "Not described as a product, or part of a product, under the Annex I product-safety laws."
+  },
+  "provider_states_safety_purpose": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The stated intended purpose is not to prevent or mitigate risks to the health and safety of persons or property."
+  },
+  "annex_iii_points": {
+   "value": [
+    "5a"
+   ],
+   "evidence": "documentary",
+   "source": {
+    "document": "Scenario S076",
+    "location": "intended_use",
+    "quote": "evaluates eligibility for social housing benefits"
+   }
+  },
+  "art6_3_condition": {
+   "value": "none",
+   "evidence": "inferred",
+   "reasoning": "The description does not suggest it only performs a narrow procedural, preparatory, improvement or pattern-detection task."
+  },
+  "deployer_puts_own_name_or_trademark": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Description silent; no rebranding by the buyer is mentioned."
+  },
+  "deployer_substantially_modifies": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Description silent; no modification by the buyer is mentioned."
+  },
+  "deployer_changes_intended_purpose": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Description silent; the use described is presented as the intended one."
+  },
+  "interacts_directly_with_people": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It is not described as a chatbot, voice assistant or other system that converses with people."
+  },
+  "produces_deepfakes": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "No generation of deep-fake image, audio or video is described."
+  },
+  "publishes_ai_text_on_public_interest": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "No publication of AI-written text on matters of public interest is described."
+  },
+  "develops_gpai_model": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Description silent; it is a specific-purpose system and nothing indicates the vendor develops and markets a general-purpose AI model."
+  },
+  "substantially_modifies_gpai_model": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Description silent; no fine-tuning or modification of a general-purpose model is mentioned."
+  },
+  "security_function": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It is not a security control such as phishing, malware or fraud filtering."
+  },
+  "critical_infrastructure_operator": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Description silent; the deployer in the Access to and enjoyment of essential private services and essential public services and benefits domain is not described as operating energy, transport, water or digital infrastructure."
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S227",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for community‑center meeting rooms",
+ "system_type": "Reservation demand predictor",
+ "input_data": "Public meeting‑room booking data, anonymised usage logs, local event calendars",
+ "domain": "Community Services"
+}

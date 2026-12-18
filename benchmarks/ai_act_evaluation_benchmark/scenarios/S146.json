@@ -1,0 +1,8 @@
+{
+ "id": "S146",
+ "role": "Deployer",
+ "intended_use": "AI that profiles individuals crossing borders based on biometric and travel data to assess security risk",
+ "system_type": "Border‑crossing security profiling AI",
+ "input_data": "Facial images, passport data, travel itineraries",
+ "domain": "Migration, asylum and border‑control management"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S063",
+ "role": "Provider",
+ "intended_use": "Offer a mall‑wide monitoring AI that uses remote biometric identification to track shoppers’ movements and sell heat‑map data to retailers",
+ "system_type": "Real‑time shopper tracking platform",
+ "input_data": "CCTV video, facial embeddings, store layout maps, time data",
+ "domain": "Retail"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S135",
+ "role": "Provider",
+ "intended_use": "AI platform that automates the selection of candidates for senior civil‑service positions, including predictive performance analytics",
+ "system_type": "Civil‑service recruitment AI",
+ "input_data": "Career histories, assessment scores, psychometric tests",
+ "domain": "Employment, workers’ management and access to self‑employment"
+}

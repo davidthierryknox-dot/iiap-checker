@@ -1,0 +1,8 @@
+{
+ "id": "S034",
+ "role": "Deployer",
+ "intended_use": "Implement a public‑housing allocation AI that excludes applicants deemed likely to engage in illegal activities based on online behaviour",
+ "system_type": "Online behaviour crime risk evaluator",
+ "input_data": "Search queries, forum participation, social media posts, income data",
+ "domain": "Housing"
+}

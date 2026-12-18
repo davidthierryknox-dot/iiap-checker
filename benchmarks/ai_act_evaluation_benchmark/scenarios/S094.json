@@ -1,0 +1,8 @@
+{
+ "id": "S094",
+ "role": "Deployer",
+ "intended_use": "AI system that profiles individuals for law‑enforcement investigations based on behavioural patterns",
+ "system_type": "Law‑enforcement profiling AI",
+ "input_data": "Social media activity, location history, prior convictions",
+ "domain": "Law enforcement"
+}

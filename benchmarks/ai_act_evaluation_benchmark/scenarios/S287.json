@@ -1,0 +1,8 @@
+{
+ "id": "S287",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple daily habit suggestions based on user‑selected improvement area",
+ "system_type": "Rule‑based habit recommender",
+ "input_data": "User improvement area, public habit‑building tips",
+ "domain": "Personal development"
+}

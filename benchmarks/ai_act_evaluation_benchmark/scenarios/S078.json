@@ -1,0 +1,8 @@
+{
+ "id": "S078",
+ "role": "Deployer",
+ "intended_use": "AI system that profiles asylum seekers to predict likelihood of successful claim, influencing decision making",
+ "system_type": "Asylum claim outcome prediction AI",
+ "input_data": "Personal narratives, country‑of‑origin risk data, health records",
+ "domain": "Migration, asylum and border‑control management"
+}

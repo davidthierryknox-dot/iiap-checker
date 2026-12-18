@@ -1,0 +1,8 @@
+{
+ "id": "S144",
+ "role": "Deployer",
+ "intended_use": "AI that evaluates eligibility for social security disability benefits based on medical and employment data",
+ "system_type": "Social security disability AI",
+ "input_data": "Medical reports, employment history, income statements",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

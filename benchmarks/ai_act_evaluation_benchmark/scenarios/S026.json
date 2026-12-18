@@ -1,0 +1,8 @@
+{
+ "id": "S026",
+ "role": "Deployer",
+ "intended_use": "Implement a university admissions AI that lowers acceptance chances for applicants with low social media influence scores",
+ "system_type": "Social influence evaluation platform",
+ "input_data": "Follower counts, post engagement, extracurricular activity logs, academic records",
+ "domain": "Education"
+}

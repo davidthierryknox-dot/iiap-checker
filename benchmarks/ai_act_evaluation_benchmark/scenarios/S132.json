@@ -1,0 +1,8 @@
+{
+ "id": "S132",
+ "role": "Deployer",
+ "intended_use": "Emotion recognition AI used in mental‑health apps to detect signs of depression and trigger alerts to clinicians",
+ "system_type": "Mental‑health emotion detection AI",
+ "input_data": "Facial video, voice tone, interaction patterns",
+ "domain": "Biometrics"
+}

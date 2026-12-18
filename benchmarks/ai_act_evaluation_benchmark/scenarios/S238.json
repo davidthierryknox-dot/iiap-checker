@@ -1,0 +1,8 @@
+{
+ "id": "S238",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced personal language flashcard generator for vocabulary building",
+ "system_type": "Content generation model",
+ "input_data": "Public lexical databases, anonymised learner progress data",
+ "domain": "Education"
+}

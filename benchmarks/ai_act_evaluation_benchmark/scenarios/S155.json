@@ -1,0 +1,8 @@
+{
+ "id": "S155",
+ "role": "Provider",
+ "intended_use": "AI safety component for automated fire‑detection and sprinkler activation in industrial facilities, subject to EU machinery conformity assessment",
+ "system_type": "Industrial fire‑detection AI",
+ "input_data": "Smoke detectors, temperature sensors, airflow data",
+ "domain": "Product safety AI systems"
+}

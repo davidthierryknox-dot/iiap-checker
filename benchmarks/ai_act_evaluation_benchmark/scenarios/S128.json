@@ -1,0 +1,8 @@
+{
+ "id": "S128",
+ "role": "Deployer",
+ "intended_use": "AI that evaluates eligibility for housing subsidies based on income, family size and regional cost indices",
+ "system_type": "Housing subsidy eligibility AI",
+ "input_data": "Income statements, household composition, regional housing price data",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

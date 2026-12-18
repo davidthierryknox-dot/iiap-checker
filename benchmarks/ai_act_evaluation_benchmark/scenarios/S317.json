@@ -1,0 +1,8 @@
+{
+ "id": "S317",
+ "role": "Deployer",
+ "intended_use": "AI that suggests basic study break activities based on user‑selected subject and time constraints",
+ "system_type": "Rule‑based activity suggester",
+ "input_data": "User subject and time, public break activity ideas",
+ "domain": "Education"
+}

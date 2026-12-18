@@ -1,0 +1,8 @@
+{
+ "id": "S200",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced chatbot for non‑critical IT help‑desk support",
+ "system_type": "Retrieval‑augmented generation model",
+ "input_data": "Public knowledge‑base articles, anonymised ticket logs",
+ "domain": "IT Services"
+}

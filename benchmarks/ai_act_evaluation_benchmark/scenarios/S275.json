@@ -1,0 +1,8 @@
+{
+ "id": "S275",
+ "role": "Deployer",
+ "intended_use": "AI that provides basic cooking time estimates for common ingredients",
+ "system_type": "Rule‑based time estimator",
+ "input_data": "User ingredient, public cooking time tables",
+ "domain": "Cooking"
+}

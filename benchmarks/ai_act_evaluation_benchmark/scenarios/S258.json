@@ -1,0 +1,8 @@
+{
+ "id": "S258",
+ "role": "Provider",
+ "intended_use": "AI that creates simple crossword puzzles from user‑provided word lists",
+ "system_type": "Puzzle‑generation algorithm",
+ "input_data": "User word list, public crossword patterns",
+ "domain": "Education (recreational)"
+}

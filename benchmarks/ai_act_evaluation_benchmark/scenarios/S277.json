@@ -1,0 +1,8 @@
+{
+ "id": "S277",
+ "role": "Deployer",
+ "intended_use": "AI that suggests simple bike route alternatives based on user‑selected start and end points",
+ "system_type": "Rule‑based routing assistant",
+ "input_data": "User locations, public map data",
+ "domain": "Transportation (non‑critical)"
+}

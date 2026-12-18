@@ -1,0 +1,8 @@
+{
+ "id": "S113",
+ "role": "Provider",
+ "intended_use": "AI platform that automates the evaluation of job applicants for a multinational corporation, including bias‑mitigation scoring",
+ "system_type": "Corporate recruitment AI",
+ "input_data": "Resumes, online profiles, assessment results",
+ "domain": "Employment, workers’ management and access to self‑employment"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S248",
+ "role": "Provider",
+ "intended_use": "AI that translates short phrases between common languages for casual conversation",
+ "system_type": "Statistical machine translation",
+ "input_data": "User‑provided text, public bilingual corpora",
+ "domain": "Communication"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S186",
+ "role": "Deployer",
+ "intended_use": "AI‑based virtual museum guide that provides contextual information to visitors",
+ "system_type": "Conversational agent with multimedia content",
+ "input_data": "Public museum collections data, anonymised visitor interaction logs",
+ "domain": "Culture"
+}

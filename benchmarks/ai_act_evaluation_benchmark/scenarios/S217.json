@@ -1,0 +1,8 @@
+{
+ "id": "S217",
+ "role": "Provider",
+ "intended_use": "Tool that analyses public sentiment on municipal projects to inform city council decisions",
+ "system_type": "Sentiment aggregation platform",
+ "input_data": "Public social‑media posts, anonymised citizen survey responses",
+ "domain": "Public Services"
+}

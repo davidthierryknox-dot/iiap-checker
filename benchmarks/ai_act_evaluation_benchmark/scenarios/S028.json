@@ -1,0 +1,8 @@
+{
+ "id": "S028",
+ "role": "Deployer",
+ "intended_use": "Run a transportation‑ticketing system that denies discounts to passengers with low civic engagement scores",
+ "system_type": "Civic engagement scoring tool",
+ "input_data": "Public transport usage, community event participation, social media activity, age",
+ "domain": "Transportation"
+}

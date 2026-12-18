@@ -1,0 +1,8 @@
+{
+ "id": "S157",
+ "role": "Provider",
+ "intended_use": "AI tool that suggests optimal delivery routes for small‑business couriers, avoiding emergency or critical‑infrastructure corridors",
+ "system_type": "Predictive routing engine using anonymised traffic and weather data",
+ "input_data": "Public traffic flow data, open‑source weather forecasts, anonymised GPS traces",
+ "domain": "Logistics"
+}

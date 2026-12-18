@@ -1,0 +1,8 @@
+{
+ "id": "S058",
+ "role": "Deployer",
+ "intended_use": "Deploy an AI that analyses facial expressions to deduce users’ sex life preferences for targeted adult‑content recommendations",
+ "system_type": "Sexual preference profiling system",
+ "input_data": "User video streams, facial micro‑expressions, browsing history, age",
+ "domain": "Adult entertainment"
+}

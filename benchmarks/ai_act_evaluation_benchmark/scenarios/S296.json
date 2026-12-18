@@ -1,0 +1,8 @@
+{
+ "id": "S296",
+ "role": "Provider",
+ "intended_use": "AI that creates basic travel itineraries for road trips based on user‑selected stops",
+ "system_type": "Template‑based itinerary generator",
+ "input_data": "User stop list, public road map data",
+ "domain": "Travel"
+}

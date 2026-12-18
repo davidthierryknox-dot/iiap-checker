@@ -1,0 +1,8 @@
+{
+ "id": "S216",
+ "role": "Deployer",
+ "intended_use": "AI‑based personal habit‑formation coach that suggests incremental changes",
+ "system_type": "Recommendation engine",
+ "input_data": "Anonymised habit logs, public behaviour change research",
+ "domain": "Consumer Technology"
+}

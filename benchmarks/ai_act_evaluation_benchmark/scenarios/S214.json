@@ -1,0 +1,8 @@
+{
+ "id": "S214",
+ "role": "Deployer",
+ "intended_use": "AI‑driven personal garden pest identifier that suggests non‑chemical remedies",
+ "system_type": "Image classification model",
+ "input_data": "Public pest image datasets, user‑uploaded garden photos",
+ "domain": "Home Gardening"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S025",
+ "role": "Provider",
+ "intended_use": "Provide a public‑service access system that blocks low‑scoring citizens from voting assistance tools",
+ "system_type": "Civic participation scoring system",
+ "input_data": "Voting history, online political activity, demographic data, location",
+ "domain": "Public administration"
+}

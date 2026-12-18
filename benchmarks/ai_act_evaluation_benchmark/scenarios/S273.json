@@ -1,0 +1,8 @@
+{
+ "id": "S273",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic meditation guidance based on user‑selected duration",
+ "system_type": "Rule‑based audio guide generator",
+ "input_data": "User duration choice, public meditation scripts",
+ "domain": "Wellbeing"
+}

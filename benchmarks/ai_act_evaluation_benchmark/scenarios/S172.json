@@ -1,0 +1,8 @@
+{
+ "id": "S172",
+ "role": "Deployer",
+ "intended_use": "AI‑assisted image tagging for personal photo libraries",
+ "system_type": "Computer‑vision classifier",
+ "input_data": "User‑uploaded images (non‑personal identifiers), public image datasets",
+ "domain": "Consumer Technology"
+}

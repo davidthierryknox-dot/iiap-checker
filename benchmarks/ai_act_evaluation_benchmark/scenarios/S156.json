@@ -1,0 +1,8 @@
+{
+ "id": "S156",
+ "role": "Deployer",
+ "intended_use": "Emotion recognition AI used in online therapy platforms to detect signs of anxiety and trigger therapist alerts",
+ "system_type": "Therapy emotion detection AI",
+ "input_data": "Facial video, voice tone, interaction timing",
+ "domain": "Biometrics"
+}

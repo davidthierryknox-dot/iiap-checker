@@ -1,0 +1,8 @@
+{
+ "id": "S167",
+ "role": "Provider",
+ "intended_use": "Tool that analyses social‑media sentiment for market research, without influencing political opinions",
+ "system_type": "Sentiment analysis classifier",
+ "input_data": "Public social‑media posts, anonymised text data",
+ "domain": "Market Research"
+}

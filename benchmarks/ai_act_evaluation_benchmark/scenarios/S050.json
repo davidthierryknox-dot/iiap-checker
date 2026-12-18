@@ -1,0 +1,8 @@
+{
+ "id": "S050",
+ "role": "Deployer",
+ "intended_use": "Deploy a corporate meeting analytics tool that reads participants’ emotions to rank performance for promotions",
+ "system_type": "Meeting emotion analytics engine",
+ "input_data": "Video conference streams, voice analysis, participant IDs, meeting agenda",
+ "domain": "Corporate"
+}

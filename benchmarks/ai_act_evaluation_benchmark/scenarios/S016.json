@@ -1,0 +1,8 @@
+{
+ "id": "S016",
+ "role": "Deployer",
+ "intended_use": "Deploy a travel‑booking assistant that exploits the fear of missing out among young adults to upsell premium packages",
+ "system_type": "Psychological vulnerability targeting system",
+ "input_data": "Social media activity, age, travel preferences, browsing patterns",
+ "domain": "Travel"
+}

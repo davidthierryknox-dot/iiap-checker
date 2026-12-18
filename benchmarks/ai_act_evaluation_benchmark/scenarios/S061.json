@@ -1,0 +1,8 @@
+{
+ "id": "S061",
+ "role": "Provider",
+ "intended_use": "Provide a transport hub AI that identifies every traveler in real time to build behavioural profiles for targeted ticket offers",
+ "system_type": "Real‑time passenger identification system",
+ "input_data": "CCTV facial video, ticket scan data, travel itinerary, demographic data",
+ "domain": "Transportation"
+}

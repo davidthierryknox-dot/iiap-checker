@@ -1,0 +1,8 @@
+{
+ "id": "S215",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for library study rooms",
+ "system_type": "Reservation demand predictor",
+ "input_data": "Public library usage statistics, anonymised reservation logs, academic calendar data",
+ "domain": "Public Services"
+}

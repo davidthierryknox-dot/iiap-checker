@@ -1,0 +1,8 @@
+{
+ "id": "S325",
+ "role": "Deployer",
+ "intended_use": "AI that suggests simple indoor workout music playlists based on user‑selected intensity level",
+ "system_type": "Rule‑based music selector",
+ "input_data": "User intensity level, public music metadata",
+ "domain": "Fitness"
+}

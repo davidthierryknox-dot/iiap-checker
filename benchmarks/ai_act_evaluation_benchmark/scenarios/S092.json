@@ -1,0 +1,8 @@
+{
+ "id": "S092",
+ "role": "Deployer",
+ "intended_use": "AI system that assists officials in examining asylum applications by extracting relevant facts and scoring credibility",
+ "system_type": "Asylum application analysis AI",
+ "input_data": "Applicant statements, country‑of‑origin reports, supporting documents",
+ "domain": "Migration, asylum and border‑control management"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S272",
+ "role": "Provider",
+ "intended_use": "AI that generates simple logo concepts from user‑provided brand keywords",
+ "system_type": "Template‑based logo generator",
+ "input_data": "User brand keywords, public icon library",
+ "domain": "Design"
+}

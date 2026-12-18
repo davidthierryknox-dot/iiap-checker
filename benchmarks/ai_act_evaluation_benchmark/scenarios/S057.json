@@ -1,0 +1,8 @@
+{
+ "id": "S057",
+ "role": "Provider",
+ "intended_use": "Provide a consumer‑insights platform that groups shoppers by inferred trade‑union membership from facial cues for price discrimination",
+ "system_type": "Trade‑union membership inference engine",
+ "input_data": "In‑store camera images, purchase logs, demographic data, loyalty card ID",
+ "domain": "Retail"
+}

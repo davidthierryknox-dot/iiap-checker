@@ -1,0 +1,8 @@
+{
+ "id": "S230",
+ "role": "Deployer",
+ "intended_use": "AI‑driven personal reading speed trainer for learners",
+ "system_type": "Progress tracking and feedback model",
+ "input_data": "Anonymised reading session data, public literacy research",
+ "domain": "Education"
+}

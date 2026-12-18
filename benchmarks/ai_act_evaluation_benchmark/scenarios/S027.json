@@ -1,0 +1,8 @@
+{
+ "id": "S027",
+ "role": "Provider",
+ "intended_use": "Sell a consumer‑loyalty program that reduces reward tiers for users with undesirable online behaviour patterns",
+ "system_type": "Behavioural loyalty scoring engine",
+ "input_data": "Purchase history, online reviews, social media sentiment, demographic data",
+ "domain": "Retail"
+}

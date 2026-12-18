@@ -1,0 +1,8 @@
+{
+ "id": "S267",
+ "role": "Deployer",
+ "intended_use": "AI that suggests simple knitting patterns based on yarn weight selected by the user",
+ "system_type": "Rule‑based pattern recommender",
+ "input_data": "User yarn weight, public knitting pattern database",
+ "domain": "Crafts"
+}

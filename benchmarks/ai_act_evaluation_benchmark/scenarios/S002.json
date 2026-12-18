@@ -1,0 +1,8 @@
+{
+ "id": "S002",
+ "role": "Deployer",
+ "intended_use": "Use a visual cue manipulation system that embeds subliminal images in online news feeds to sway political opinions",
+ "system_type": "Subliminal visual persuasion tool",
+ "input_data": "News article content, user click data, location data, political affiliation indicators",
+ "domain": "Media"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S249",
+ "role": "Deployer",
+ "intended_use": "AI that generates decorative holiday greeting cards from user‑provided text",
+ "system_type": "Template‑based graphic generator",
+ "input_data": "User text, public holiday image assets",
+ "domain": "Personalisation"
+}

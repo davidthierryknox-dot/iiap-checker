@@ -1,0 +1,8 @@
+{
+ "id": "S098",
+ "role": "Deployer",
+ "intended_use": "AI system that evaluates the reliability of forensic DNA evidence in criminal cases",
+ "system_type": "Forensic DNA reliability AI",
+ "input_data": "DNA sample metadata, laboratory quality metrics, chain‑of‑custody logs",
+ "domain": "Law enforcement"
+}

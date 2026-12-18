@@ -1,0 +1,8 @@
+{
+ "id": "S295",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple DIY home repair tips based on user‑selected problem description",
+ "system_type": "Rule‑based advice system",
+ "input_data": "User problem description, public repair guides",
+ "domain": "Home improvement"
+}

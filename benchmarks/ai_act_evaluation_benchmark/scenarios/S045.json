@@ -1,0 +1,8 @@
+{
+ "id": "S045",
+ "role": "Provider",
+ "intended_use": "Offer an emotion‑detection system for workplace monitoring that evaluates employees’ feelings in real time to adjust performance bonuses",
+ "system_type": "Workplace emotion analytics platform",
+ "input_data": "Facial video streams, voice tone analysis, keystroke dynamics, employee ID",
+ "domain": "Human resources"
+}

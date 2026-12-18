@@ -1,0 +1,8 @@
+{
+ "id": "S305",
+ "role": "Deployer",
+ "intended_use": "AI that suggests simple outdoor activity ideas based on weather forecast and user preferences",
+ "system_type": "Rule‑based activity recommender",
+ "input_data": "User preferences, public weather forecast data",
+ "domain": "Leisure"
+}

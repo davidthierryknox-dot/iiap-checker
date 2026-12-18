@@ -1,0 +1,8 @@
+{
+ "id": "S339",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple pet training tip cards based on pet type entered by the user",
+ "system_type": "Rule‑based tip generator",
+ "input_data": "User pet type, public training guides",
+ "domain": "Pet care"
+}

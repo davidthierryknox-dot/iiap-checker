@@ -1,0 +1,8 @@
+{
+ "id": "S223",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for municipal recycling collection services",
+ "system_type": "Demand forecasting algorithm",
+ "input_data": "Public waste generation statistics, anonymised household recycling data, weather forecasts",
+ "domain": "Environment"
+}

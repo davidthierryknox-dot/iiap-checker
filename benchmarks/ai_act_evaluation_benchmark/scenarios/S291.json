@@ -1,0 +1,8 @@
+{
+ "id": "S291",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic recipe substitution suggestions based on user‑listed unavailable ingredients",
+ "system_type": "Rule‑based substitution engine",
+ "input_data": "User ingredient list, public substitution database",
+ "domain": "Cooking"
+}

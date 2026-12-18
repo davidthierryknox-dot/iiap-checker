@@ -1,0 +1,8 @@
+{
+ "id": "S033",
+ "role": "Provider",
+ "intended_use": "Sell a credit‑card fraud detection system that denies credit to users predicted to commit fraud based on personality analysis",
+ "system_type": "Personality‑based fraud risk predictor",
+ "input_data": "Transaction history, social media sentiment, psychometric scores, location data",
+ "domain": "Finance"
+}

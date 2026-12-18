@@ -1,0 +1,8 @@
+{
+ "id": "S181",
+ "role": "Provider",
+ "intended_use": "Tool that forecasts demand for seasonal tourism services in coastal towns",
+ "system_type": "Time‑series demand predictor",
+ "input_data": "Public tourism statistics, weather forecasts, event calendars",
+ "domain": "Tourism"
+}

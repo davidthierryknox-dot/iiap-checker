@@ -1,0 +1,8 @@
+{
+ "id": "S220",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced personal recipe nutrition calculator for home cooks",
+ "system_type": "Nutrient estimation engine",
+ "input_data": "Public food composition tables, user‑submitted recipes",
+ "domain": "Health & Wellness"
+}

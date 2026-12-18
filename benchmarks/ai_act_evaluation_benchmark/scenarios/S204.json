@@ -1,0 +1,8 @@
+{
+ "id": "S204",
+ "role": "Deployer",
+ "intended_use": "AI‑based recipe nutrition analyser that provides macro‑nutrient breakdowns",
+ "system_type": "Nutritional analysis engine",
+ "input_data": "Public food composition databases, user‑submitted recipes",
+ "domain": "Health & Wellness"
+}

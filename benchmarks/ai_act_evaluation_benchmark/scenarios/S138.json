@@ -1,0 +1,8 @@
+{
+ "id": "S138",
+ "role": "Deployer",
+ "intended_use": "AI that creates micro‑targeted political advertisements to influence voter preferences during an election",
+ "system_type": "Micro‑targeted political ad AI",
+ "input_data": "User profiles, browsing history, sentiment analysis",
+ "domain": "Administration of justice and democratic processes"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S225",
+ "role": "Provider",
+ "intended_use": "Tool that analyses public transport ticketing data to identify under‑served routes",
+ "system_type": "Data analytics dashboard",
+ "input_data": "Open ticketing datasets, anonymised ridership statistics",
+ "domain": "Urban Mobility"
+}

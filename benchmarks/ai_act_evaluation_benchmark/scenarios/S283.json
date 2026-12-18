@@ -1,0 +1,8 @@
+{
+ "id": "S283",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic plant watering reminders based on plant type selected by the user",
+ "system_type": "Rule‑based reminder system",
+ "input_data": "User plant type, public watering schedule data",
+ "domain": "Gardening"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S044",
+ "role": "Deployer",
+ "intended_use": "Run a fitness‑app that collects users’ facial images during workout recordings to enlarge a facial‑recognition dataset for health‑related advertising",
+ "system_type": "Workout video facial data collector",
+ "input_data": "Video recordings, heart‑rate data, user demographics, location data",
+ "domain": "Health & fitness"
+}

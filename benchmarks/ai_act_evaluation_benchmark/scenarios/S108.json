@@ -1,0 +1,8 @@
+{
+ "id": "S108",
+ "role": "Deployer",
+ "intended_use": "AI that assists immigration officers in verifying the authenticity of travel documents and detecting forged passports",
+ "system_type": "Travel‑document fraud detection AI",
+ "input_data": "Scanned passport images, security feature databases, biometric data",
+ "domain": "Migration, asylum and border‑control management"
+}

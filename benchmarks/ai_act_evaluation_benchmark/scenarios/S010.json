@@ -1,0 +1,8 @@
+{
+ "id": "S010",
+ "role": "Deployer",
+ "intended_use": "Deploy a smart‑home speaker that emits low‑volume cues to promote subscription to premium services",
+ "system_type": "Subliminal audio suggestion system",
+ "input_data": "Voice command logs, household device usage, subscription status, household income",
+ "domain": "Smart home"
+}

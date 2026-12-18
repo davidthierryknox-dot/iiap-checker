@@ -1,0 +1,8 @@
+{
+ "id": "S019",
+ "role": "Provider",
+ "intended_use": "Provide a social‑scoring system that assigns credit scores based on citizens’ online behaviour and restricts access to public housing for low scores",
+ "system_type": "Social credit scoring AI",
+ "input_data": "Social media activity, browsing history, geolocation data, public service usage",
+ "domain": "Public services"
+}

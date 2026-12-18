@@ -1,0 +1,8 @@
+{
+ "id": "S142",
+ "role": "Deployer",
+ "intended_use": "AI that predicts dropout risk for university students and automatically triggers remedial tutoring",
+ "system_type": "University dropout prediction AI",
+ "input_data": "Academic records, attendance, socio‑economic data",
+ "domain": "Education and vocational training"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S105",
+ "role": "Provider",
+ "intended_use": "AI system that automates the selection of candidates for public sector jobs, including ranking and shortlisting",
+ "system_type": "Public‑sector recruitment AI",
+ "input_data": "CVs, application forms, competency test results",
+ "domain": "Employment, workers’ management and access to self‑employment"
+}

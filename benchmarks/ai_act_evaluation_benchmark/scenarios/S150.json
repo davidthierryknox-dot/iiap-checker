@@ -1,0 +1,8 @@
+{
+ "id": "S150",
+ "role": "Deployer",
+ "intended_use": "AI that evaluates the suitability of candidates for doctoral scholarships based on research output and academic record",
+ "system_type": "Doctoral scholarship allocation AI",
+ "input_data": "Publications, citation counts, grades, demographic data",
+ "domain": "Education and vocational training"
+}

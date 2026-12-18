@@ -1,0 +1,8 @@
+{
+ "id": "S265",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple garden watering schedules based on plant type and climate zone",
+ "system_type": "Rule‑based scheduler",
+ "input_data": "User plant type, public climate data",
+ "domain": "Gardening"
+}

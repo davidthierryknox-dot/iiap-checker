@@ -1,0 +1,8 @@
+{
+ "id": "S103",
+ "role": "Provider",
+ "intended_use": "AI system that manages the load shedding of an electricity grid during peak demand, acting as a safety component",
+ "system_type": "Grid load‑shedding AI",
+ "input_data": "Demand forecasts, generation capacity, real‑time consumption data",
+ "domain": "Management and operation of critical infrastructure"
+}

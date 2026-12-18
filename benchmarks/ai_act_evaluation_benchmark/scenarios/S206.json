@@ -1,0 +1,8 @@
+{
+ "id": "S206",
+ "role": "Deployer",
+ "intended_use": "AI‑assisted personal budgeting spreadsheet that auto‑categorises expenses",
+ "system_type": "Classification model",
+ "input_data": "Anonymised transaction data, public expense category taxonomies",
+ "domain": "FinTech"
+}

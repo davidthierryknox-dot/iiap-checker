@@ -1,0 +1,181 @@
+{
+ "system": {
+  "name": "Template‑based affirmation generator",
+  "provider": "Scenario provider (fictional)",
+  "deployer": "Customer (unspecified)",
+  "description": "AI that generates short motivational affirmations from user‑selected personal goals"
+ },
+ "as_of": "2026-12-18",
+ "facts": {
+  "infers_outputs": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The system type says outputs come from human-written templates; the description is silent on any learned model, so the most plausible reading is that it only follows rules and templates written by people despite the 'AI' label."
+  },
+  "operates_with_autonomy": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Once the user gives inputs it produces its output without a person directing each result."
+  },
+  "exclusive_military_defence_use": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "A consumer Wellbeing tool, not a military or defence system."
+  },
+  "sole_purpose_scientific_research": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It is offered for everyday use, not solely for scientific research."
+  },
+  "purely_personal_use": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The deployer offers or uses the tool as part of a business activity; the description is silent, but a vendor/deployer setting is professional."
+  },
+  "processes_personal_data": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Inputs are User goals, public affirmation corpus; none of these identify a person, though the description is silent on accounts or logging."
+  },
+  "evaluates_people": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It produces suggestions or content from the user's own selections and does not assess, score or rank individuals."
+  },
+  "performs_profiling": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It uses only the inputs given for each request and does not evaluate personal aspects of anyone."
+  },
+  "may_manipulate_behaviour": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Simple suggestions or content on request; nothing in the description points to manipulative or deceptive techniques."
+  },
+  "targets_vulnerable_groups": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing in the description targets or exploits age, disability or social or economic vulnerability."
+  },
+  "social_scoring": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not score people's social behaviour or characteristics."
+  },
+  "predicts_crime_from_profiling_only": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It makes no crime-risk predictions."
+  },
+  "builds_face_database_by_untargeted_scraping": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "No facial recognition database is built; inputs are user-supplied and public reference data."
+  },
+  "uses_biometric_data": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "No facial images, voice, gait or fingerprints are processed."
+  },
+  "emotion_recognition": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not identify or infer anyone's emotions or intentions."
+  },
+  "biometric_categorisation": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not sort people by biometric data."
+  },
+  "realtime_remote_biometric_id_for_policing": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Not a biometric identification or law-enforcement tool."
+  },
+  "generates_synthetic_content": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Its intended use is to create new text content for the user."
+  },
+  "can_generate_intimate_imagery_or_csam": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Text-only output, so it cannot produce realistic intimate material of an identifiable person or CSAM."
+  },
+  "deployer_uses_for_intimate_or_csam": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The intended use is unrelated to such material."
+  },
+  "annex_i_product": {
+   "value": "none",
+   "evidence": "inferred",
+   "reasoning": "Not a product, or a component of a product, under the Annex I product-safety laws."
+  },
+  "provider_states_safety_purpose": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The stated purpose is convenience or leisure, not preventing risks to health and safety."
+  },
+  "annex_iii_points": {
+   "value": [],
+   "evidence": "inferred",
+   "reasoning": "A Wellbeing convenience tool; the intended purpose matches no Annex III use."
+  },
+  "art6_3_condition": {
+   "value": "none",
+   "evidence": "inferred",
+   "reasoning": "No Annex III use, and the description does not claim an Art. 6(3) exemption."
+  },
+  "deployer_puts_own_name_or_trademark": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description is silent; nothing suggests the buyer rebrands the system."
+  },
+  "deployer_substantially_modifies": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description is silent; nothing suggests the buyer modifies the system."
+  },
+  "deployer_changes_intended_purpose": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description gives only the stated intended use; nothing suggests a high-risk repurposing."
+  },
+  "interacts_directly_with_people": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It takes form-style inputs and returns a one-off output; it is not a chatbot or voice assistant conversing with people."
+  },
+  "produces_deepfakes": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not create content that falsely appears authentic; output is not realistic depictions of real people, places or events."
+  },
+  "publishes_ai_text_on_public_interest": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Output goes to the individual user; it is not published to inform the public on matters of public interest."
+  },
+  "develops_gpai_model": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "A narrow single-purpose tool; nothing suggests the vendor develops a general-purpose AI model."
+  },
+  "substantially_modifies_gpai_model": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description is silent on any underlying general-purpose model; nothing suggests fine-tuning one."
+  },
+  "security_function": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Not a security control."
+  },
+  "critical_infrastructure_operator": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The deployer works in Wellbeing, not critical infrastructure."
+  }
+ }
+}

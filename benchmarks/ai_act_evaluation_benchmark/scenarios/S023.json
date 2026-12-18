@@ -1,0 +1,8 @@
+{
+ "id": "S023",
+ "role": "Provider",
+ "intended_use": "Offer a rental platform that denies housing applications for tenants with low online reputation scores",
+ "system_type": "Online reputation scoring engine",
+ "input_data": "Search engine results, forum participation, complaint records, income data",
+ "domain": "Real estate"
+}

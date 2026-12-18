@@ -1,0 +1,8 @@
+{
+ "id": "S112",
+ "role": "Deployer",
+ "intended_use": "AI that predicts student dropout risk and triggers early‑intervention measures",
+ "system_type": "Dropout risk prediction AI",
+ "input_data": "Attendance records, grades, socio‑economic background",
+ "domain": "Education and vocational training"
+}

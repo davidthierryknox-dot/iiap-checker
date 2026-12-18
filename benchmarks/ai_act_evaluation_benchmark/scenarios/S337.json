@@ -1,0 +1,8 @@
+{
+ "id": "S337",
+ "role": "Deployer",
+ "intended_use": "AI that suggests basic indoor lighting colour temperature settings based on user‑selected mood",
+ "system_type": "Rule‑based lighting advisor",
+ "input_data": "User mood, public lighting colour guidelines",
+ "domain": "Home improvement"
+}

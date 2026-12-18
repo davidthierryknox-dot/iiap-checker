@@ -1,0 +1,8 @@
+{
+ "id": "S183",
+ "role": "Provider",
+ "intended_use": "System that predicts optimal lighting schedules for office buildings to reduce energy use",
+ "system_type": "Rule‑based optimizer",
+ "input_data": "Public daylight data, anonymised building occupancy patterns",
+ "domain": "Facilities Management"
+}

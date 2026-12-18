@@ -1,0 +1,8 @@
+{
+ "id": "S195",
+ "role": "Provider",
+ "intended_use": "System that predicts optimal staffing for community centres based on program schedules",
+ "system_type": "Staffing optimizer",
+ "input_data": "Public program calendars, anonymised attendance records",
+ "domain": "Community Services"
+}

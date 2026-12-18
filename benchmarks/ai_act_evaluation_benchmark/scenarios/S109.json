@@ -1,0 +1,8 @@
+{
+ "id": "S109",
+ "role": "Provider",
+ "intended_use": "AI safety component for automated gas valve control in residential heating systems, subject to EU gas appliance conformity assessment",
+ "system_type": "Residential heating safety AI",
+ "input_data": "Temperature sensors, pressure sensors, user settings",
+ "domain": "Product safety AI systems"
+}

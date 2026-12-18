@@ -1,0 +1,8 @@
+{
+ "id": "S253",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic budgeting tips based on user‑entered expense categories",
+ "system_type": "Rule‑based financial advisor",
+ "input_data": "User expense categories, public budgeting guidelines",
+ "domain": "Personal finance"
+}

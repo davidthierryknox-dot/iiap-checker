@@ -1,0 +1,8 @@
+{
+ "id": "S042",
+ "role": "Deployer",
+ "intended_use": "Deploy a smart‑city surveillance network that continuously captures and stores facial images from public streets to build a city‑wide facial‑recognition repository",
+ "system_type": "Urban facial data accumulation system",
+ "input_data": "Street‑level video feeds, timestamps, location coordinates, vehicle plate data",
+ "domain": "Smart city"
+}

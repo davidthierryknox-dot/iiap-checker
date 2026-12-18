@@ -1,0 +1,8 @@
+{
+ "id": "S036",
+ "role": "Deployer",
+ "intended_use": "Run a community‑grant allocation system that denies funds to organisations whose leaders are flagged as high‑risk for corruption based on personality profiling",
+ "system_type": "Leadership corruption risk scorer",
+ "input_data": "Public speeches, social media posts, psychometric data, financial disclosures",
+ "domain": "Non‑profit"
+}

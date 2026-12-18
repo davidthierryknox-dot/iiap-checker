@@ -1,0 +1,8 @@
+{
+ "id": "S047",
+ "role": "Provider",
+ "intended_use": "Sell a retail‑store AI that analyzes shoppers’ micro‑expressions to gauge satisfaction and trigger upselling prompts",
+ "system_type": "In‑store emotion detection system",
+ "input_data": "CCTV facial video, purchase history, demographic data, time‑of‑day",
+ "domain": "Retail"
+}
