@@ -1,0 +1,13 @@
+case: "Variant: the spam filter at a critical digital infrastructure operator"
+brief_expects: "human_call on Annex III."
+status: provisional
+headline_contains: ["Not settled", "High risk", "1 human call open"]
+exactly:
+  tiers: []
+  human_calls: [B5.critical_infrastructure_failure_call]
+  evidence_needed: []
+  possible_tiers: [high_risk, minimal]
+must_include:
+  failure_impact: [impact.cyber, impact.critical_infrastructure]
+must_not_include:
+  duties: [provider.high_risk, deployer.high_risk]

@@ -1,0 +1,15 @@
+case: "Variant: the bank chatbot assesses loan eligibility"
+brief_expects: "High risk (credit scoring)."
+status: final
+headline_contains: ["High risk", "5(b) creditworthiness", "2 Dec 2027", "also Transparency risk"]
+exactly:
+  tiers: [high_risk, transparency]
+  human_calls: []
+  evidence_needed: []
+must_include:
+  outcomes: [B5.high_risk_profiling, B6.disclose_ai_interaction]
+  duties: [provider.high_risk, deployer.high_risk, provider.art50_1, provider.art50_2]
+  flags: [flag.gdpr_profiling]
+  caveats: [B5.existing_system]
+must_not_include:
+  duties: [deployer.becomes_provider]

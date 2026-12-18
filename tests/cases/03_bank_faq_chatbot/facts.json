@@ -1,0 +1,168 @@
+{
+  "system": {
+    "name": "Website FAQ assistant",
+    "provider": "Example Conversational AI BV (fictional)",
+    "deployer": "Example Bank SA (fictional)",
+    "description": "Synthetic fixture for test case 3 in the brief. A chatbot on a bank's public website answers frequently asked questions and makes no decisions about people."
+  },
+  "as_of": "2026-12-15",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "Answers are written by a large language model, grounded in the bank's published FAQ pages."
+      }
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "The assistant replies to visitors directly, around the clock."
+      }
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A customer service tool for a bank."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "In live use on a public website."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is a bank using it in its business."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "Visitors type free text, which can include personal data."
+    },
+    "evaluates_people": {
+      "value": false,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 2, Scope",
+        "quote": "The assistant has no access to customer accounts and makes no decisions about customers."
+      }
+    },
+    "performs_profiling": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It answers general questions and does not evaluate anything about the visitor.",
+      "based_on": ["Solution brief (synthetic)"]
+    },
+    "may_manipulate_behaviour": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It answers from approved FAQ content and has no sales targets.",
+      "based_on": ["Solution brief (synthetic)"]
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It answers every visitor the same way."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text chat only."
+    },
+    "uses_biometric_data": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text chat only; no voice, image or video input."
+    },
+    "generates_synthetic_content": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "Answers are written by a large language model, grounded in the bank's published FAQ pages."
+      }
+    },
+    "can_generate_intimate_imagery_or_csam": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text-only output behind an FAQ grounding layer; it cannot produce images, video or audio.",
+      "based_on": ["Solution brief (synthetic)"]
+    },
+    "deployer_uses_for_intimate_or_csam": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The bank uses it only to answer FAQs."
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or part of one, under the Annex I product-safety laws."
+    },
+    "annex_iii_points": {
+      "value": [],
+      "evidence": "inferred",
+      "reasoning": "It answers general questions and decides nothing about access to credit or other services, so no Annex III point matches."
+    },
+    "placed_on_market_on": {
+      "value": "2025-10-01",
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 4",
+        "quote": "Live on the bank's website since 1 October 2025."
+      }
+    },
+    "interacts_directly_with_people": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 1",
+        "quote": "A chat window on every page of the bank's public website."
+      }
+    },
+    "produces_deepfakes": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Text only."
+    },
+    "publishes_ai_text_on_public_interest": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It answers individual visitors; it does not publish text to inform the public on matters of public interest."
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "documentary",
+      "source": {
+        "document": "Solution brief (synthetic)",
+        "location": "p. 3, Architecture",
+        "quote": "Built on a general-purpose model licensed from a third-party model provider."
+      }
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The vendor uses the licensed model with retrieval and prompts, without fine-tuning.",
+      "based_on": ["Solution brief (synthetic)"]
+    },
+    "security_function": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A customer service tool, not a security control."
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Synthetic fixture: the bank is assumed not to be designated as a critical entity."
+    }
+  }
+}

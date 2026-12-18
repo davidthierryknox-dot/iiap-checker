@@ -1,0 +1,18 @@
+case: "Recruitment platform ranks CVs and filters candidates before a human sees them"
+brief_expects: >-
+  High risk via Annex III employment; the Art. 6(3) exemption fails because
+  ranking is profiling.
+status: final
+headline_contains: ["High risk", "4(a) employment", "2 Dec 2027"]
+exactly:
+  tiers: [high_risk]
+  human_calls: []
+  evidence_needed: []
+must_include:
+  outcomes: [B5.high_risk_profiling]
+  duties: [provider.high_risk, deployer.high_risk]
+  flags: [flag.gdpr_profiling]
+  failure_impact: [impact.people]
+  caveats: [B5.existing_system]
+must_not_include:
+  outcomes: [B5.high_risk_no_exemption_claimed, B5.exemption_claimed]

@@ -47,7 +47,7 @@ Start in plan mode and show me the plan before writing code.
 ## Test cases (expected answers)
 | Case | Expected result |
 |---|---|
-| Shop cameras score shoppers' emotions at the till to push upsells | `human_call` on B3 manipulation; transparency duty to inform shoppers; GDPR biometric data flag |
+| Shop cameras score shoppers' emotions at the till to push upsells | `human_call` on B3 manipulation; transparency duty to inform shoppers; GDPR biometric data flag; high risk via Annex III 1(c) emotion recognition from 2 Dec 2027 (agreed 15 Dec 2026) |
 | Recruitment platform ranks CVs and filters candidates before a human sees them | High risk via Annex III employment; 6(3) exemption fails because ranking is profiling |
 | Bank website chatbot answering FAQs, no decisions about people | Transparency duties only. Variant: if it assesses loan eligibility → high risk (credit scoring) |
 | Email spam filter in a company inbox | Minimal risk; separate failure-impact note on cyber risk. Variant: at a critical digital infrastructure operator → `human_call` on Annex III |

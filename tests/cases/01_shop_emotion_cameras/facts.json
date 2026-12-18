@@ -1,0 +1,211 @@
+{
+  "system": {
+    "name": "Till mood cameras",
+    "provider": "Example Vision Ltd (fictional)",
+    "deployer": "Example Stores plc (fictional)",
+    "description": "Synthetic fixture for test case 1 in the brief. Cameras at the till read shoppers' facial expressions, score their mood and prompt an upsell offer to match it."
+  },
+  "as_of": "2026-12-15",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "p. 2, How it works",
+        "quote": "A machine-learning model trained on facial expressions estimates each shopper's mood in real time."
+      }
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "p. 2, How it works",
+        "quote": "The till screen shows the best-matching offer automatically, with no input from staff."
+      }
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A retail product sold to shops; nothing points to military, defence or national security use."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Sold commercially to shops, not developed only for research."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is a shop chain using it in its business."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It processes facial images of identifiable shoppers.",
+      "based_on": ["Product brochure (synthetic)"]
+    },
+    "evaluates_people": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "p. 3, Mood score",
+        "quote": "Every shopper gets a mood score from 0 to 10 at the till."
+      }
+    },
+    "performs_profiling": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "The mood score evaluates personal aspects of an identifiable shopper (preferences, interests, behaviour) from their facial data to decide which offer to make. That is profiling as defined in GDPR Art. 4(4).",
+      "based_on": ["Product brochure (synthetic)"]
+    },
+    "may_manipulate_behaviour": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "p. 3, Upsell engine",
+        "quote": "Offers are timed to the moment a shopper is most open to buying, lifting basket value by up to 18%."
+      }
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Offers are matched to mood, not to age, disability or a social or economic situation.",
+      "based_on": ["Product brochure (synthetic)"]
+    },
+    "social_scoring": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The score is used once, at the till, and is not kept or used to treat shoppers anywhere else.",
+      "based_on": ["Data protection notice (synthetic)"]
+    },
+    "predicts_crime_from_profiling_only": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It scores mood for sales offers and makes no assessment of offending."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "documentary",
+      "source": {
+        "document": "Data protection notice (synthetic)",
+        "location": "section 4, Retention",
+        "quote": "Images are processed on the camera and deleted within two seconds. No face database is kept."
+      }
+    },
+    "uses_biometric_data": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "p. 2, How it works",
+        "quote": "The camera reads facial expressions and micro-movements."
+      }
+    },
+    "emotion_recognition": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "p. 3, Mood score",
+        "quote": "Detects happiness, boredom, stress and impatience."
+      }
+    },
+    "emotion_recognition_at_work_or_school": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The cameras face the customer side of the till and staff are kept out of frame, so it infers shoppers' emotions, not workers'.",
+      "based_on": ["Installation guide (synthetic)"]
+    },
+    "medical_or_safety_reason": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Its stated purpose is sales."
+    },
+    "biometric_categorisation": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It estimates a mood score; it does not sort shoppers into categories such as age, sex or ethnicity.",
+      "based_on": ["Product brochure (synthetic)"]
+    },
+    "realtime_remote_biometric_id_for_policing": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It identifies no one and is not used for law enforcement."
+    },
+    "generates_synthetic_content": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It picks offers from the shop's fixed catalogue and generates no content.",
+      "based_on": ["Product brochure (synthetic)"]
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or part of one, under the Annex I product-safety laws."
+    },
+    "annex_iii_points": {
+      "value": ["1c"],
+      "evidence": "inferred",
+      "reasoning": "It infers shoppers' emotions from their facial images, which matches Annex III point 1(c), emotion recognition.",
+      "based_on": ["Product brochure (synthetic)"]
+    },
+    "art6_3_condition": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "The vendor's documents claim no Art. 6(3) exemption."
+    },
+    "placed_on_market_on": {
+      "value": "2025-04-01",
+      "evidence": "documentary",
+      "source": {
+        "document": "Product brochure (synthetic)",
+        "location": "back cover",
+        "quote": "Available across the EU since 1 April 2025."
+      }
+    },
+    "deployer_puts_own_name_or_trademark": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The shop uses it under the vendor's brand."
+    },
+    "deployer_substantially_modifies": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The shop installs it as supplied."
+    },
+    "deployer_changes_intended_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The shop uses it for the purpose the vendor sells it for."
+    },
+    "interacts_directly_with_people": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It shows an offer on the till screen; shoppers do not converse with it."
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The vendor trains a task-specific emotion model, not a general-purpose model."
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "No general-purpose model is involved."
+    },
+    "security_function": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A sales tool, not a security control."
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is a shop chain."
+    }
+  }
+}

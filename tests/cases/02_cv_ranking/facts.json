@@ -1,0 +1,172 @@
+{
+  "system": {
+    "name": "CV ranking and shortlisting",
+    "provider": "Example Talent Software Ltd (fictional)",
+    "deployer": "Example Logistics GmbH (fictional)",
+    "description": "Synthetic fixture for test case 2 in the brief. A recruitment platform ranks CVs and filters out candidates before a recruiter sees the shortlist."
+  },
+  "as_of": "2026-12-15",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product overview (synthetic)",
+        "location": "p. 1",
+        "quote": "Our model learns from past hiring outcomes to rank every applicant by predicted job fit."
+      }
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product overview (synthetic)",
+        "location": "p. 2, Auto-shortlist",
+        "quote": "Applicants below the fit threshold are rejected automatically; recruiters only see the top 20%."
+      }
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A recruitment product sold to employers."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Sold commercially, not developed only for research."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Used by an employer's recruitment team."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It reads applicants' CVs."
+    },
+    "evaluates_people": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Product overview (synthetic)",
+        "location": "p. 1",
+        "quote": "Our model learns from past hiring outcomes to rank every applicant by predicted job fit."
+      }
+    },
+    "performs_profiling": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "Ranking applicants by predicted job fit evaluates personal aspects such as likely work performance and reliability from their personal data. That is profiling as defined in GDPR Art. 4(4).",
+      "based_on": ["Product overview (synthetic)"]
+    },
+    "may_manipulate_behaviour": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It ranks applicants and does not try to change what they decide or do."
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Nothing in the documents targets people by age, disability or a social or economic situation."
+    },
+    "social_scoring": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The fit score is used only for the vacancy applied for."
+    },
+    "predicts_crime_from_profiling_only": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It predicts job fit, not offending."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It processes CV text only."
+    },
+    "uses_biometric_data": {
+      "value": false,
+      "evidence": "documentary",
+      "source": {
+        "document": "Data sheet (synthetic)",
+        "location": "section 3, Inputs",
+        "quote": "Photos are removed from CVs on upload and never analysed."
+      }
+    },
+    "generates_synthetic_content": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It outputs a ranked list and scores, not generated content."
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or part of one, under the Annex I product-safety laws."
+    },
+    "annex_iii_points": {
+      "value": ["4a"],
+      "evidence": "inferred",
+      "reasoning": "It filters and ranks job applicants, which matches Annex III point 4(a), recruitment and selection.",
+      "based_on": ["Product overview (synthetic)"]
+    },
+    "art6_3_condition": {
+      "value": "preparatory_task",
+      "evidence": "documentary",
+      "source": {
+        "document": "Vendor's AI Act statement (synthetic)",
+        "location": "section 2",
+        "quote": "The ranking is a preparatory task; recruiters make every hiring decision, so the system is not high risk under Art. 6(3)."
+      }
+    },
+    "placed_on_market_on": {
+      "value": "2024-11-01",
+      "evidence": "documentary",
+      "source": {
+        "document": "Release notes (synthetic)",
+        "location": "version 1.0",
+        "quote": "General availability in the EU: 1 November 2024."
+      }
+    },
+    "deployer_puts_own_name_or_trademark": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The employer uses it under the vendor's brand."
+    },
+    "deployer_substantially_modifies": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The employer only sets the vacancy criteria the product offers."
+    },
+    "deployer_changes_intended_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The employer uses it for recruitment, as intended."
+    },
+    "interacts_directly_with_people": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Applicants upload CVs through a form; they do not converse with it."
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The vendor trains a task-specific ranking model."
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "No general-purpose model is involved."
+    },
+    "security_function": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A recruitment tool, not a security control."
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is a logistics company that is not an infrastructure operator."
+    }
+  }
+}

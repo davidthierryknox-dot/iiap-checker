@@ -1,0 +1,14 @@
+case: "Bank website chatbot answering FAQs, no decisions about people"
+brief_expects: "Transparency duties only."
+status: final
+headline_contains: ["Transparency risk", "applies since 2 Aug 2026"]
+exactly:
+  tiers: [transparency]
+  human_calls: []
+  evidence_needed: []
+must_include:
+  outcomes: [B6.disclose_ai_interaction, B6.mark_synthetic_output]
+  duties: [provider.art50_1, provider.art50_2]
+must_not_include:
+  duties: [provider.high_risk, deployer.high_risk]
+  caveats: [B6.marking_transition]

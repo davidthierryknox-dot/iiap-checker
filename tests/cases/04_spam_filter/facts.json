@@ -1,0 +1,123 @@
+{
+  "system": {
+    "name": "Inbox spam filter",
+    "provider": "Example Mail Security Ltd (fictional)",
+    "deployer": "Example Consulting Ltd (fictional)",
+    "description": "Synthetic fixture for test case 4 in the brief. A machine-learning spam and phishing filter for a company's email."
+  },
+  "as_of": "2026-12-15",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Admin guide (synthetic)",
+        "location": "section 1",
+        "quote": "A machine-learning classifier scores every incoming message for spam and phishing."
+      }
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Admin guide (synthetic)",
+        "location": "section 2",
+        "quote": "Messages above the threshold go to quarantine without user action."
+      }
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A commercial email product."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "In live use at a company."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Used by a company for its staff mailboxes."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It reads emails, which contain personal data."
+    },
+    "evaluates_people": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It classifies messages, not people."
+    },
+    "performs_profiling": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not evaluate personal aspects of individuals."
+    },
+    "may_manipulate_behaviour": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It filters mail and does not try to change what people decide or do."
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It treats all mail the same way."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It processes email only."
+    },
+    "uses_biometric_data": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It processes email only."
+    },
+    "generates_synthetic_content": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It labels and moves messages; it generates no content."
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or part of one, under the Annex I product-safety laws."
+    },
+    "annex_iii_points": {
+      "value": [],
+      "evidence": "inferred",
+      "reasoning": "It filters email at an ordinary company; no Annex III point matches."
+    },
+    "interacts_directly_with_people": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It works in the background of the mail system."
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The vendor trains a task-specific classifier."
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "No general-purpose model is involved."
+    },
+    "security_function": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Admin guide (synthetic)",
+        "location": "section 1",
+        "quote": "Blocks spam, phishing and malware before it reaches staff inboxes."
+      }
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is a consulting firm."
+    }
+  }
+}
