@@ -4,6 +4,13 @@ Rates one AI system's EU AI Act risk tier from a fact sheet, with the evidence b
 
 This is the MVP: the rules file, an evaluator and a test runner. There is no document reading, LLM call, n8n workflow or user interface yet.
 
+## Status
+
+- All six known-answer test cases pass (89 checks), and 108 unit tests pass.
+- The test cases were written alongside the rules, so passing shows the tool does what it was designed to do. Accuracy on unseen systems has not been measured yet: that comes with the third-party benchmarks under [Test data](#test-data).
+- 41 of the 83 legal references in the rules file are still `unverified` against the Official Journal. `iiap check-rules` lists them, and every finding that rests on one says so.
+- Not legal advice. The tool gathers facts and routes them; a person makes every judgement call.
+
 ## Quick start
 
 Python 3.12 or later.
