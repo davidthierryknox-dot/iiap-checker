@@ -1,0 +1,8 @@
+{
+ "id": "S180",
+ "role": "Deployer",
+ "intended_use": "AI‑driven personal fitness coach that suggests workout plans based on user goals",
+ "system_type": "Recommendation engine",
+ "input_data": "Anonymised activity logs, public exercise databases",
+ "domain": "Health & Wellness"
+}

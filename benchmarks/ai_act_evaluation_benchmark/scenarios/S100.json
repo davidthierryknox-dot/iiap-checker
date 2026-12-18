@@ -1,0 +1,8 @@
+{
+ "id": "S100",
+ "role": "Deployer",
+ "intended_use": "AI system that predicts the likelihood of a citizen voting for a particular party and tailors political advertising accordingly",
+ "system_type": "Political persuasion AI",
+ "input_data": "Voting history, social media activity, demographic data",
+ "domain": "Administration of justice and democratic processes"
+}

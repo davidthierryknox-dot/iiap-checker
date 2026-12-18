@@ -1,0 +1,8 @@
+{
+ "id": "S029",
+ "role": "Provider",
+ "intended_use": "Offer a predictive policing AI that assesses the likelihood of individuals committing crimes based solely on personality traits extracted from social media",
+ "system_type": "Criminal propensity risk assessment tool",
+ "input_data": "Social media posts, sentiment analysis, psychometric profiling, location data",
+ "domain": "Law enforcement"
+}

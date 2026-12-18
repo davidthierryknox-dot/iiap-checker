@@ -1,0 +1,8 @@
+{
+ "id": "S038",
+ "role": "Deployer",
+ "intended_use": "Operate a retail analytics platform that builds a massive facial‑recognition database by extracting faces from CCTV feeds across shopping malls",
+ "system_type": "CCTV facial data collection engine",
+ "input_data": "Video streams, timestamp data, location coordinates, shopper demographics",
+ "domain": "Retail"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S182",
+ "role": "Deployer",
+ "intended_use": "AI‑assisted plagiarism detection for academic essays (non‑decision‑making)",
+ "system_type": "Similarity detection algorithm",
+ "input_data": "Publicly available academic texts, anonymised student submissions",
+ "domain": "Education"
+}

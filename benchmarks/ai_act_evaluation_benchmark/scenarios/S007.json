@@ -1,0 +1,8 @@
+{
+ "id": "S007",
+ "role": "Provider",
+ "intended_use": "Sell a chatbot that uses covert language patterns to steer users toward purchasing insurance policies",
+ "system_type": "Covert conversational influence AI",
+ "input_data": "Chat logs, user age, income level, previous insurance claims",
+ "domain": "Insurance"
+}

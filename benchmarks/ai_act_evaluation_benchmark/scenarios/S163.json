@@ -1,0 +1,8 @@
+{
+ "id": "S163",
+ "role": "Provider",
+ "intended_use": "Predictive maintenance scheduler for non‑critical office equipment (e.g., printers)",
+ "system_type": "Anomaly detection on usage logs",
+ "input_data": "Anonymised device usage logs, manufacturer specifications",
+ "domain": "Facilities Management"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S299",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic garden pest identification based on user‑uploaded photos",
+ "system_type": "Rule‑based image classifier (non‑medical)",
+ "input_data": "User garden photos, public pest image database",
+ "domain": "Gardening"
+}

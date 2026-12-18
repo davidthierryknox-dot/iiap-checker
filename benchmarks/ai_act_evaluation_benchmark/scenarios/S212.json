@@ -1,0 +1,8 @@
+{
+ "id": "S212",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced video captioning tool for creators of non‑commercial content",
+ "system_type": "Speech‑to‑text model",
+ "input_data": "User‑uploaded video audio tracks, public language corpora",
+ "domain": "Content Creation"
+}

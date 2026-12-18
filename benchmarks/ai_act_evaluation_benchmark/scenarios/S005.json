@@ -1,0 +1,8 @@
+{
+ "id": "S005",
+ "role": "Provider",
+ "intended_use": "Provide a video streaming service that inserts barely perceptible visual prompts to increase subscription upgrades",
+ "system_type": "Subliminal visual cue engine",
+ "input_data": "Video frames, user watch history, subscription status, demographic data",
+ "domain": "Entertainment"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S159",
+ "role": "Provider",
+ "intended_use": "Recommendation system for online retailers that suggests complementary products without influencing purchase decisions",
+ "system_type": "Collaborative filtering model",
+ "input_data": "Aggregated, anonymised purchase histories, product metadata",
+ "domain": "E‑commerce"
+}

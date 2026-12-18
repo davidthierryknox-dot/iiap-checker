@@ -1,0 +1,8 @@
+{
+ "id": "S035",
+ "role": "Provider",
+ "intended_use": "Offer a dating‑app AI that blocks users predicted to become violent partners based on personality traits inferred from profile text",
+ "system_type": "Partner violence risk assessment tool",
+ "input_data": "Profile descriptions, message content, psycholinguistic analysis, age",
+ "domain": "Online dating"
+}

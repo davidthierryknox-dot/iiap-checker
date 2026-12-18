@@ -1,0 +1,8 @@
+{
+ "id": "S110",
+ "role": "Deployer",
+ "intended_use": "Emotion recognition AI used in online learning platforms to gauge student engagement and adapt content delivery",
+ "system_type": "Student emotion analytics AI",
+ "input_data": "Webcam video, voice tone, interaction timestamps",
+ "domain": "Biometrics"
+}

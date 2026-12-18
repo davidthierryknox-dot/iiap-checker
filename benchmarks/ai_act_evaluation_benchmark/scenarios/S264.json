@@ -1,0 +1,8 @@
+{
+ "id": "S264",
+ "role": "Provider",
+ "intended_use": "AI that generates short motivational quotes from user‑provided keywords",
+ "system_type": "Template‑based quote generator",
+ "input_data": "User keywords, public quote database",
+ "domain": "Personal development"
+}

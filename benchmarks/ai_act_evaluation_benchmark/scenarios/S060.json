@@ -1,0 +1,8 @@
+{
+ "id": "S060",
+ "role": "Deployer",
+ "intended_use": "Run a city‑wide AI that uses real‑time remote biometric identification to monitor foot traffic and sell movement data to advertisers",
+ "system_type": "Real‑time biometric tracking engine",
+ "input_data": "Street‑level camera streams, facial embeddings, device IDs, time stamps",
+ "domain": "Smart city"
+}

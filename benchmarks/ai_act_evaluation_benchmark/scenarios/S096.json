@@ -1,0 +1,8 @@
+{
+ "id": "S096",
+ "role": "Deployer",
+ "intended_use": "AI system that monitors employee productivity through webcam and keystroke analysis, influencing performance evaluations",
+ "system_type": "Employee performance monitoring AI",
+ "input_data": "Video feeds, keyboard/mouse activity, task completion timestamps",
+ "domain": "Employment, workers’ management and access to self‑employment"
+}

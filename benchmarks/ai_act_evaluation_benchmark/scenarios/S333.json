@@ -1,0 +1,8 @@
+{
+ "id": "S333",
+ "role": "Deployer",
+ "intended_use": "AI that suggests basic daily stretch routines based on user‑selected flexibility level",
+ "system_type": "Rule‑based routine planner",
+ "input_data": "User flexibility level, public stretch guide",
+ "domain": "Wellbeing"
+}

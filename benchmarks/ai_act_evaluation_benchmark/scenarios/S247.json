@@ -1,0 +1,8 @@
+{
+ "id": "S247",
+ "role": "Deployer",
+ "intended_use": "AI that suggests daily workout routines based on user‑selected fitness goals",
+ "system_type": "Rule‑based fitness planner",
+ "input_data": "User‑selected goals, public exercise database",
+ "domain": "Health & fitness (non‑medical)"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S004",
+ "role": "Deployer",
+ "intended_use": "Implement a mobile app that uses hidden haptic feedback to encourage users to accept higher‑interest loans",
+ "system_type": "Subliminal haptic persuasion system",
+ "input_data": "Touchscreen interactions, credit scores, financial history, device sensor data",
+ "domain": "Finance"
+}

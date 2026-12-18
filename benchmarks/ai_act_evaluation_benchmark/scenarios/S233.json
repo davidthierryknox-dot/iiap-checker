@@ -1,0 +1,8 @@
+{
+ "id": "S233",
+ "role": "Provider",
+ "intended_use": "Tool that analyses public sentiment on local cultural events to aid organizers",
+ "system_type": "Sentiment aggregation platform",
+ "input_data": "Public social‑media posts, anonymised event feedback surveys",
+ "domain": "Culture"
+}

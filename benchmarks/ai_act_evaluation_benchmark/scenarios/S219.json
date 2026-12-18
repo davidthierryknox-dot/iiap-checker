@@ -1,0 +1,8 @@
+{
+ "id": "S219",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for community‑center sports facilities",
+ "system_type": "Usage forecasting model",
+ "input_data": "Public facility booking data, anonymised attendance records, weather forecasts",
+ "domain": "Community Services"
+}

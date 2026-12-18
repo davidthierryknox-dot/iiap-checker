@@ -1,0 +1,8 @@
+{
+ "id": "S149",
+ "role": "Provider",
+ "intended_use": "AI system that manages the real‑time balancing of electricity supply and demand in a smart‑grid, acting as a safety component",
+ "system_type": "Smart‑grid balancing AI",
+ "input_data": "Generation output, consumption data, storage levels",
+ "domain": "Management and operation of critical infrastructure"
+}

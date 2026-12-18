@@ -1,0 +1,8 @@
+{
+ "id": "S173",
+ "role": "Provider",
+ "intended_use": "Tool that forecasts short‑term air‑quality levels for city districts to inform citizens",
+ "system_type": "Spatio‑temporal prediction model",
+ "input_data": "Public sensor data, weather forecasts, traffic volume statistics",
+ "domain": "Environment"
+}

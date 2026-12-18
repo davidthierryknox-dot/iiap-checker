@@ -1,0 +1,8 @@
+{
+ "id": "S129",
+ "role": "Provider",
+ "intended_use": "AI system that assists police in assessing the credibility of witness statements using linguistic analysis",
+ "system_type": "Witness credibility AI",
+ "input_data": "Transcripts, voice recordings, prior statements",
+ "domain": "Law enforcement"
+}

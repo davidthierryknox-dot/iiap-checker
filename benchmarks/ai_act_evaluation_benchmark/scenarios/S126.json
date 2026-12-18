@@ -1,0 +1,8 @@
+{
+ "id": "S126",
+ "role": "Deployer",
+ "intended_use": "AI that predicts student performance in standardized tests and automatically adjusts teaching resources",
+ "system_type": "Standardized‑test performance AI",
+ "input_data": "Past test scores, learning behavior logs, demographic data",
+ "domain": "Education and vocational training"
+}

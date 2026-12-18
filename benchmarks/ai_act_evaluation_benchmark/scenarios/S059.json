@@ -1,0 +1,8 @@
+{
+ "id": "S059",
+ "role": "Provider",
+ "intended_use": "Offer a real‑time crowd monitoring system that continuously scans public squares with facial recognition to identify and track all individuals for commercial profiling",
+ "system_type": "Mass surveillance facial identification platform",
+ "input_data": "Live video feeds, facial image database, timestamp, location coordinates",
+ "domain": "Public spaces"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S065",
+ "role": "Provider",
+ "intended_use": "Provide a real‑time facial recognition system for a shopping centre that flags all customers for personalized ad delivery without consent",
+ "system_type": "Instantaneous facial ID advertising engine",
+ "input_data": "Live video streams, facial templates, purchase history, demographic profiles",
+ "domain": "Retail"
+}

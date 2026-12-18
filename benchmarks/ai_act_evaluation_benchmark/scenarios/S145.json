@@ -1,0 +1,8 @@
+{
+ "id": "S145",
+ "role": "Provider",
+ "intended_use": "AI system that assists prosecutors in assessing the reliability of digital forensic evidence",
+ "system_type": "Digital forensic reliability AI",
+ "input_data": "File metadata, hash values, chain‑of‑custody documentation",
+ "domain": "Law enforcement"
+}

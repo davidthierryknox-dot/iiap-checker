@@ -1,0 +1,8 @@
+{
+ "id": "S211",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for public bike‑sharing stations",
+ "system_type": "Demand forecasting algorithm",
+ "input_data": "Public bike‑share usage data, weather forecasts, event calendars",
+ "domain": "Urban Mobility"
+}

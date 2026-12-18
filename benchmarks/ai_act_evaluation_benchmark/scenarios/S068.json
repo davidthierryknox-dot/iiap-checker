@@ -1,0 +1,8 @@
+{
+ "id": "S068",
+ "role": "Deployer",
+ "intended_use": "Run a corporate lobby AI that continuously identifies employees and visitors to tailor background music and lighting based on inferred mood",
+ "system_type": "Real‑time biometric ambience controller",
+ "input_data": "Lobby camera feeds, facial feature vectors, employee IDs, time of day",
+ "domain": "Corporate"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S168",
+ "role": "Deployer",
+ "intended_use": "AI‑driven music recommendation service for streaming platforms",
+ "system_type": "Hybrid recommendation system",
+ "input_data": "Public music metadata, anonymised listening histories",
+ "domain": "Entertainment"
+}

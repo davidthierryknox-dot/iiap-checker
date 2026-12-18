@@ -1,0 +1,8 @@
+{
+ "id": "S070",
+ "role": "Deployer",
+ "intended_use": "Deploy a public‑square AI that uses remote biometric identification to monitor crowd density and sell real‑time occupancy data to event organizers",
+ "system_type": "Crowd density biometric monitoring system",
+ "input_data": "CCTV video, facial detection data, location coordinates, time stamps",
+ "domain": "Public spaces"
+}

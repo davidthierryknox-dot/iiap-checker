@@ -1,0 +1,8 @@
+{
+ "id": "S166",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced document summarisation tool for corporate reports",
+ "system_type": "Extractive summarisation model",
+ "input_data": "Corporate documents (non‑personal), publicly available reports",
+ "domain": "Business Services"
+}

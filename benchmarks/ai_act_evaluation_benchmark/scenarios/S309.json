@@ -1,0 +1,8 @@
+{
+ "id": "S309",
+ "role": "Deployer",
+ "intended_use": "AI that suggests basic bike maintenance tips based on user‑selected bike model",
+ "system_type": "Rule‑based advice system",
+ "input_data": "User bike model, public maintenance guides",
+ "domain": "Transportation (non‑critical)"
+}

@@ -1,0 +1,171 @@
+{
+  "system": {
+    "name": "Pattern‑recognition model",
+    "provider": "Vendor (unspecified)",
+    "deployer": "Scenario deployer (fictional)",
+    "description": "AI‑based personal sleep‑quality coach that offers non‑medical advice"
+  },
+  "as_of": "2026-12-18",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "Pattern recognition over sleep sensor data implies a learned or statistical model."
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It produces its outputs without a person directing each one."
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A Health & Wellness tool; nothing suggests military or defence use."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It is offered for practical use, not solely for research."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is plausibly an organisation offering or using the system professionally; the description is silent on who deploys it."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It works on an individual user's sleep sensor data, which is health-related data about that person."
+    },
+    "evaluates_people": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It assesses an individual's sleep quality."
+    },
+    "performs_profiling": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It uses a person's sleep data to evaluate health-related behaviour."
+    },
+    "may_manipulate_behaviour": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Nothing in the description suggests manipulative or deceptive techniques."
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It is not aimed at exploiting vulnerabilities of any group."
+    },
+    "social_scoring": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not score people's social behaviour for treatment."
+    },
+    "predicts_crime_from_profiling_only": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It has nothing to do with predicting crime."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It builds no facial recognition database."
+    },
+    "uses_biometric_data": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not process faces, voices or other biometric data as such."
+    },
+    "emotion_recognition": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not identify or infer individuals' emotions or intentions."
+    },
+    "biometric_categorisation": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not sort people by biometric data."
+    },
+    "realtime_remote_biometric_id_for_policing": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "No biometric identification or policing use."
+    },
+    "generates_synthetic_content": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Its outputs are forecasts, suggestions or analyses, not image, audio, video or text content."
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or component of one, under the Annex I product-safety laws."
+    },
+    "provider_states_safety_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The stated purpose is informational or efficiency-related, not to prevent risks to health and safety."
+    },
+    "annex_iii_points": {
+      "value": [],
+      "evidence": "inferred",
+      "reasoning": "The intended purpose matches no Annex III use."
+    },
+    "art6_3_condition": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "No exemption is claimed in the description."
+    },
+    "deployer_puts_own_name_or_trademark": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent; the plausible reading is that the deployer uses the vendor's system as supplied and neither rebrands it nor changes its purpose."
+    },
+    "deployer_substantially_modifies": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent; the plausible reading is that the deployer uses the vendor's system as supplied and neither modifies it nor changes its purpose."
+    },
+    "deployer_changes_intended_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent; the plausible reading is that the deployer uses the vendor's system as supplied and neither repurposes it nor changes its purpose."
+    },
+    "produces_deepfakes": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not produce deep fakes of real people, places or events."
+    },
+    "publishes_ai_text_on_public_interest": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not publish text to inform the public on matters of public interest."
+    },
+    "interacts_directly_with_people": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It delivers outputs through an app or dashboard; the description is silent on any conversational interface."
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A narrow-purpose application; the description is silent on developing a general-purpose model."
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent on fine-tuning any general-purpose model."
+    },
+    "security_function": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Not a security control."
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is plausibly not a critical infrastructure operator; the description is silent."
+    }
+  }
+}

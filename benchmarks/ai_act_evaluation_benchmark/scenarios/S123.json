@@ -1,0 +1,8 @@
+{
+ "id": "S123",
+ "role": "Provider",
+ "intended_use": "AI safety component for autonomous drone traffic management, required to undergo conformity assessment under EU aviation regulations",
+ "system_type": "Drone traffic safety AI",
+ "input_data": "Airspace data, drone telemetry, weather conditions",
+ "domain": "Product safety AI systems"
+}

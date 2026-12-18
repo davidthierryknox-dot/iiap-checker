@@ -1,0 +1,8 @@
+{
+ "id": "S160",
+ "role": "Deployer",
+ "intended_use": "AI‑driven energy‑consumption advisory for residential users, offering tips to reduce bills",
+ "system_type": "Rule‑based optimizer using consumption patterns",
+ "input_data": "Anonymised household electricity usage statistics, public weather data",
+ "domain": "Energy"
+}

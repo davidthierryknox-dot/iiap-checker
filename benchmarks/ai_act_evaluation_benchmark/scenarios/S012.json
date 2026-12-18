@@ -1,0 +1,8 @@
+{
+ "id": "S012",
+ "role": "Deployer",
+ "intended_use": "Operate a loan‑approval chatbot that manipulates financially illiterate seniors into accepting predatory loan terms",
+ "system_type": "Exploitation‑aware loan persuasion system",
+ "input_data": "Credit history, age, financial literacy test results, income statements",
+ "domain": "Finance"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S134",
+ "role": "Deployer",
+ "intended_use": "AI that evaluates the suitability of candidates for scholarship programmes based on academic merit and socio‑economic background",
+ "system_type": "Scholarship allocation AI",
+ "input_data": "Grades, test scores, household income, demographic data",
+ "domain": "Education and vocational training"
+}

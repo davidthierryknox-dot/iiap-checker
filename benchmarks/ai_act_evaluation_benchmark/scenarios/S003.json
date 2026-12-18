@@ -1,0 +1,8 @@
+{
+ "id": "S003",
+ "role": "Provider",
+ "intended_use": "Offer a background music AI that embeds low‑frequency tones to increase impulse buying in supermarkets",
+ "system_type": "Behavioral audio influence platform",
+ "input_data": "In‑store audio feeds, sales data, shopper movement patterns, age data",
+ "domain": "Supermarket"
+}

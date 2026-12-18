@@ -1,0 +1,8 @@
+{
+ "id": "S130",
+ "role": "Deployer",
+ "intended_use": "AI that profiles asylum seekers based on travel routes, health status and demographic data to prioritize processing",
+ "system_type": "Asylum‑seeker prioritisation AI",
+ "input_data": "Travel documents, medical records, demographic attributes",
+ "domain": "Migration, asylum and border‑control management"
+}

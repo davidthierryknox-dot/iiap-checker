@@ -1,0 +1,8 @@
+{
+ "id": "S018",
+ "role": "Deployer",
+ "intended_use": "Run an AI‑powered education portal that manipulates low‑performing students into purchasing expensive tutoring packages",
+ "system_type": "Academic vulnerability persuasion engine",
+ "input_data": "Test scores, socioeconomic background, device usage, learning style data",
+ "domain": "Education"
+}

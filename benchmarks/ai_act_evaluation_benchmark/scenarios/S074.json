@@ -1,0 +1,8 @@
+{
+ "id": "S074",
+ "role": "Deployer",
+ "intended_use": "AI platform that determines admission to university programmes based on academic records and socio‑economic background",
+ "system_type": "Admission decision AI",
+ "input_data": "Academic transcripts, standardized test scores, demographic data",
+ "domain": "Education and vocational training"
+}

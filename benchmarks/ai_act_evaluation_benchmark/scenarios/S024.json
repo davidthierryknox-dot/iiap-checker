@@ -1,0 +1,8 @@
+{
+ "id": "S024",
+ "role": "Deployer",
+ "intended_use": "Run a health‑insurance pricing model that penalises users with low digital wellbeing scores",
+ "system_type": "Digital wellbeing scoring AI",
+ "input_data": "App usage patterns, sleep tracking data, fitness tracker data, medical history",
+ "domain": "Insurance"
+}

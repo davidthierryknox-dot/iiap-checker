@@ -1,0 +1,8 @@
+{
+ "id": "S315",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic garden composting tips based on user‑selected waste types",
+ "system_type": "Rule‑based advice system",
+ "input_data": "User waste types, public composting guidelines",
+ "domain": "Gardening"
+}

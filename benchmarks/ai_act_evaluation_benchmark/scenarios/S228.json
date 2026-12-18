@@ -1,0 +1,8 @@
+{
+ "id": "S228",
+ "role": "Deployer",
+ "intended_use": "AI‑based personal productivity assistant that suggests task prioritisation",
+ "system_type": "Recommendation engine",
+ "input_data": "Anonymised task lists, public productivity research",
+ "domain": "Consumer Technology"
+}

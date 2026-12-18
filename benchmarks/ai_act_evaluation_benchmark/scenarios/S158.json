@@ -1,0 +1,8 @@
+{
+ "id": "S158",
+ "role": "Deployer",
+ "intended_use": "Chatbot that assists citizens with non‑urgent municipal service queries (e.g., waste collection schedules)",
+ "system_type": "Conversational AI with predefined answer templates",
+ "input_data": "Public service FAQs, anonymised user interaction logs",
+ "domain": "Public Services"
+}

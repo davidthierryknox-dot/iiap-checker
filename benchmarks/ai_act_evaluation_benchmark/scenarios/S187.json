@@ -1,0 +1,8 @@
+{
+ "id": "S187",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term water‑usage peaks for residential districts to aid utility planning",
+ "system_type": "Predictive analytics model",
+ "input_data": "Anonymised household water consumption data, weather forecasts",
+ "domain": "Utilities"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S020",
+ "role": "Deployer",
+ "intended_use": "Implement a city‑wide citizen rating platform that limits eligibility for municipal permits based on a behavioural score",
+ "system_type": "Behavioural evaluation and scoring system",
+ "input_data": "Public transport usage, waste disposal records, online interactions, demographic data",
+ "domain": "Local government"
+}

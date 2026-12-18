@@ -1,0 +1,8 @@
+{
+ "id": "S162",
+ "role": "Deployer",
+ "intended_use": "AI assistant that helps students practice language skills through interactive exercises",
+ "system_type": "Natural language generation and assessment",
+ "input_data": "Public language corpora, anonymised learner interaction data",
+ "domain": "Education"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S191",
+ "role": "Provider",
+ "intended_use": "System that predicts optimal cleaning schedules for office spaces based on occupancy patterns",
+ "system_type": "Rule‑based scheduler",
+ "input_data": "Anonymised badge‑in data, public building usage statistics",
+ "domain": "Facilities Management"
+}

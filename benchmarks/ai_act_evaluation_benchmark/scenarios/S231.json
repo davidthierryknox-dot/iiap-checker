@@ -1,0 +1,8 @@
+{
+ "id": "S231",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term demand for municipal bike‑repair stations",
+ "system_type": "Demand forecasting algorithm",
+ "input_data": "Public bike‑share usage data, anonymised repair logs, weather forecasts",
+ "domain": "Urban Mobility"
+}

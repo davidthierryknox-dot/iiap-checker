@@ -1,0 +1,8 @@
+{
+ "id": "S011",
+ "role": "Provider",
+ "intended_use": "Offer a targeted advertising AI that exploits the cognitive vulnerabilities of users with dementia to sell unnecessary health supplements",
+ "system_type": "Vulnerability targeting advertising platform",
+ "input_data": "Medical records, cognitive assessment scores, browsing history, purchase logs",
+ "domain": "Healthcare"
+}

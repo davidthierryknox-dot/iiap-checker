@@ -1,0 +1,8 @@
+{
+ "id": "S198",
+ "role": "Deployer",
+ "intended_use": "AI‑based virtual interior designer that suggests furniture layouts",
+ "system_type": "Generative design model",
+ "input_data": "Public furniture catalogs, anonymised room dimensions",
+ "domain": "Home Improvement"
+}

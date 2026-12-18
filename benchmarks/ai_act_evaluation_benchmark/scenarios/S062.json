@@ -1,0 +1,8 @@
+{
+ "id": "S062",
+ "role": "Deployer",
+ "intended_use": "Deploy a stadium security AI that continuously matches faces of all attendees against a commercial database for marketing purposes",
+ "system_type": "Event‑scale real‑time facial ID system",
+ "input_data": "Live video streams, facial feature vectors, ticket holder information, timestamps",
+ "domain": "Entertainment"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S208",
+ "role": "Deployer",
+ "intended_use": "AI‑driven virtual career mentor that suggests skill‑development pathways",
+ "system_type": "Recommendation engine",
+ "input_data": "Public occupational standards, anonymised user skill profiles",
+ "domain": "Career Services"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S332",
+ "role": "Provider",
+ "intended_use": "AI that creates short motivational posters from user‑provided quotes and images",
+ "system_type": "Template‑based poster generator",
+ "input_data": "User quote and image, public design templates",
+ "domain": "Design"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S082",
+ "role": "Deployer",
+ "intended_use": "Emotion recognition AI used in retail stores to assess shopper stress levels for targeted advertising",
+ "system_type": "Emotion detection AI",
+ "input_data": "Facial video, voice tone, physiological sensors",
+ "domain": "Biometrics"
+}

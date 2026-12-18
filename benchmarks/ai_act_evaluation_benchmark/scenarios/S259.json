@@ -1,0 +1,8 @@
+{
+ "id": "S259",
+ "role": "Deployer",
+ "intended_use": "AI that suggests movie titles based on genre and mood selected by the user",
+ "system_type": "Content‑based recommendation engine",
+ "input_data": "User genre/mood selections, public movie metadata",
+ "domain": "Entertainment"
+}

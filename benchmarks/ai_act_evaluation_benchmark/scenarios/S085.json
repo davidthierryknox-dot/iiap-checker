@@ -1,0 +1,8 @@
+{
+ "id": "S085",
+ "role": "Provider",
+ "intended_use": "AI platform that evaluates student exam submissions for plagiarism and cheating in real time",
+ "system_type": "Exam monitoring AI",
+ "input_data": "Student code submissions, text similarity databases, webcam feeds",
+ "domain": "Education and vocational training"
+}

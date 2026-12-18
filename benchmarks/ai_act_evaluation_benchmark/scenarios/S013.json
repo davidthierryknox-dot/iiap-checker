@@ -1,0 +1,8 @@
+{
+ "id": "S013",
+ "role": "Provider",
+ "intended_use": "Provide a marketing AI that leverages disability‑related data to push high‑priced assistive devices to vulnerable users",
+ "system_type": "Disability exploitation marketing engine",
+ "input_data": "Medical disability reports, purchase history, income data, location data",
+ "domain": "Assistive technology"
+}

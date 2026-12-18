@@ -1,0 +1,8 @@
+{
+ "id": "S030",
+ "role": "Deployer",
+ "intended_use": "Deploy a neighborhood safety platform that flags residents as high‑risk based on inferred aggression levels from online comments",
+ "system_type": "Aggression inference risk scoring system",
+ "input_data": "Forum comments, video uploads, facial expression analysis, demographic data",
+ "domain": "Public safety"
+}

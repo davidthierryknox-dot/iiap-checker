@@ -1,0 +1,8 @@
+{
+ "id": "S106",
+ "role": "Deployer",
+ "intended_use": "AI that determines eligibility for unemployment benefits based on income and work history, with automatic benefit allocation",
+ "system_type": "Unemployment benefit eligibility AI",
+ "input_data": "Tax records, employment contracts, bank statements",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

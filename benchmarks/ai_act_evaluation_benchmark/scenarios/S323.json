@@ -1,0 +1,8 @@
+{
+ "id": "S323",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple home energy‑saving tips based on user‑selected appliance list",
+ "system_type": "Rule‑based advice system",
+ "input_data": "User appliance list, public energy‑saving guidelines",
+ "domain": "Home improvement"
+}

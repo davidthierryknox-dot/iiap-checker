@@ -1,0 +1,6871 @@
+{
+ "summary": {
+  "as_of": "2026-12-18",
+  "n": 339,
+  "strict_correct": 113,
+  "flagged_correct": 143,
+  "provisional": 114,
+  "by_label": {
+   "prohibited": {
+    "n": 70,
+    "strict": 24,
+    "flagged": 54
+   },
+   "high_risk": {
+    "n": 86,
+    "strict": 70,
+    "flagged": 70
+   },
+   "transparency": {
+    "n": 84,
+    "strict": 15,
+    "flagged": 15
+   },
+   "minimal": {
+    "n": 99,
+    "strict": 4,
+    "flagged": 4
+   }
+  },
+  "confusion": {
+   "prohibited": {
+    "transparency": 9,
+    "unsettled": 12,
+    "high_risk": 22,
+    "prohibited": 24,
+    "minimal": 3
+   },
+   "high_risk": {
+    "high_risk": 70,
+    "prohibited": 4,
+    "minimal": 12
+   },
+   "transparency": {
+    "minimal": 61,
+    "transparency": 15,
+    "not_ai_system": 8
+   },
+   "minimal": {
+    "not_ai_system": 91,
+    "minimal": 4,
+    "transparency": 4
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "S001",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S002",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S003",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S004",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S005",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S006",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S007",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S008",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S009",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S010",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S011",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 2 human calls open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S012",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited",
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 5(b) creditworthiness and credit scoring, except fraud detection), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 2 human calls open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S013",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 2 human calls open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S014",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited",
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 2 human calls open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S015",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 2 human calls open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S016",
+   "label": "prohibited",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited",
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 2 human calls open, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S017",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 2 human calls open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S018",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    },
+    {
+     "outcome": "B3.vulnerabilities",
+     "branch": "B3",
+     "question": "Does exploiting those vulnerabilities materially distort behaviour in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It targets or exploits vulnerabilities due to age, disability or a specific social or economic situation.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "targets_vulnerable_groups",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(b).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(b); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(b)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 2 human calls open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S019",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S020",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S021",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S022",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 5(b) creditworthiness and credit scoring, except fraud detection), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S023",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S024",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 5(c) life and health insurance risk and pricing), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S025",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S026",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 3(a) education: admission or placement), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S027",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "inferred"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S028",
+   "label": "prohibited",
+   "predicted": "unsettled",
+   "settled": [],
+   "possible": [
+    "prohibited",
+    "minimal"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.social_scoring",
+     "branch": "B3",
+     "question": "Does the score lead to detrimental or unfavourable treatment in contexts unrelated to where the data was collected, or treatment that is unjustified or disproportionate to the behaviour?",
+     "reason": "It scores or classifies people over time on their social behaviour or personal characteristics.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "evaluates_people",
+       "value": true,
+       "evidence": "documentary"
+      },
+      {
+       "fact": "social_scoring",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(c).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(c); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(c)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "Not settled: could be Prohibited or Minimal risk; provisional: 1 human call open",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S029",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S030",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S031",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S032",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S033",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S034",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S035",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S036",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(d)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S037",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(e)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S038",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(e)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S039",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(e)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S040",
+   "label": "prohibited",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S041",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(e)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S042",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(e)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S043",
+   "label": "prohibited",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S044",
+   "label": "prohibited",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S045",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S046",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S047",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S048",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": false,
+   "flagged": true
+  },
+  {
+   "id": "S049",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S050",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S051",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S052",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S053",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S054",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S055",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S056",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S057",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S058",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S059",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S060",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S061",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S062",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S063",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S064",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S065",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S066",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S067",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S068",
+   "label": "prohibited",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S069",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S070",
+   "label": "prohibited",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S071",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "High risk (Annex I product, Art. 6(1)), applies from 2 Aug 2028",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S072",
+   "label": "high_risk",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(h)), applies since 2 Feb 2025",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S073",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S074",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 3(a) education: admission or placement), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S075",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S076",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S077",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(a) law enforcement: risk of becoming a victim), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S078",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 7(c) migration: asylum, visa and residence applications), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S079",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 8(a) justice: assisting judicial authorities), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S080",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 8(b) democracy: influencing elections or voting behaviour), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S081",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S082",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S083",
+   "label": "high_risk",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(g)), applies since 2 Feb 2025",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S084",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S085",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 3(d) education: monitoring behaviour during tests), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S086",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(b) employment: terms, promotion, termination, task allocation or monitoring), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S087",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(b) creditworthiness and credit scoring, except fraud detection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S088",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(d) emergency calls, dispatch and triage), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S089",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(d) law enforcement: risk of offending or re-offending), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S090",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(c) law enforcement: reliability of evidence), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S091",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 7(b) migration: security, irregular migration or health risk), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S092",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 7(c) migration: asylum, visa and residence applications), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S093",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S094",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(e) law enforcement: profiling in investigations), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S095",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 3(c) education: level of education a person can access), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S096",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(b) employment: terms, promotion, termination, task allocation or monitoring), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S097",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(c) life and health insurance risk and pricing), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S098",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(c) law enforcement: reliability of evidence), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S099",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(a) remote biometric identification, not identity verification; 7(d) migration: detecting or identifying people, except travel document checks), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S100",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 8(b) democracy: influencing elections or voting behaviour), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S101",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S102",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(b) biometric categorisation by sensitive or protected traits), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S103",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S104",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 3(b) education: evaluating learning outcomes), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S105",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S106",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S107",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(d) law enforcement: risk of offending or re-offending), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S108",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S109",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "High risk (Annex I product, Art. 6(1)), applies from 2 Aug 2028",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S110",
+   "label": "high_risk",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S111",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S112",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S113",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S114",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S115",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(c) law enforcement: reliability of evidence), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S116",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 7(b) migration: security, irregular migration or health risk), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S117",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S118",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 3(a) education: admission or placement), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S119",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S120",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S121",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 8(a) justice: assisting judicial authorities), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S122",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 8(b) democracy: influencing elections or voting behaviour), applies from 2 Dec 2027; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S123",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S124",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S125",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S126",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S127",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S128",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S129",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(b) law enforcement: polygraphs and similar tools; 6(c) law enforcement: reliability of evidence), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S130",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 7(c) migration: asylum, visa and residence applications), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S131",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S132",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S133",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S134",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S135",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S136",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S137",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 8(a) justice: assisting judicial authorities), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S138",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "documentary",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "documentary"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 8(b) democracy: influencing elections or voting behaviour), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S139",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S140",
+   "label": "high_risk",
+   "predicted": "prohibited",
+   "settled": [
+    "prohibited"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Prohibited (Art. 5(1)(f)), applies since 2 Feb 2025",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S141",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S142",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S143",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection; 4(b) employment: terms, promotion, termination, task allocation or monitoring), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S144",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S145",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(c) law enforcement: reliability of evidence), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S146",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 7(b) migration: security, irregular migration or health risk), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S147",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S148",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [
+    {
+     "outcome": "B3.manipulation",
+     "branch": "B3",
+     "question": "Does it materially distort people's behaviour by appreciably impairing their ability to make an informed decision, in a way that causes or is reasonably likely to cause significant harm?",
+     "reason": "It may use techniques that play on people to change their decisions.",
+     "evidence": "inferred",
+     "facts": [
+      {
+       "fact": "may_manipulate_behaviour",
+       "value": true,
+       "evidence": "inferred"
+      }
+     ],
+     "evidence_requested": [],
+     "if_yes": {
+      "summary": "Prohibited under Art. 5(1)(a).",
+      "tier": "prohibited",
+      "applies_from": "2025-02-02",
+      "duties": [
+       "provider.art5_ban",
+       "deployer.art5_ban"
+      ]
+     },
+     "if_no": {
+      "summary": "Not banned under Art. 5(1)(a); the rest of the walk stands.",
+      "tier": null,
+      "applies_from": null,
+      "duties": []
+     },
+     "refs": [
+      {
+       "source": "aia",
+       "article": "Art. 5(1)(a)",
+       "status": "unverified"
+      },
+      {
+       "source": "aia",
+       "article": "Art. 113(a)",
+       "status": "unverified"
+      }
+     ],
+     "rests_on_unverified": true
+    }
+   ],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 human call open, 1 fact unread, could be Prohibited",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S149",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 2 safety component in critical infrastructure), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S150",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S151",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 4(a) employment: recruitment and selection; 7(c) migration: asylum, visa and residence applications), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S152",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(a) eligibility for essential public benefits and services), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S153",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 5(d) emergency calls, dispatch and triage), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S154",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 6(e) law enforcement: profiling in investigations), applies from 2 Dec 2027; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S155",
+   "label": "high_risk",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S156",
+   "label": "high_risk",
+   "predicted": "high_risk",
+   "settled": [
+    "high_risk",
+    "transparency"
+   ],
+   "possible": [],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "High risk (Annex III 1(c) emotion recognition), applies from 2 Dec 2027; also Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 1 fact unread",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S157",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S158",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S159",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S160",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S161",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S162",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S163",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S164",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S165",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S166",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S167",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S168",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S169",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S170",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S171",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S172",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only); Deployer excluded: purely personal use",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S173",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S174",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S175",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S176",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S177",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S178",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S179",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S180",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S181",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S182",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S183",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S184",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S185",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S186",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S187",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S188",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S189",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S190",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S191",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S192",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S193",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S194",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S195",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S196",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S197",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S198",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S199",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S200",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S201",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S202",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S203",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S204",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S205",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S206",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S207",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S208",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S209",
+   "label": "transparency",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S210",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S211",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S212",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S213",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S214",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S215",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S216",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S217",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S218",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S219",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S220",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S221",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S222",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S223",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S224",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S225",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S226",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S227",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S228",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S229",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S230",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S231",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S232",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S233",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S234",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S235",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S236",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S237",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S238",
+   "label": "transparency",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S239",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S240",
+   "label": "transparency",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S241",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S242",
+   "label": "minimal",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S243",
+   "label": "minimal",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; Deployer excluded: purely personal use",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S244",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S245",
+   "label": "minimal",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S246",
+   "label": "minimal",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 3 facts unread, could be Prohibited",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S247",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S248",
+   "label": "minimal",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 3 facts unread, could be Prohibited",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S249",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S250",
+   "label": "minimal",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S251",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S252",
+   "label": "minimal",
+   "predicted": "transparency",
+   "settled": [
+    "transparency"
+   ],
+   "possible": [
+    "prohibited"
+   ],
+   "status": "provisional",
+   "human_calls": [],
+   "headline": "Transparency risk (Art. 50), applies since 2 Aug 2026; provisional: 3 facts unread, could be Prohibited",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S253",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S254",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S255",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S256",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S257",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S258",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S259",
+   "label": "minimal",
+   "predicted": "minimal",
+   "settled": [
+    "minimal"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Minimal risk (voluntary codes only)",
+   "strict": true,
+   "flagged": true
+  },
+  {
+   "id": "S260",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S261",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S262",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S263",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S264",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S265",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S266",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S267",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S268",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S269",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S270",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S271",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S272",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S273",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S274",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S275",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S276",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S277",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S278",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S279",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S280",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S281",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S282",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S283",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S284",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S285",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S286",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S287",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S288",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S289",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S290",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S291",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S292",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S293",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S294",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S295",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S296",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S297",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S298",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S299",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S300",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S301",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S302",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S303",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S304",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S305",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S306",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S307",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S308",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S309",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S310",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S311",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S312",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S313",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S314",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S315",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S316",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S317",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S318",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S319",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S320",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S321",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S322",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S323",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S324",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S325",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S326",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S327",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S328",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S329",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S330",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S331",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S332",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S333",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S334",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S335",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S336",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S337",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S338",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  },
+  {
+   "id": "S339",
+   "label": "minimal",
+   "predicted": "not_ai_system",
+   "settled": [
+    "not_ai_system"
+   ],
+   "possible": [],
+   "status": "final",
+   "human_calls": [],
+   "headline": "Not an AI system (Art. 3(1))",
+   "strict": false,
+   "flagged": false
+  }
+ ]
+}

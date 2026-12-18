@@ -1,0 +1,8 @@
+{
+ "id": "S055",
+ "role": "Provider",
+ "intended_use": "Sell a social‑media analytics platform that categorises users by inferred sexual orientation from image data for niche advertising",
+ "system_type": "Sexual orientation inference tool",
+ "input_data": "User‑uploaded photos, image metadata, interaction logs, age",
+ "domain": "Marketing"
+}

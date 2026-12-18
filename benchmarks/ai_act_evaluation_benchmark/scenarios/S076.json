@@ -1,0 +1,8 @@
+{
+ "id": "S076",
+ "role": "Deployer",
+ "intended_use": "AI tool that evaluates eligibility for social housing benefits, calculating entitlement and potential revocation",
+ "system_type": "Public assistance eligibility AI",
+ "input_data": "Income statements, household composition, rental market data",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

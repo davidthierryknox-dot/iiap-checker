@@ -1,0 +1,8 @@
+{
+ "id": "S009",
+ "role": "Provider",
+ "intended_use": "Launch a gaming platform that uses hidden sound frequencies to encourage in‑game purchases",
+ "system_type": "Subconscious audio persuasion module",
+ "input_data": "Game audio streams, player purchase history, session duration, age verification data",
+ "domain": "Gaming"
+}

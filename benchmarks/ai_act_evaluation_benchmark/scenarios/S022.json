@@ -1,0 +1,8 @@
+{
+ "id": "S022",
+ "role": "Deployer",
+ "intended_use": "Deploy a banking AI that reduces loan limits for users with low social engagement scores",
+ "system_type": "Social interaction based credit assessment system",
+ "input_data": "Social media engagement, transaction history, credit score, age",
+ "domain": "Banking"
+}

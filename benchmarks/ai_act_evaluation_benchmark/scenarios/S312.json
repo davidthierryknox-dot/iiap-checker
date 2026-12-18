@@ -1,0 +1,8 @@
+{
+ "id": "S312",
+ "role": "Provider",
+ "intended_use": "AI that creates basic event agenda outlines from user‑provided event type and duration",
+ "system_type": "Template‑based agenda generator",
+ "input_data": "User event type and duration, public agenda templates",
+ "domain": "Event planning"
+}

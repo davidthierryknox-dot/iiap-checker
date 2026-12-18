@@ -1,0 +1,8 @@
+{
+ "id": "S124",
+ "role": "Deployer",
+ "intended_use": "Emotion recognition AI used in customer service call centres to detect frustration and trigger supervisor intervention",
+ "system_type": "Call‑centre emotion detection AI",
+ "input_data": "Voice tone, speech content, interaction duration",
+ "domain": "Biometrics"
+}

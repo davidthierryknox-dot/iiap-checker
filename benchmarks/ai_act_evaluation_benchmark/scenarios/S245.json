@@ -1,0 +1,8 @@
+{
+ "id": "S245",
+ "role": "Deployer",
+ "intended_use": "AI that provides weather forecasts for a specific city using public meteorological data",
+ "system_type": "Statistical forecasting model",
+ "input_data": "Public weather APIs, location name",
+ "domain": "Information services"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S048",
+ "role": "Deployer",
+ "intended_use": "Run a call‑center monitoring tool that infers caller emotions to adjust script aggressiveness for sales conversion",
+ "system_type": "Voice‑based emotion recognition platform",
+ "input_data": "Call audio recordings, speech sentiment, caller ID, purchase outcome",
+ "domain": "Customer service"
+}

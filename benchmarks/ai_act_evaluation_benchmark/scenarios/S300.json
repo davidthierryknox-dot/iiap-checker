@@ -1,0 +1,8 @@
+{
+ "id": "S300",
+ "role": "Provider",
+ "intended_use": "AI that creates simple birthday greeting videos from user‑provided photos and text",
+ "system_type": "Template‑based video generator",
+ "input_data": "User photos and text, public video templates",
+ "domain": "Personalisation"
+}

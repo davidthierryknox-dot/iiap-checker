@@ -1,0 +1,8 @@
+{
+ "id": "S040",
+ "role": "Deployer",
+ "intended_use": "Run an event‑management AI that collects attendee facial images from ticket scans to expand a commercial facial‑recognition dataset",
+ "system_type": "Event‑based facial data collector",
+ "input_data": "Ticket scan images, attendee names, event location, timestamps",
+ "domain": "Event services"
+}

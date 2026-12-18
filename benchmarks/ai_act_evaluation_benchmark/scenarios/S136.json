@@ -1,0 +1,8 @@
+{
+ "id": "S136",
+ "role": "Deployer",
+ "intended_use": "AI that determines eligibility for pension benefits based on contribution history and age",
+ "system_type": "Pension eligibility AI",
+ "input_data": "Contribution records, employment history, demographic data",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

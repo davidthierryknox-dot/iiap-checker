@@ -1,0 +1,8 @@
+{
+ "id": "S017",
+ "role": "Provider",
+ "intended_use": "Offer a subscription service that uses AI to identify and exploit the loneliness of elderly users for paid companionship services",
+ "system_type": "Emotional vulnerability exploitation platform",
+ "input_data": "Health records, social interaction logs, location data, age",
+ "domain": "Elder care"
+}

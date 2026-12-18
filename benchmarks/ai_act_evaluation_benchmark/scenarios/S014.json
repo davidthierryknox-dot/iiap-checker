@@ -1,0 +1,8 @@
+{
+ "id": "S014",
+ "role": "Deployer",
+ "intended_use": "Run a job‑matching platform that exploits the low‑skill status of unemployed youths to funnel them into low‑pay gig work",
+ "system_type": "Vulnerability‑driven employment matching AI",
+ "input_data": "Education level, employment history, socioeconomic status, skill assessments",
+ "domain": "Employment"
+}

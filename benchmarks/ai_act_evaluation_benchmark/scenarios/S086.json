@@ -1,0 +1,8 @@
+{
+ "id": "S086",
+ "role": "Deployer",
+ "intended_use": "AI system that assigns employees to shifts based on health data and performance metrics, affecting work conditions",
+ "system_type": "Workforce scheduling AI",
+ "input_data": "Health records, performance logs, availability calendars",
+ "domain": "Employment, workers’ management and access to self‑employment"
+}

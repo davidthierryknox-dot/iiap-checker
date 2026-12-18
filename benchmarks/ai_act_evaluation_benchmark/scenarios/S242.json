@@ -1,0 +1,8 @@
+{
+ "id": "S242",
+ "role": "Provider",
+ "intended_use": "AI tool that suggests playlist songs based on user‑selected mood tags",
+ "system_type": "Simple recommendation engine",
+ "input_data": "Public music metadata, user‑selected mood tags (non‑personal)",
+ "domain": "Entertainment"
+}

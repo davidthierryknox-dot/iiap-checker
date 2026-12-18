@@ -1,0 +1,8 @@
+{
+ "id": "S164",
+ "role": "Deployer",
+ "intended_use": "AI‑based itinerary planner for tourists that suggests attractions based on preferences",
+ "system_type": "Content‑based recommendation engine",
+ "input_data": "Public points‑of‑interest data, anonymised user preference surveys",
+ "domain": "Tourism"
+}

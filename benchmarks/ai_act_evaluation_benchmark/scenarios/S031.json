@@ -1,0 +1,8 @@
+{
+ "id": "S031",
+ "role": "Provider",
+ "intended_use": "Provide a school‑discipline AI that predicts which students are likely to commit violent acts using personality profiling",
+ "system_type": "Student criminal risk prediction engine",
+ "input_data": "Student essays, social media activity, behavioural logs, psychometric test results",
+ "domain": "Education"
+}

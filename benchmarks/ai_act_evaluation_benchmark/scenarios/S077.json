@@ -1,0 +1,8 @@
+{
+ "id": "S077",
+ "role": "Provider",
+ "intended_use": "AI system used by police to assess the risk of a person becoming a victim of violent crime, influencing resource allocation",
+ "system_type": "Victim risk assessment AI",
+ "input_data": "Crime statistics, personal history, location data, social network analysis",
+ "domain": "Law enforcement"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S054",
+ "role": "Deployer",
+ "intended_use": "Deploy an AI that analyses customers’ facial characteristics to assign them to racial market segments for product pricing",
+ "system_type": "Racial segmentation profiling system",
+ "input_data": "Store camera footage, purchase history, demographic data, location",
+ "domain": "Retail"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S251",
+ "role": "Deployer",
+ "intended_use": "AI that suggests garden plant arrangements based on sunlight exposure entered by the user",
+ "system_type": "Rule‑based horticulture advisor",
+ "input_data": "User‑provided garden parameters, public plant database",
+ "domain": "Gardening"
+}

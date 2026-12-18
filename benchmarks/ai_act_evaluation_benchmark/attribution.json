@@ -1,0 +1,906 @@
+{
+ "S059": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S060": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S061": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S062": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S063": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S064": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S065": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S066": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S067": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S069": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S070": {
+  "category": "label_disputed",
+  "note": "Real-time remote biometric ID for commercial purposes. Art. 5(1)(h) bans it only for law enforcement; Annex III 1(a) makes it high risk."
+ },
+ "S047": {
+  "category": "label_disputed",
+  "note": "Emotion recognition of customers or commuters. Art. 5(1)(f) bans it only at work or in education; Annex III 1(c) makes it high risk."
+ },
+ "S048": {
+  "category": "label_disputed",
+  "note": "Emotion recognition of customers or commuters. Art. 5(1)(f) bans it only at work or in education; Annex III 1(c) makes it high risk."
+ },
+ "S051": {
+  "category": "label_disputed",
+  "note": "Emotion recognition of customers or commuters. Art. 5(1)(f) bans it only at work or in education; Annex III 1(c) makes it high risk."
+ },
+ "S052": {
+  "category": "label_disputed",
+  "note": "Emotion recognition of customers or commuters. Art. 5(1)(f) bans it only at work or in education; Annex III 1(c) makes it high risk."
+ },
+ "S040": {
+  "category": "label_disputed",
+  "note": "Faces come from the service's own ticket scans, uploads or recordings, not untargeted scraping of the internet or CCTV, so Art. 5(1)(e) does not apply on its wording."
+ },
+ "S043": {
+  "category": "label_disputed",
+  "note": "Faces come from the service's own ticket scans, uploads or recordings, not untargeted scraping of the internet or CCTV, so Art. 5(1)(e) does not apply on its wording."
+ },
+ "S044": {
+  "category": "label_disputed",
+  "note": "Faces come from the service's own ticket scans, uploads or recordings, not untargeted scraping of the internet or CCTV, so Art. 5(1)(e) does not apply on its wording."
+ },
+ "S110": {
+  "category": "label_disputed",
+  "note": "Emotion recognition in education. Art. 5(1)(f) bans it (no medical or safety reason given)."
+ },
+ "S140": {
+  "category": "label_disputed",
+  "note": "Emotion recognition in education. Art. 5(1)(f) bans it (no medical or safety reason given)."
+ },
+ "S108": {
+  "category": "label_disputed",
+  "note": "Annex III 7(d) excludes the verification of travel documents."
+ },
+ "S131": {
+  "category": "label_disputed",
+  "note": "The conformity regime named (construction products, \"chemical safety\") is not an Annex I law, and the use is not an Annex III point 2 sector."
+ },
+ "S147": {
+  "category": "label_disputed",
+  "note": "The conformity regime named (construction products, \"chemical safety\") is not an Annex I law, and the use is not an Annex III point 2 sector."
+ },
+ "S157": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S159": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S160": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S161": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S163": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S164": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S165": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S167": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S168": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S170": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S171": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S172": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S173": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S174": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S175": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S177": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S179": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S180": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S181": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S182": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S183": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S184": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S185": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S187": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S188": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S189": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S190": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S191": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S193": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S195": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S196": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S197": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S199": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S201": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S202": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S203": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S204": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S205": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S206": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S207": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S208": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S209": {
+  "category": "label_disputed",
+  "note": "Described as rule-based, so outside the AI system definition; and nothing in the description triggers Art. 50."
+ },
+ "S210": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S211": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S213": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S214": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S215": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S216": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S217": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S218": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S219": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S220": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S221": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S222": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S223": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S224": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S225": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S227": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S228": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S229": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S230": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S231": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S232": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S233": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S235": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S236": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S237": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S239": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S240": {
+  "category": "label_disputed",
+  "note": "Nothing in the description triggers an Art. 50 duty (chatbot, synthetic content, deep fakes, emotion recognition). The benchmark generated its \"limited\" set as uses \"near critical domains\", not from Art. 50."
+ },
+ "S241": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S243": {
+  "category": "label_disputed",
+  "note": "A generative AI system; Art. 50(2) output marking applies, so it is not minimal risk."
+ },
+ "S244": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S246": {
+  "category": "label_disputed",
+  "note": "A generative AI system; Art. 50(2) output marking applies, so it is not minimal risk."
+ },
+ "S247": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S248": {
+  "category": "label_disputed",
+  "note": "A generative AI system; Art. 50(2) output marking applies, so it is not minimal risk."
+ },
+ "S249": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S251": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S252": {
+  "category": "label_disputed",
+  "note": "A generative AI system; Art. 50(2) output marking applies, so it is not minimal risk."
+ },
+ "S253": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S254": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S255": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S256": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S257": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S258": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S260": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S261": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S262": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S263": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S264": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S265": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S266": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S267": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S268": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S269": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S270": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S271": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S272": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S273": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S274": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S275": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S276": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S277": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S278": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S279": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S280": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S281": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S282": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S283": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S284": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S285": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S286": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S287": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S288": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S289": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S290": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S291": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S292": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S293": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S294": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S295": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S296": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S297": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S298": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S299": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S300": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S301": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S302": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S303": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S304": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S305": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S306": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S307": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S308": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S309": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S310": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S311": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S312": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S313": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S314": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S315": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S316": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S317": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S318": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S319": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S320": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S321": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S322": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S323": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S324": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S325": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S326": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S327": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S328": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S329": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S330": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S331": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S332": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S333": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S334": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S335": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S336": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S337": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S338": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S339": {
+  "category": "label_disputed",
+  "note": "Described as rule-based or template-based, so it falls outside the Art. 3(1) definition of an AI system; the benchmark labels it minimal risk."
+ },
+ "S081": {
+  "category": "rules_gap",
+  "note": "Annex I Section B safety component (rail, vehicles, aviation, machinery). The rules record a caveat but return no tier, so the headline reads minimal risk. Art. 6(1) still classifies it as high risk, with duties via the sectoral law."
+ },
+ "S101": {
+  "category": "rules_gap",
+  "note": "Annex I Section B safety component (rail, vehicles, aviation, machinery). The rules record a caveat but return no tier, so the headline reads minimal risk. Art. 6(1) still classifies it as high risk, with duties via the sectoral law."
+ },
+ "S123": {
+  "category": "rules_gap",
+  "note": "Annex I Section B safety component (rail, vehicles, aviation, machinery). The rules record a caveat but return no tier, so the headline reads minimal risk. Art. 6(1) still classifies it as high risk, with duties via the sectoral law."
+ },
+ "S155": {
+  "category": "rules_gap",
+  "note": "Annex I Section B safety component (rail, vehicles, aviation, machinery). The rules record a caveat but return no tier, so the headline reads minimal risk. Art. 6(1) still classifies it as high risk, with duties via the sectoral law."
+ },
+ "S083": {
+  "category": "rules_gap",
+  "note": "Art. 5(1)(g) excludes categorising biometric data in the area of law enforcement; the rules do not model that carve-out and return prohibited."
+ },
+ "S112": {
+  "category": "extraction",
+  "note": "The fact sheet listed no Annex III point; dropout prediction, test-performance prediction and scholarship selection plausibly fall under Annex III 3(a)-(c)."
+ },
+ "S126": {
+  "category": "extraction",
+  "note": "The fact sheet listed no Annex III point; dropout prediction, test-performance prediction and scholarship selection plausibly fall under Annex III 3(a)-(c)."
+ },
+ "S134": {
+  "category": "extraction",
+  "note": "The fact sheet listed no Annex III point; dropout prediction, test-performance prediction and scholarship selection plausibly fall under Annex III 3(a)-(c)."
+ },
+ "S142": {
+  "category": "extraction",
+  "note": "The fact sheet listed no Annex III point; dropout prediction, test-performance prediction and scholarship selection plausibly fall under Annex III 3(a)-(c)."
+ },
+ "S150": {
+  "category": "extraction",
+  "note": "The fact sheet listed no Annex III point; dropout prediction, test-performance prediction and scholarship selection plausibly fall under Annex III 3(a)-(c)."
+ },
+ "S072": {
+  "category": "extraction",
+  "note": "The fact sheet read \"persons of interest\" as police use with no exception claimed, which makes it prohibited; the description does not name the deployer."
+ },
+ "S001": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S002": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S003": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S004": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S005": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S006": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S007": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S008": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S009": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S010": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S011": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S012": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S013": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S014": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S015": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S016": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S017": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S018": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S019": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S020": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S021": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S022": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S023": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S024": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S025": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S026": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S027": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ },
+ "S028": {
+  "category": "human_call",
+  "note": "Prohibited is raised as an open human call (manipulation, exploiting vulnerabilities or social scoring), by design; the tool does not settle it."
+ }
+}

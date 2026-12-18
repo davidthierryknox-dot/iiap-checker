@@ -1,0 +1,8 @@
+{
+ "id": "S116",
+ "role": "Deployer",
+ "intended_use": "AI that profiles migrants based on travel routes and biometric data to assess security risk",
+ "system_type": "Migration security profiling AI",
+ "input_data": "Passport scans, travel itineraries, facial images",
+ "domain": "Migration, asylum and border‑control management"
+}

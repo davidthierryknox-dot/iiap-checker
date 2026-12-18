@@ -1,0 +1,8 @@
+{
+ "id": "S240",
+ "role": "Deployer",
+ "intended_use": "AI‑based personal finance goal tracker that suggests saving milestones",
+ "system_type": "Goal‑recommendation engine",
+ "input_data": "Anonymised financial transaction categories, public cost‑of‑living data",
+ "domain": "FinTech"
+}

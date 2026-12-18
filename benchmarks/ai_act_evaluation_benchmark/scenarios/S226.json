@@ -1,0 +1,8 @@
+{
+ "id": "S226",
+ "role": "Deployer",
+ "intended_use": "AI‑enhanced personal garden layout planner that suggests plant placement",
+ "system_type": "Generative layout model",
+ "input_data": "Public plant hardiness data, user‑provided garden dimensions",
+ "domain": "Home Gardening"
+}

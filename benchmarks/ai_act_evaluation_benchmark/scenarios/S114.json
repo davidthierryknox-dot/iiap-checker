@@ -1,0 +1,8 @@
+{
+ "id": "S114",
+ "role": "Deployer",
+ "intended_use": "AI that calculates eligibility for child benefit payments based on family income and composition",
+ "system_type": "Child benefit eligibility AI",
+ "input_data": "Household income, number of dependents, tax records",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

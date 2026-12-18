@@ -1,0 +1,8 @@
+{
+ "id": "S222",
+ "role": "Deployer",
+ "intended_use": "AI‑based virtual book club facilitator that suggests discussion topics",
+ "system_type": "Content recommendation engine",
+ "input_data": "Public book summaries, anonymised user reading preferences",
+ "domain": "Publishing"
+}

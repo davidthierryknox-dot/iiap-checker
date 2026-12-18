@@ -1,0 +1,8 @@
+{
+ "id": "S285",
+ "role": "Deployer",
+ "intended_use": "AI that suggests basic photo composition tips based on user‑selected scene type",
+ "system_type": "Rule‑based photography guide",
+ "input_data": "User scene type, public composition rules",
+ "domain": "Photography"
+}

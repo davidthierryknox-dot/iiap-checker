@@ -1,0 +1,8 @@
+{
+ "id": "S143",
+ "role": "Provider",
+ "intended_use": "AI platform that automates the screening of candidates for a multinational's leadership development program",
+ "system_type": "Leadership development recruitment AI",
+ "input_data": "Performance reviews, psychometric tests, career trajectories",
+ "domain": "Employment, workers’ management and access to self‑employment"
+}

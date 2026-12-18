@@ -1,0 +1,8 @@
+{
+ "id": "S243",
+ "role": "Deployer",
+ "intended_use": "AI assistant that drafts informal email replies for personal use",
+ "system_type": "Generative language model with limited scope",
+ "input_data": "User‑provided email text, public language corpora",
+ "domain": "Personal productivity"
+}

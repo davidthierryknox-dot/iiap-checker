@@ -1,0 +1,8 @@
+{
+ "id": "S175",
+ "role": "Provider",
+ "intended_use": "System that predicts optimal irrigation schedules for private gardens",
+ "system_type": "Rule‑based scheduler using weather forecasts",
+ "input_data": "Public weather data, soil moisture sensor readings (non‑personal)",
+ "domain": "Home Gardening"
+}

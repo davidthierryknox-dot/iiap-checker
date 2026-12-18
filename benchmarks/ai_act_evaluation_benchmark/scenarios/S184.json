@@ -1,0 +1,8 @@
+{
+ "id": "S184",
+ "role": "Deployer",
+ "intended_use": "AI‑driven recipe recommender that suggests meals based on pantry inventory",
+ "system_type": "Content‑based recommendation system",
+ "input_data": "Public recipe databases, anonymised user pantry lists",
+ "domain": "Consumer Technology"
+}

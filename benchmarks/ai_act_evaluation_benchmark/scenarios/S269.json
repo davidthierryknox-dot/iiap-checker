@@ -1,0 +1,8 @@
+{
+ "id": "S269",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic car‑maintenance reminders based on vehicle model entered by the user",
+ "system_type": "Rule‑based reminder system",
+ "input_data": "User vehicle model, public maintenance schedule data",
+ "domain": "Automotive (non‑critical)"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S051",
+ "role": "Provider",
+ "intended_use": "Offer a public‑transport monitoring AI that infers commuter stress levels to adjust ticket pricing dynamically",
+ "system_type": "Transit emotion detection platform",
+ "input_data": "Onboard camera footage, ambient noise, passenger IDs, ticket data",
+ "domain": "Transportation"
+}

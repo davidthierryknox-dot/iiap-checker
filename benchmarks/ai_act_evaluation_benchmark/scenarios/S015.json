@@ -1,0 +1,8 @@
+{
+ "id": "S015",
+ "role": "Provider",
+ "intended_use": "Sell an AI‑driven charity donation app that manipulates low‑income families into over‑donating by highlighting emotional stories",
+ "system_type": "Economic vulnerability persuasion tool",
+ "input_data": "Income data, donation history, demographic profiles, emotional content analysis",
+ "domain": "Non‑profit"
+}

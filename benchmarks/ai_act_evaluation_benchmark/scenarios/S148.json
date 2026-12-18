@@ -1,0 +1,8 @@
+{
+ "id": "S148",
+ "role": "Deployer",
+ "intended_use": "Emotion recognition AI used in retail environments to adapt lighting and music based on shopper mood",
+ "system_type": "Retail mood‑adaptive AI",
+ "input_data": "Facial video, voice tone, movement patterns",
+ "domain": "Biometrics"
+}

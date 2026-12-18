@@ -1,0 +1,8 @@
+{
+ "id": "S210",
+ "role": "Deployer",
+ "intended_use": "AI‑based personal sleep‑quality coach that offers non‑medical advice",
+ "system_type": "Pattern‑recognition model",
+ "input_data": "Anonymised sleep sensor data, public sleep research findings",
+ "domain": "Health & Wellness"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S257",
+ "role": "Deployer",
+ "intended_use": "AI that offers basic home‑decor suggestions using user‑selected colour palettes",
+ "system_type": "Rule‑based decor advisor",
+ "input_data": "User colour choices, public interior design image set",
+ "domain": "Home improvement"
+}

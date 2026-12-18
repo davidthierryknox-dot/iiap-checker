@@ -1,0 +1,8 @@
+{
+ "id": "S053",
+ "role": "Provider",
+ "intended_use": "Provide a biometric categorisation tool that infers users’ political affiliations from facial micro‑features for targeted political advertising",
+ "system_type": "Political orientation profiling engine",
+ "input_data": "Facial images, video clips, demographic data, browsing history",
+ "domain": "Advertising"
+}

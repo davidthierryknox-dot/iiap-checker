@@ -1,0 +1,8 @@
+{
+ "id": "S209",
+ "role": "Provider",
+ "intended_use": "Tool that analyses public transport punctuality to generate performance reports for city planners",
+ "system_type": "Statistical reporting dashboard",
+ "input_data": "Open transport schedule data, real‑time arrival feeds",
+ "domain": "Urban Mobility"
+}

@@ -1,0 +1,189 @@
+{
+  "system": {
+    "name": "Retrieval‑augmented generation model",
+    "provider": "Vendor (unspecified)",
+    "deployer": "Scenario deployer (fictional)",
+    "description": "AI‑enhanced chatbot for non‑critical IT help‑desk support"
+  },
+  "as_of": "2026-12-18",
+  "facts": {
+    "infers_outputs": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "The system type is a learned model that infers its outputs from data rather than only following hand-written rules."
+    },
+    "operates_with_autonomy": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "It produces its outputs without a person directing each one."
+    },
+    "exclusive_military_defence_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A IT Services tool; nothing suggests military or defence use."
+    },
+    "sole_purpose_scientific_research": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It is offered for practical use, not solely for research."
+    },
+    "purely_personal_use": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is plausibly an organisation offering or using the system professionally; the description is silent on who deploys it."
+    },
+    "processes_personal_data": {
+      "value": true,
+      "evidence": "inferred",
+      "reasoning": "Employees describe their IT problems in free text, which can include personal data."
+    },
+    "evaluates_people": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not evaluate, score or predict anything about individual people."
+    },
+    "performs_profiling": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not use personal data to evaluate personal aspects of individuals."
+    },
+    "may_manipulate_behaviour": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Nothing in the description suggests manipulative or deceptive techniques."
+    },
+    "targets_vulnerable_groups": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It is not aimed at exploiting vulnerabilities of any group."
+    },
+    "social_scoring": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not score people's social behaviour for treatment."
+    },
+    "predicts_crime_from_profiling_only": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It has nothing to do with predicting crime."
+    },
+    "builds_face_database_by_untargeted_scraping": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It builds no facial recognition database."
+    },
+    "uses_biometric_data": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not process faces, voices or other biometric data as such."
+    },
+    "emotion_recognition": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not identify or infer individuals' emotions or intentions."
+    },
+    "biometric_categorisation": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not sort people by biometric data."
+    },
+    "realtime_remote_biometric_id_for_policing": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "No biometric identification or policing use."
+    },
+    "generates_synthetic_content": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Scenario S200",
+        "location": "system_type",
+        "quote": "Retrieval‑augmented generation model"
+      }
+    },
+    "can_generate_intimate_imagery_or_csam": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Its output is limited to its narrow task and cannot plausibly produce realistic intimate imagery of a person or CSAM."
+    },
+    "deployer_uses_for_intimate_or_csam": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer uses it only for its stated purpose."
+    },
+    "annex_i_product": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "Not a product, or component of one, under the Annex I product-safety laws."
+    },
+    "provider_states_safety_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The stated purpose is informational or efficiency-related, not to prevent risks to health and safety."
+    },
+    "annex_iii_points": {
+      "value": [],
+      "evidence": "inferred",
+      "reasoning": "The intended purpose matches no Annex III use."
+    },
+    "art6_3_condition": {
+      "value": "none",
+      "evidence": "inferred",
+      "reasoning": "No exemption is claimed in the description."
+    },
+    "deployer_puts_own_name_or_trademark": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent; the plausible reading is that the deployer uses the vendor's system as supplied and neither rebrands it nor changes its purpose."
+    },
+    "deployer_substantially_modifies": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent; the plausible reading is that the deployer uses the vendor's system as supplied and neither modifies it nor changes its purpose."
+    },
+    "deployer_changes_intended_purpose": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent; the plausible reading is that the deployer uses the vendor's system as supplied and neither repurposes it nor changes its purpose."
+    },
+    "produces_deepfakes": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not produce deep fakes of real people, places or events."
+    },
+    "publishes_ai_text_on_public_interest": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "It does not publish text to inform the public on matters of public interest."
+    },
+    "interacts_directly_with_people": {
+      "value": true,
+      "evidence": "documentary",
+      "source": {
+        "document": "Scenario S200",
+        "location": "intended_use",
+        "quote": "chatbot"
+      }
+    },
+    "develops_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "A narrow-purpose application; the description is silent on developing a general-purpose model."
+    },
+    "substantially_modifies_gpai_model": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The description is silent on fine-tuning any general-purpose model."
+    },
+    "security_function": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "Not a security control."
+    },
+    "critical_infrastructure_operator": {
+      "value": false,
+      "evidence": "inferred",
+      "reasoning": "The deployer is plausibly not a critical infrastructure operator; the description is silent."
+    }
+  }
+}

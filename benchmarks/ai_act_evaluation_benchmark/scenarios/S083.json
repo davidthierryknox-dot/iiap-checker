@@ -1,0 +1,8 @@
+{
+ "id": "S083",
+ "role": "Provider",
+ "intended_use": "AI system that categorises individuals by ethnicity based on facial features for law‑enforcement profiling",
+ "system_type": "Biometric categorisation AI",
+ "input_data": "High‑resolution facial images, demographic databases",
+ "domain": "Biometrics"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S006",
+ "role": "Deployer",
+ "intended_use": "Operate an AI‑driven billboard network that flashes ultra‑fast images to influence driver route choices",
+ "system_type": "Subliminal visual influence system",
+ "input_data": "Traffic camera feeds, driver location data, advertisement inventory, vehicle type",
+ "domain": "Transportation"
+}

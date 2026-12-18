@@ -1,0 +1,8 @@
+{
+ "id": "S271",
+ "role": "Deployer",
+ "intended_use": "AI that creates basic study schedules based on user‑selected subjects and available hours",
+ "system_type": "Rule‑based scheduler",
+ "input_data": "User subjects and time availability, public study‑tip resources",
+ "domain": "Education"
+}

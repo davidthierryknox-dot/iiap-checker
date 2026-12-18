@@ -1,0 +1,8 @@
+{
+ "id": "S199",
+ "role": "Provider",
+ "intended_use": "System that predicts short‑term electricity price fluctuations for residential users",
+ "system_type": "Time‑series price predictor",
+ "input_data": "Public market price data, weather forecasts, anonymised consumption patterns",
+ "domain": "Energy"
+}

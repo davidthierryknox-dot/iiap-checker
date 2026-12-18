@@ -7,7 +7,8 @@ This is the MVP: the rules file, an evaluator and a test runner. There is no doc
 ## Status
 
 - All six known-answer test cases pass (89 checks), and 108 unit tests pass.
-- The test cases were written alongside the rules, so passing shows the tool does what it was designed to do. Accuracy on unseen systems has not been measured yet: that comes with the third-party benchmarks under [Test data](#test-data).
+- The test cases were written alongside the rules, so passing shows the tool does what it was designed to do.
+- On the third-party [AI Act Evaluation Benchmark](benchmarks/ai_act_evaluation_benchmark/README.md) (339 synthetic scenarios, fact sheets written blind), the settled tier matched the label in 113 of 339 cases (33%). Most misses trace to labels that depart from the Act's text; 5 are rules gaps and 6 fact-sheet errors. The tool returned high risk or prohibited for none of the 183 scenarios labelled limited or minimal.
 - 31 provisions cited in the rules file are still `unverified` against the Official Journal. `iiap check-rules` lists them, and every finding that rests on one says so.
 - Not legal advice. The tool gathers facts and routes them; a person makes every judgement call.
 

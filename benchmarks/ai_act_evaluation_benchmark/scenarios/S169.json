@@ -1,0 +1,8 @@
+{
+ "id": "S169",
+ "role": "Provider",
+ "intended_use": "Virtual tutor that offers personalized math practice problems for secondary students",
+ "system_type": "Adaptive learning engine",
+ "input_data": "Open educational resources, anonymised student performance data",
+ "domain": "Education"
+}

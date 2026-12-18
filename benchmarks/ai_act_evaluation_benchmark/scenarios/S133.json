@@ -1,0 +1,8 @@
+{
+ "id": "S133",
+ "role": "Provider",
+ "intended_use": "AI system that manages the distribution of electricity during emergencies, automatically isolating faulty sections",
+ "system_type": "Emergency power‑grid management AI",
+ "input_data": "Grid sensor data, outage reports, load forecasts",
+ "domain": "Management and operation of critical infrastructure"
+}

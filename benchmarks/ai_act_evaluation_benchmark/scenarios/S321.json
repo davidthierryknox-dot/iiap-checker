@@ -1,0 +1,8 @@
+{
+ "id": "S321",
+ "role": "Deployer",
+ "intended_use": "AI that suggests basic meal planning ideas based on user‑selected dietary preferences",
+ "system_type": "Rule‑based meal planner",
+ "input_data": "User dietary preferences, public recipe database",
+ "domain": "Food & nutrition"
+}

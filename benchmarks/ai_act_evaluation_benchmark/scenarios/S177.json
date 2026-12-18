@@ -1,0 +1,8 @@
+{
+ "id": "S177",
+ "role": "Provider",
+ "intended_use": "Tool that suggests optimal staffing levels for small cafés based on foot traffic forecasts",
+ "system_type": "Predictive staffing optimizer",
+ "input_data": "Public foot‑traffic data, anonymised sales records, weather forecasts",
+ "domain": "Hospitality"
+}

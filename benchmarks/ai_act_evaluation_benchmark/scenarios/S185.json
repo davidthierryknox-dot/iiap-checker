@@ -1,0 +1,8 @@
+{
+ "id": "S185",
+ "role": "Provider",
+ "intended_use": "Tool that analyses public transport punctuality trends to inform commuters",
+ "system_type": "Statistical analysis dashboard",
+ "input_data": "Open transport schedule data, real‑time arrival feeds",
+ "domain": "Urban Mobility"
+}

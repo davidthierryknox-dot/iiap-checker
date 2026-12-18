@@ -1,0 +1,8 @@
+{
+ "id": "S313",
+ "role": "Deployer",
+ "intended_use": "AI that suggests simple indoor workout routines based on user‑selected equipment availability",
+ "system_type": "Rule‑based workout planner",
+ "input_data": "User equipment list, public exercise database",
+ "domain": "Fitness"
+}

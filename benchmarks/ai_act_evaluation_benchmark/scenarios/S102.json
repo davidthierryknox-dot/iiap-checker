@@ -1,0 +1,8 @@
+{
+ "id": "S102",
+ "role": "Deployer",
+ "intended_use": "AI that categorises individuals by disability status using visual cues for targeted service provision",
+ "system_type": "Disability categorisation AI",
+ "input_data": "Facial video, gait analysis, medical records",
+ "domain": "Biometrics"
+}

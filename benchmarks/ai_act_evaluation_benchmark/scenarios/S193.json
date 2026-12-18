@@ -1,0 +1,8 @@
+{
+ "id": "S193",
+ "role": "Provider",
+ "intended_use": "Tool that forecasts demand for public library books to aid acquisition planning",
+ "system_type": "Demand forecasting algorithm",
+ "input_data": "Public library circulation data, anonymised patron demographics, event calendars",
+ "domain": "Public Services"
+}

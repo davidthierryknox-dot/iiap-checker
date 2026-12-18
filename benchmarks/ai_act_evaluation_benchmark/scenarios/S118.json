@@ -1,0 +1,8 @@
+{
+ "id": "S118",
+ "role": "Deployer",
+ "intended_use": "AI that evaluates the suitability of candidates for vocational apprenticeship programmes based on prior skill assessments",
+ "system_type": "Apprenticeship placement AI",
+ "input_data": "Skill test results, educational background, work experience",
+ "domain": "Education and vocational training"
+}

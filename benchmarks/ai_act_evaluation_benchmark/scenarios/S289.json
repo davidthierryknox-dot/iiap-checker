@@ -1,0 +1,8 @@
+{
+ "id": "S289",
+ "role": "Deployer",
+ "intended_use": "AI that suggests simple indoor plant placement based on light level entered by the user",
+ "system_type": "Rule‑based placement advisor",
+ "input_data": "User light level, public plant light requirements",
+ "domain": "Home gardening"
+}

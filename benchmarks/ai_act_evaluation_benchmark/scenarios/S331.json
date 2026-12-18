@@ -1,0 +1,8 @@
+{
+ "id": "S331",
+ "role": "Deployer",
+ "intended_use": "AI that offers simple indoor air‑quality monitoring tips based on user‑selected sensor data",
+ "system_type": "Rule‑based advice system",
+ "input_data": "User sensor readings, public air‑quality guidelines",
+ "domain": "Home health"
+}

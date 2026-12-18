@@ -1,0 +1,8 @@
+{
+ "id": "S139",
+ "role": "Provider",
+ "intended_use": "AI safety component for automated railway level‑crossing barriers, required to undergo conformity assessment under EU rail safety directives",
+ "system_type": "Level‑crossing safety AI",
+ "input_data": "Train detection sensors, barrier status, timing data",
+ "domain": "Product safety AI systems"
+}

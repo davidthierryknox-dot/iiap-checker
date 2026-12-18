@@ -1,0 +1,8 @@
+{
+ "id": "S213",
+ "role": "Provider",
+ "intended_use": "Tool that forecasts short‑term demand for community‑center workshops",
+ "system_type": "Attendance predictor",
+ "input_data": "Public event calendars, anonymised past attendance records, weather forecasts",
+ "domain": "Community Services"
+}

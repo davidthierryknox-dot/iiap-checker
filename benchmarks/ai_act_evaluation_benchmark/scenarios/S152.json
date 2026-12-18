@@ -1,0 +1,8 @@
+{
+ "id": "S152",
+ "role": "Deployer",
+ "intended_use": "AI that determines eligibility for emergency medical assistance subsidies based on income and health status",
+ "system_type": "Emergency medical assistance eligibility AI",
+ "input_data": "Medical records, income statements, household composition",
+ "domain": "Access to and enjoyment of essential private services and essential public services and benefits"
+}

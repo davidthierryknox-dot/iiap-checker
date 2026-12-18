@@ -1,0 +1,8 @@
+{
+ "id": "S069",
+ "role": "Provider",
+ "intended_use": "Provide a real‑time facial recognition system for a theme park that tracks all guests to sell detailed movement patterns to third‑party marketers",
+ "system_type": "Theme‑park visitor tracking engine",
+ "input_data": "Live video streams, facial embeddings, ride usage logs, timestamps",
+ "domain": "Entertainment"
+}

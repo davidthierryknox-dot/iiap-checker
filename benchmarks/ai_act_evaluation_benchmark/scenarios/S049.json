@@ -1,0 +1,8 @@
+{
+ "id": "S049",
+ "role": "Provider",
+ "intended_use": "Provide an AI that evaluates teachers’ emotional states during lectures to determine salary bonuses",
+ "system_type": "Educator emotion assessment system",
+ "input_data": "Classroom video, audio tone, teacher ID, student feedback scores",
+ "domain": "Education"
+}

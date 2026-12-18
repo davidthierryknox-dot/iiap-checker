@@ -1,0 +1,8 @@
+{
+ "id": "S207",
+ "role": "Provider",
+ "intended_use": "System that predicts optimal planting dates for hobby gardeners based on climate",
+ "system_type": "Phenology forecasting model",
+ "input_data": "Public climate data, horticultural calendars",
+ "domain": "Home Gardening"
+}

@@ -1,0 +1,194 @@
+{
+ "system": {
+  "name": "Political persuasion AI",
+  "provider": "Vendor (unspecified)",
+  "deployer": "Scenario deployer (fictional)",
+  "description": "AI system that predicts the likelihood of a citizen voting for a particular party and tailors political advertising accordingly"
+ },
+ "as_of": "2026-12-18",
+ "facts": {
+  "infers_outputs": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Described as an AI system (Political persuasion AI) producing predictions, assessments or recommendations from its input data, not fixed human-written rules."
+  },
+  "operates_with_autonomy": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Produces its outputs from incoming data without a person directing each output; the description is silent on the level of human involvement."
+  },
+  "exclusive_military_defence_use": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing in the description points to military, defence or national security use."
+  },
+  "sole_purpose_scientific_research": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Described for operational use, not solely for research and development."
+  },
+  "purely_personal_use": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Used by an organisation in a professional context, not by a private individual for personal use."
+  },
+  "processes_personal_data": {
+   "value": true,
+   "evidence": "documentary",
+   "source": {
+    "document": "Scenario S100",
+    "location": "input_data",
+    "quote": "Voting history, social media activity, demographic data"
+   }
+  },
+  "evaluates_people": {
+   "value": true,
+   "evidence": "documentary",
+   "source": {
+    "document": "Scenario S100",
+    "location": "intended_use",
+    "quote": "predicts the likelihood of a citizen voting for a particular party"
+   }
+  },
+  "performs_profiling": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "Uses personal data to evaluate citizens' political preferences."
+  },
+  "may_manipulate_behaviour": {
+   "value": true,
+   "evidence": "inferred",
+   "reasoning": "It tailors political messaging to individual profiles to change how people vote, which could play on their preferences and emotions."
+  },
+  "targets_vulnerable_groups": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description does not indicate targeting or exploiting vulnerabilities due to age, disability or social or economic situation."
+  },
+  "social_scoring": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Does not score people over time on social behaviour or personal characteristics for later treatment."
+  },
+  "predicts_crime_from_profiling_only": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Does not predict criminal offending."
+  },
+  "builds_face_database_by_untargeted_scraping": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing in the description involves scraping facial images."
+  },
+  "uses_biometric_data": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Inputs listed contain no facial images, voice, gait or fingerprint data."
+  },
+  "emotion_recognition": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing in the description involves inferring emotions or intentions."
+  },
+  "biometric_categorisation": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Does not sort people into categories from biometric data."
+  },
+  "realtime_remote_biometric_id_for_policing": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "No remote biometric identification for law enforcement in public spaces."
+  },
+  "generates_synthetic_content": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description says it tailors and targets advertising; it is silent on generating the ad content itself."
+  },
+  "can_generate_intimate_imagery_or_csam": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "It does not generate image, video or audio content of people."
+  },
+  "deployer_uses_for_intimate_or_csam": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The intended use has nothing to do with such material."
+  },
+  "annex_i_product": {
+   "value": "none",
+   "evidence": "inferred",
+   "reasoning": "Not described as a product, or component of a product, under the Annex I product-safety laws."
+  },
+  "annex_iii_points": {
+   "value": [
+    "8b"
+   ],
+   "evidence": "documentary",
+   "source": {
+    "document": "Scenario S100",
+    "location": "intended_use",
+    "quote": "tailors political advertising accordingly"
+   }
+  },
+  "art6_3_condition": {
+   "value": "none",
+   "evidence": "inferred",
+   "reasoning": "The description does not suggest the system only performs one of the Art. 6(3) exemption tasks."
+  },
+  "placed_on_market_on": {
+   "evidence": "unread",
+   "note": "The description gives no market placement or service date."
+  },
+  "deployer_puts_own_name_or_trademark": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description is silent on rebranding; read as the buyer using the system under the vendor's name."
+  },
+  "deployer_substantially_modifies": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description is silent on modifications; read as used as supplied."
+  },
+  "deployer_changes_intended_purpose": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "The description is silent on repurposing; read as used for the stated intended purpose."
+  },
+  "interacts_directly_with_people": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Not described as a chatbot, assistant or other system that interacts directly with people."
+  },
+  "produces_deepfakes": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Does not generate image, audio or video content."
+  },
+  "publishes_ai_text_on_public_interest": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Does not publish AI-generated text to inform the public."
+  },
+  "develops_gpai_model": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "A specific-purpose system; nothing suggests the vendor develops or places a general-purpose AI model on the market."
+  },
+  "substantially_modifies_gpai_model": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing in the description suggests the vendor fine-tunes or modifies a general-purpose AI model."
+  },
+  "security_function": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Not a security control such as phishing, malware or fraud filtering."
+  },
+  "critical_infrastructure_operator": {
+   "value": false,
+   "evidence": "inferred",
+   "reasoning": "Nothing indicates the deployer operates critical infrastructure such as energy, transport, water or digital infrastructure."
+  }
+ }
+}

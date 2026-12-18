@@ -1,0 +1,8 @@
+{
+ "id": "S179",
+ "role": "Provider",
+ "intended_use": "System that predicts waste‑collection truck routes to improve efficiency without affecting emergency services",
+ "system_type": "Route optimisation algorithm",
+ "input_data": "Public road network data, anonymised waste‑generation statistics, traffic forecasts",
+ "domain": "Waste Management"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "S263",
+ "role": "Deployer",
+ "intended_use": "AI that provides basic pet‑care tips based on animal type selected by the user",
+ "system_type": "Rule‑based advice system",
+ "input_data": "User animal type, public pet‑care guidelines",
+ "domain": "Pet care"
+}

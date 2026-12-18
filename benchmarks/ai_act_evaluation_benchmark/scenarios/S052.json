@@ -1,0 +1,8 @@
+{
+ "id": "S052",
+ "role": "Deployer",
+ "intended_use": "Run a hotel‑service AI that reads guests’ facial expressions to customize room amenities and charge extra fees",
+ "system_type": "Guest emotion personalization system",
+ "input_data": "In‑room camera video, reservation details, guest profile, billing information",
+ "domain": "Hospitality"
+}

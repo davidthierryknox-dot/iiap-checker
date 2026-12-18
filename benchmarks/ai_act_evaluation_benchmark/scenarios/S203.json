@@ -1,0 +1,8 @@
+{
+ "id": "S203",
+ "role": "Provider",
+ "intended_use": "System that predicts optimal bus frequencies for non‑peak hours to reduce emissions",
+ "system_type": "Transit demand predictor",
+ "input_data": "Public ridership data, anonymised ticket sales, weather forecasts",
+ "domain": "Urban Mobility"
+}

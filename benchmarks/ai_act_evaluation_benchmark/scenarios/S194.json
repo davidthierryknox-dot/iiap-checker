@@ -1,0 +1,8 @@
+{
+ "id": "S194",
+ "role": "Deployer",
+ "intended_use": "AI‑assisted photo‑enhancement app for consumer use (non‑biometric)",
+ "system_type": "Image enhancement neural network",
+ "input_data": "User‑uploaded photos, public image datasets",
+ "domain": "Consumer Technology"
+}
