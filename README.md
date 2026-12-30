@@ -66,7 +66,7 @@ python3.12 -m venv .venv
 
 ## Verification status of the law
 
-Every legal reference carries `verified` or `unverified`. Verified means checked against the Official Journal; the OJ page is filled in where the brief's verification log gives one. The branches the brief marks verified (B3's new bans in Art. 5(1)(ba) and (bb), B4, B5, B6 and B8) are `verified`. B0, B1, B2, the B3 core bans, B7 and the GDPR and NIS2 notes are `unverified` until checked. `iiap check-rules` lists each unverified reference and each verified one still missing its page, and every finding says whether it rests on unverified law.
+Every legal reference carries `verified` or `unverified`. Verified means checked against the Official Journal, and every verified reference carries its OJ page. Where one reference names several provisions, `oj_page` is the page where the first starts and `note` gives the others. The branches the brief marks verified (B3's new bans in Art. 5(1)(ba) and (bb), B4, B5, B6 and B8) are `verified`. B0, B1, B2, the B3 core bans, B7 and the GDPR and NIS2 notes are `unverified` until checked. `iiap check-rules` lists each unverified reference and any verified one missing its page, and every finding says whether it rests on unverified law.
 
 ## Choices made for the MVP
 
