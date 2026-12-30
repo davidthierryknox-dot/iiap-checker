@@ -6,7 +6,7 @@ This is the MVP: the rules file, an evaluator and a test runner. There is no doc
 
 ## Status
 
-- All six known-answer test cases pass (89 checks), and 109 unit tests pass.
+- All six known-answer test cases pass (89 checks), and 108 unit tests pass.
 - The test cases were written alongside the rules, so passing shows the tool does what it was designed to do. Accuracy on unseen systems has not been measured yet: that comes with the third-party benchmarks under [Test data](#test-data).
 - 31 provisions cited in the rules file are still `unverified` against the Official Journal. `iiap check-rules` lists them, and every finding that rests on one says so.
 - Not legal advice. The tool gathers facts and routes them; a person makes every judgement call.

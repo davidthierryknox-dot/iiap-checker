@@ -43,13 +43,12 @@ def test_every_verified_reference_carries_its_oj_page(rules):
             assert ref.get("oj_page"), where
 
 
-def test_review_list_groups_unverified_references(rules):
+def test_review_list_groups_references_still_to_check(rules, tmp_path):
     review = review_list(rules)
     assert ("aia", "Art. 3(1)") in review["unverified"]
     assert review["unverified"][("aia", "Art. 3(1)")] == ["B0.ai_system", "B0.not_ai_system"]
+    assert review["no_page"] == {}
 
-
-def test_review_list_names_a_verified_reference_without_a_page(tmp_path):
     data = rules_data()
     del outcome(data, "B8.minimal")["refs"][0]["oj_page"]
     review = review_list(load_rules(write_rules(tmp_path, data)))
