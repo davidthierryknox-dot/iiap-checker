@@ -37,9 +37,9 @@ def test_branches_the_brief_does_not_mark_verified_stay_unverified(rules):
         assert all(ref["status"] == "unverified" for ref in rules.outcomes[outcome_id]["refs"]), outcome_id
 
 
-def test_verified_omnibus_references_carry_their_oj_page(rules):
+def test_every_verified_reference_carries_its_oj_page(rules):
     for where, ref in rules.refs():
-        if ref["source"] == "omnibus" and ref["status"] == "verified":
+        if ref["status"] == "verified":
             assert ref.get("oj_page"), where
 
 
@@ -47,7 +47,13 @@ def test_review_list_groups_unverified_references(rules):
     review = review_list(rules)
     assert ("aia", "Art. 3(1)") in review["unverified"]
     assert review["unverified"][("aia", "Art. 3(1)")] == ["B0.ai_system", "B0.not_ai_system"]
-    assert all(source != "omnibus" for source, _ in review["no_page"])
+
+
+def test_review_list_names_a_verified_reference_without_a_page(tmp_path):
+    data = rules_data()
+    del outcome(data, "B8.minimal")["refs"][0]["oj_page"]
+    review = review_list(load_rules(write_rules(tmp_path, data)))
+    assert review["no_page"] == {("aia", "Art. 95"): ["B8.minimal"]}
 
 
 def test_unknown_fact_is_rejected(tmp_path):

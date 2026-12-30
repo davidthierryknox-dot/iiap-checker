@@ -15,10 +15,11 @@
 # - Dates are quoted ISO strings, and there are no YAML anchors or custom tags,
 #   so the file converts one-to-one to JSON.
 # - Every legal reference carries a status. "verified" follows the brief's
-#   marking (checked against the Official Journal); the OJ page is filled in
-#   where the verification log in CLAUDE.md gives one. B0, B1, B2, the B3 core
-#   bans and B7 are unverified until checked. `iiap check-rules` lists every
-#   unverified reference and every verified one still missing its page.
+#   marking (checked against the Official Journal) and always comes with an
+#   oj_page: the page where the first provision it names starts. A note gives
+#   the pages of any others. B0, B1, B2, the B3 core bans and B7 are unverified
+#   until checked. `iiap check-rules` lists every unverified reference and any
+#   verified one missing its page.
 
 meta:
   rules_version: "0.1.0"
@@ -339,7 +340,7 @@ duties:
     role: provider
     title: "Document the Art. 6(3) assessment before placing it on the market and register the system (simplified Annex VIII); authorities can ask to see the assessment."
     refs:
-      - {source: aia, article: "Art. 6(4); Art. 49(2); Annex VIII", status: verified}
+      - {source: aia, article: "Art. 6(4); Art. 49(2); Annex VIII", oj_page: 54, status: verified, note: "Art. 49(2) is on p. 81 and Annex VIII Section B on p. 136. The Omnibus deletes points 7 and 9 of Section B, p. 36."}
   deployer.becomes_provider:
     role: deployer
     title: "Takes on the provider obligations for this high-risk system, from when they apply, because it brands it as its own, substantially modifies it or repurposes it."
@@ -354,28 +355,28 @@ duties:
     role: provider
     title: "Design it so people are told they are interacting with an AI system, unless that is obvious."
     refs:
-      - {source: aia, article: "Art. 50(1)", status: verified}
+      - {source: aia, article: "Art. 50(1)", oj_page: 82, status: verified}
   provider.art50_2:
     role: provider
     title: "Mark generated audio, image, video or text in a machine-readable format so it can be detected as AI-generated."
     refs:
-      - {source: aia, article: "Art. 50(2)", status: verified}
+      - {source: aia, article: "Art. 50(2)", oj_page: 82, status: verified}
       - {source: omnibus, article: "Art. 111(4) as added", oj_page: 35, status: verified}
   deployer.art50_3:
     role: deployer
     title: "Inform the people exposed to the emotion recognition or biometric categorisation system that it is operating."
     refs:
-      - {source: aia, article: "Art. 50(3)", status: verified}
+      - {source: aia, article: "Art. 50(3)", oj_page: 82, status: verified}
   deployer.art50_4_deepfake:
     role: deployer
     title: "Disclose that deep-fake image, audio or video content has been artificially generated or manipulated."
     refs:
-      - {source: aia, article: "Art. 50(4), first subparagraph", status: verified}
+      - {source: aia, article: "Art. 50(4), first subparagraph", oj_page: 82, status: verified}
   deployer.art50_4_text:
     role: deployer
     title: "Disclose that AI-generated text published to inform the public on matters of public interest is AI-generated, unless a person has reviewed it and holds editorial responsibility."
     refs:
-      - {source: aia, article: "Art. 50(4), second subparagraph", status: verified}
+      - {source: aia, article: "Art. 50(4), second subparagraph", oj_page: 82, status: verified}
   provider.gpai:
     role: provider
     title: "General-purpose AI model obligations: technical documentation, information for downstream providers, a copyright policy and a public summary of training content."
@@ -695,7 +696,7 @@ branches:
         duties: [provider.high_risk, deployer.high_risk]
         reason: "It is, or is a safety component of, an Annex I Section A product that needs a third-party conformity assessment for health and safety."
         refs:
-          - {source: aia, article: "Art. 6(1)", status: verified}
+          - {source: aia, article: "Art. 6(1)", oj_page: 53, status: verified}
           - {source: omnibus, article: "Art. 3(14) as amended", oj_page: 16, status: verified}
           - {source: omnibus, article: "Art. 6(1a)-(1c) as inserted", oj_page: 18, status: verified}
           - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
@@ -728,7 +729,7 @@ branches:
         reason: "It is covered by Annex I Section B law, so AI Act duties arrive through that sectoral law."
         refs:
           - {source: omnibus, article: "Annex I as amended", oj_page: 36, status: verified}
-          - {source: aia, article: "Art. 6(1); Art. 60a; Arts. 102-112", status: verified}
+          - {source: aia, article: "Art. 6(1); Art. 60a; Arts. 102-112", oj_page: 53, status: verified, note: "Arts. 102-112 are on pp. 118-123, and Art. 60a is in the Omnibus, p. 25. The limit itself is Art. 2(2) as replaced, Omnibus p. 15."}
 
   - id: B5
     title: "Annex III use-case route"
@@ -746,7 +747,7 @@ branches:
         duties: [provider.high_risk, deployer.high_risk]
         reason: "It is intended for an Annex III use ({annex_iii_points}) and it profiles people, so it always stays high risk and the Art. 6(3) exemption cannot apply."
         refs:
-          - {source: aia, article: "Art. 6(2) and (3); Annex III", status: verified}
+          - {source: aia, article: "Art. 6(2) and (3); Annex III", oj_page: 53, status: verified, note: "Art. 6(3) is on p. 54 and Annex III on pp. 127-129."}
           - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
       - id: B5.high_risk_no_exemption_claimed
         title: "High risk: Annex III use, no exemption claimed"
@@ -760,7 +761,7 @@ branches:
         duties: [provider.high_risk, deployer.high_risk]
         reason: "It is intended for an Annex III use ({annex_iii_points}) and the provider claims no Art. 6(3) exemption."
         refs:
-          - {source: aia, article: "Art. 6(2); Annex III", status: verified}
+          - {source: aia, article: "Art. 6(2); Annex III", oj_page: 53, status: verified, note: "Annex III is on pp. 127-129."}
           - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
       - id: B5.exemption_claimed
         title: "Annex III use with a claimed Art. 6(3) exemption"
@@ -783,7 +784,7 @@ branches:
             duties: [provider.high_risk, deployer.high_risk]
             summary: "High risk under Annex III from 2 Dec 2027."
         refs:
-          - {source: aia, article: "Art. 6(3) and (4); Art. 49(2)", status: verified}
+          - {source: aia, article: "Art. 6(3) and (4); Art. 49(2)", oj_page: 54, status: verified, note: "Art. 49(2) is on p. 81."}
           - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
       - id: B5.critical_infrastructure_failure_call
         title: "Critical infrastructure: is it a safety component?"
@@ -803,7 +804,7 @@ branches:
           if_no:
             summary: "Not a safety component: Annex III point 2 does not apply."
         refs:
-          - {source: aia, article: "Annex III, point 2", status: verified}
+          - {source: aia, article: "Annex III, point 2", oj_page: 127, status: verified}
           - {source: omnibus, article: "Art. 3(14) as amended", oj_page: 16, status: verified}
           - {source: omnibus, article: "Art. 113(c) as amended", oj_page: 35, status: verified}
       - id: B5.existing_system
@@ -819,7 +820,7 @@ branches:
         caveat: "Placed on the market before 2 Dec 2027, so the Annex III duties apply only if its design changes significantly after that date; the grace applies per type and model. If it is intended for use by public authorities, it must comply by 2 Aug 2030 regardless."
         reason: "It was on the market before the Annex III duties start."
         refs:
-          - {source: aia, article: "Art. 111(2)", status: verified}
+          - {source: omnibus, article: "Art. 111(2) as replaced", oj_page: 35, status: verified, note: "Recital 39 on p. 12 says the grace applies per type and model."}
 
   - id: B2
     title: "Roles: does the buyer become a provider?"
@@ -853,7 +854,7 @@ branches:
         duties: [provider.art50_1]
         reason: "It interacts directly with people, so they must be told they are dealing with an AI system."
         refs:
-          - {source: aia, article: "Art. 50(1); Art. 113", status: verified}
+          - {source: aia, article: "Art. 50(1); Art. 113", oj_page: 82, status: verified, note: "Art. 113 is on p. 123."}
       - id: B6.mark_synthetic_output
         title: "Mark generated content"
         when: {def: generative}
@@ -864,7 +865,7 @@ branches:
         duties: [provider.art50_2]
         reason: "It generates synthetic content, which the provider must mark in a machine-readable format."
         refs:
-          - {source: aia, article: "Art. 50(2); Art. 113", status: verified}
+          - {source: aia, article: "Art. 50(2); Art. 113", oj_page: 82, status: verified, note: "Art. 113 is on p. 123."}
       - id: B6.marking_transition
         title: "Marking transition for older generative systems"
         when:
@@ -890,7 +891,7 @@ branches:
         duties: [deployer.art50_3]
         reason: "It recognises emotions or categorises people from biometric data, so the deployer must inform the people exposed to it."
         refs:
-          - {source: aia, article: "Art. 50(3); Art. 113", status: verified}
+          - {source: aia, article: "Art. 50(3); Art. 113", oj_page: 82, status: verified, note: "Art. 113 is on p. 123."}
       - id: B6.label_deepfakes
         title: "Label deep fakes"
         when:
@@ -904,7 +905,7 @@ branches:
         duties: [deployer.art50_4_deepfake]
         reason: "The deployer uses it to make deep fakes, which must be disclosed."
         refs:
-          - {source: aia, article: "Art. 50(4); Art. 113", status: verified}
+          - {source: aia, article: "Art. 50(4); Art. 113", oj_page: 82, status: verified, note: "Art. 113 is on p. 123."}
       - id: B6.label_public_interest_text
         title: "Label AI text published on matters of public interest"
         when:
@@ -918,7 +919,7 @@ branches:
         duties: [deployer.art50_4_text]
         reason: "The deployer publishes AI-generated text on matters of public interest without human editorial responsibility, which must be disclosed."
         refs:
-          - {source: aia, article: "Art. 50(4); Art. 113", status: verified}
+          - {source: aia, article: "Art. 50(4); Art. 113", oj_page: 82, status: verified, note: "Art. 113 is on p. 123."}
 
   - id: B7
     title: "General-purpose AI models"
@@ -969,7 +970,7 @@ branches:
         basis: "voluntary codes only"
         reason: "No banned, high-risk or transparency rule applies, so only voluntary codes of conduct apply."
         refs:
-          - {source: aia, article: "Art. 95", status: verified}
+          - {source: aia, article: "Art. 95", oj_page: 113, status: verified, note: "Art. 95(4) as replaced is in the Omnibus, p. 34."}
       - id: B8.ai_literacy
         title: "AI literacy"
         when: {outcome: B0.ai_system}
